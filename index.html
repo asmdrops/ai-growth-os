@@ -1,186 +1,236 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Unlock Your Galaxy's AI Vision: Productivity & Creative Mastering</title>
-    <!-- Tailwind CSS CDN -->
+    <title>GTA 6 100% Completion & Platinum Trophy Accelerator</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
-        /* Custom styles for dark mode aesthetic */
+        /* Custom styles for dark mode and premium feel */
         body {
-            font-family: 'Inter', sans-serif;
+            font-family: 'Inter', sans-serif; /* A modern, clean font */
+            background-color: #0f172a; /* Slate-900 equivalent */
+            color: #e2e8f0; /* Slate-200 equivalent */
         }
         .hero-background {
-            background-image: url('https://source.unsplash.com/1600x900/?An,tech');
+            background-image: url('https://source.unsplash.com/1600x900/?A,tech');
             background-size: cover;
             background-position: center;
+            background-repeat: no-repeat;
         }
-        /* Gradient for buttons and highlights */
-        .gradient-button {
-            background-image: linear-gradient(to right, #8A2BE2, #A020F0, #BA55D3); /* Purple tones */
+        .gradient-overlay {
+            background: linear-gradient(to bottom, rgba(15, 23, 42, 0.6) 0%, rgba(15, 23, 42, 0.9) 100%);
         }
-        .gradient-text {
-            background-clip: text;
-            -webkit-background-clip: text;
-            color: transparent;
-            background-image: linear-gradient(to right, #BA55D3, #A020F0); /* Purple tones */
+        .btn-primary {
+            @apply bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-700 hover:to-indigo-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 ease-in-out transform hover:-translate-y-1;
+        }
+        .input-field {
+            @apply w-full p-3 bg-slate-700 border border-slate-600 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500 text-white placeholder-slate-400;
+        }
+        .feature-icon {
+            @apply text-purple-400 text-5xl mb-4;
+        }
+        /* Fluid typography */
+        h1 {
+            font-size: clamp(2.5rem, 6vw, 4.5rem); /* Responsive H1 */
+        }
+        h2 {
+            font-size: clamp(2rem, 4.5vw, 3.5rem); /* Responsive H2 */
+        }
+        h3 {
+            font-size: clamp(1.5rem, 3vw, 2.5rem); /* Responsive H3 */
+        }
+        p {
+            font-size: clamp(1rem, 2vw, 1.25rem); /* Responsive P */
+        }
+        .countdown-item span {
+            font-size: clamp(1.5rem, 5vw, 4rem);
         }
     </style>
+    <!-- Preconnect for Google Fonts for 'Inter' -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 </head>
-<body class="bg-gray-950 text-gray-200">
+<body>
 
     <!-- Hero Section -->
-    <header class="relative min-h-screen hero-background flex items-center justify-center p-4">
-        <div class="absolute inset-0 bg-black opacity-70"></div>
-        <div class="relative z-10 max-w-4xl mx-auto text-center py-16 px-6 sm:px-8 md:px-12 bg-gray-900/80 rounded-lg shadow-2xl backdrop-blur-sm">
-            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-4 gradient-text pb-2">
-                Unlock Your Galaxy's AI Vision
+    <section class="hero-background relative min-h-screen flex items-center justify-center text-center">
+        <div class="gradient-overlay absolute inset-0"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-6 py-20 lg:py-32 text-white">
+            <h1 class="font-extrabold leading-tight mb-6 tracking-tight">
+                Master GTA 6 in Record Time: <br class="hidden sm:inline"> The Ultimate 100% Completion Accelerator
             </h1>
-            <p class="text-xl sm:text-2xl lg:text-3xl text-purple-300 font-semibold mb-8">
-                Productivity Hacks & Creative Mastering
-            </p>
-            <p class="text-base sm:text-lg text-gray-300 mb-10 max-w-2xl mx-auto">
-                Discover how to leverage Samsung's revolutionary AI camera features for professional content creation, instant e-commerce product recognition, and supercharging your daily productivity with seamless scanning and translation.
-                This is the essential guide for maximizing your Galaxy device's new AI capabilities.
+            <p class="text-xl md:text-2xl mb-10 max-w-3xl mx-auto opacity-90">
+                Unlock every achievement, discover every secret, and conquer Los Santos efficiently with AI-powered precision. Designed for the ultimate gamer, built for productivity.
             </p>
 
-            <!-- Limited Time Discount & Countdown -->
-            <div class="bg-purple-800/60 border border-purple-600 rounded-lg p-6 mb-10 shadow-lg animate-pulse">
-                <p class="text-3xl sm:text-4xl font-bold text-yellow-300 mb-3 uppercase">
-                    Limited Time Offer!
-                </p>
-                <p class="text-lg sm:text-xl text-white mb-4">
-                    Grab your copy at a special launch price!
-                </p>
-                <div id="countdown" class="flex justify-center items-center space-x-4 text-white text-3xl sm:text-4xl lg:text-5xl font-extrabold">
-                    <div class="flex flex-col items-center">
-                        <span id="days" class="bg-gray-900 px-4 py-2 rounded-lg">00</span>
-                        <span class="text-sm mt-1 text-gray-300">Days</span>
+            <!-- Limited Time Offer & Countdown -->
+            <div class="bg-slate-800/70 p-6 sm:p-8 rounded-lg mb-12 max-w-2xl mx-auto shadow-xl border border-purple-500/50">
+                <h3 class="text-yellow-400 text-2xl sm:text-3xl font-bold mb-4">Exclusive Launch Offer Ends In:</h3>
+                <div id="countdown" class="flex justify-center gap-4 sm:gap-6 lg:gap-8 text-white font-mono font-bold">
+                    <div class="countdown-item flex flex-col items-center">
+                        <span class="text-4xl sm:text-5xl lg:text-6xl" id="days">00</span>
+                        <span class="text-sm sm:text-base opacity-80">Days</span>
                     </div>
-                    <span class="text-purple-300">:</span>
-                    <div class="flex flex-col items-center">
-                        <span id="hours" class="bg-gray-900 px-4 py-2 rounded-lg">00</span>
-                        <span class="text-sm mt-1 text-gray-300">Hours</span>
+                    <div class="countdown-item flex flex-col items-center">
+                        <span class="text-4xl sm:text-5xl lg:text-6xl" id="hours">00</span>
+                        <span class="text-sm sm:text-base opacity-80">Hours</span>
                     </div>
-                    <span class="text-purple-300">:</span>
-                    <div class="flex flex-col items-center">
-                        <span id="minutes" class="bg-gray-900 px-4 py-2 rounded-lg">00</span>
-                        <span class="text-sm mt-1 text-gray-300">Minutes</span>
+                    <div class="countdown-item flex flex-col items-center">
+                        <span class="text-4xl sm:text-5xl lg:text-6xl" id="minutes">00</span>
+                        <span class="text-sm sm:text-base opacity-80">Minutes</span>
                     </div>
-                    <span class="text-purple-300">:</span>
-                    <div class="flex flex-col items-center">
-                        <span id="seconds" class="bg-gray-900 px-4 py-2 rounded-lg">00</span>
-                        <span class="text-sm mt-1 text-gray-300">Seconds</span>
+                    <div class="countdown-item flex flex-col items-center">
+                        <span class="text-4xl sm:text-5xl lg:text-6xl" id="seconds">00</span>
+                        <span class="text-sm sm:text-base opacity-80">Seconds</span>
                     </div>
                 </div>
+                <p class="text-sm mt-4 text-slate-300">Join the waitlist now to secure this limited-time early bird pricing and exclusive launch bonuses!</p>
             </div>
 
-            <a href="#access-form" class="gradient-button text-white font-bold py-4 px-10 rounded-full text-xl sm:text-2xl hover:scale-105 transition-transform duration-300 shadow-xl inline-block">
-                Get Instant Access Now!
+            <a href="#waitlist" class="btn-primary">
+                Join the Waitlist & Get Early Access Perks
             </a>
         </div>
-    </header>
+    </section>
 
     <!-- Features Section -->
-    <section class="py-16 px-4 sm:px-8 md:px-12 bg-gray-900">
-        <div class="max-w-screen-xl mx-auto text-center">
-            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-12 gradient-text pb-2">
-                What You'll Master
-            </h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Feature 1 -->
-                <div class="bg-gray-800 p-8 rounded-lg shadow-lg border border-purple-700 hover:scale-105 transition-transform duration-300">
-                    <svg class="w-16 h-16 mx-auto mb-6 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
-                    <h3 class="text-2xl font-semibold mb-4 text-white">Professional Content Creation</h3>
-                    <p class="text-gray-300">
-                        Transform your Samsung Galaxy into a pro-grade studio. Learn AI-powered shooting techniques, intelligent composition, and post-processing secrets for stunning visuals. Includes exclusive presets for popular AI editing apps.
-                    </p>
+    <section id="features" class="py-16 md:py-24 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="font-bold mb-4 text-purple-400">Revolutionize Your GTA 6 Journey</h2>
+            <p class="text-xl md:text-2xl max-w-3xl mx-auto mb-16 text-slate-300">
+                The GTA 6 Accelerator is more than a guide – it's your personal AI co-pilot designed for ultimate gaming productivity and unrivaled completion speed.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12">
+                <!-- Feature 1: AI-Powered Route Optimization -->
+                <div class="bg-slate-800 p-8 rounded-lg shadow-xl border border-slate-700 transform hover:scale-105 transition duration-300 ease-in-out">
+                    <div class="feature-icon mb-4">🚀</div>
+                    <h3 class="font-bold text-2xl mb-3 text-purple-300">AI-Powered Route Optimization</h3>
+                    <p class="text-slate-300">Our intelligent algorithms map the most efficient paths for every collectible and challenge, cutting down your completion time dramatically.</p>
                 </div>
-                <!-- Feature 2 -->
-                <div class="bg-gray-800 p-8 rounded-lg shadow-lg border border-purple-700 hover:scale-105 transition-transform duration-300">
-                    <svg class="w-16 h-16 mx-auto mb-6 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
-                    <h3 class="text-2xl font-semibold mb-4 text-white">E-commerce Product Recognition</h3>
-                    <p class="text-gray-300">
-                        Revolutionize your online store or side hustle. Instantly recognize products, extract key details, and optimize images for listings with AI, saving hours on inventory management and content creation.
-                    </p>
+                <!-- Feature 2: Real-Time Progress Tracking -->
+                <div class="bg-slate-800 p-8 rounded-lg shadow-xl border border-slate-700 transform hover:scale-105 transition duration-300 ease-in-out">
+                    <div class="feature-icon mb-4">📊</div>
+                    <h3 class="font-bold text-2xl mb-3 text-purple-300">Real-Time Progress Tracking</h3>
+                    <p class="text-slate-300">Never lose your way. Sync your game progress and always know what's next on your journey to 100% with live updates.</p>
                 </div>
-                <!-- Feature 3 -->
-                <div class="bg-gray-800 p-8 rounded-lg shadow-lg border border-purple-700 hover:scale-105 transition-transform duration-300">
-                    <svg class="w-16 h-16 mx-auto mb-6 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 13h6m-3-3v6m5 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
-                    <h3 class="text-2xl font-semibold mb-4 text-white">Daily Productivity & Organization</h3>
-                    <p class="text-gray-300">
-                        Streamline your everyday. Utilize AI for lightning-fast document scanning, accurate text translation on the fly, and intelligent organization of your digital life directly from your camera.
-                    </p>
+                <!-- Feature 3: Custom Checklists & Goals -->
+                <div class="bg-slate-800 p-8 rounded-lg shadow-xl border border-slate-700 transform hover:scale-105 transition duration-300 ease-in-out">
+                    <div class="feature-icon mb-4">✅</div>
+                    <h3 class="font-bold text-2xl mb-3 text-purple-300">Custom Checklists & Goals</h3>
+                    <p class="text-slate-300">Tailor your completion strategy. Create personalized checklists and track specific objectives with unparalleled ease.</p>
+                </div>
+                <!-- Feature 4: Exclusive Video Walkthroughs -->
+                <div class="bg-slate-800 p-8 rounded-lg shadow-xl border border-slate-700 transform hover:scale-105 transition duration-300 ease-in-out">
+                    <div class="feature-icon mb-4">📺</div>
+                    <h3 class="font-bold text-2xl mb-3 text-purple-300">Exclusive Video Walkthroughs</h3>
+                    <p class="text-slate-300">Stuck on a tricky mission or a hidden collectible? Access premium, in-depth video guides for every challenging section.</p>
+                </div>
+                <!-- Feature 5: Time-Saving Productivity Focus -->
+                <div class="bg-slate-800 p-8 rounded-lg shadow-xl border border-slate-700 transform hover:scale-105 transition duration-300 ease-in-out">
+                    <div class="feature-icon mb-4">⏱️</div>
+                    <h3 class="font-bold text-2xl mb-3 text-purple-300">Time-Saving Productivity Focus</h3>
+                    <p class="text-slate-300">Spend less time searching, more time playing. The Accelerator is built to achieve 100% faster, making gaming more rewarding.</p>
+                </div>
+                <!-- Feature 6: Platinum Trophy Guaranteed -->
+                <div class="bg-slate-800 p-8 rounded-lg shadow-xl border border-slate-700 transform hover:scale-105 transition duration-300 ease-in-out">
+                    <div class="feature-icon mb-4">🏆</div>
+                    <h3 class="font-bold text-2xl mb-3 text-purple-300">Platinum Trophy Guaranteed</h3>
+                    <p class="text-slate-300">Follow our optimized path and unlock that coveted Platinum Trophy with confidence and ease. We make perfection achievable.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Call to Action / Access Form Section -->
-    <section id="access-form" class="py-16 px-4 sm:px-8 md:px-12 bg-gray-950">
-        <div class="max-w-2xl mx-auto text-center bg-gray-800 p-8 sm:p-10 md:p-12 rounded-lg shadow-2xl border border-purple-700">
-            <h2 class="text-3xl sm:text-4xl font-bold mb-6 gradient-text pb-2">
-                Don't Miss Out on This AI Revolution!
-            </h2>
-            <p class="text-lg sm:text-xl text-gray-300 mb-8">
-                Future-proof your skills and elevate your digital presence. Get instant access to "Unlock Your Galaxy's AI Vision" today.
+    <!-- Waitlist Form Section -->
+    <section id="waitlist" class="py-16 md:py-24 bg-slate-950 text-white">
+        <div class="max-w-xl mx-auto px-6 text-center">
+            <h2 class="font-bold mb-4 text-yellow-400">Don't Miss Out! Join the Exclusive Waitlist</h2>
+            <p class="text-xl md:text-2xl max-w-2xl mx-auto mb-10 text-slate-300">
+                Be among the first to experience the GTA 6 Accelerator. Join now to secure exclusive early access, special launch discounts, and product updates.
             </p>
-            <form class="space-y-6">
-                <div>
-                    <input type="email" placeholder="Enter your best email address" class="w-full p-4 bg-gray-700 border border-purple-600 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500 text-white text-lg" required>
+
+            <form action="#" method="POST" class="bg-slate-800 p-8 rounded-lg shadow-2xl border border-purple-600/50">
+                <div class="mb-6">
+                    <label for="name" class="block text-left text-slate-300 text-sm font-semibold mb-2">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="John Doe" class="input-field" required>
                 </div>
-                <div>
-                    <button type="submit" class="gradient-button w-full text-white font-bold py-4 px-6 rounded-md text-xl sm:text-2xl hover:scale-105 transition-transform duration-300 shadow-xl">
-                        Claim Your Discounted Access
-                    </button>
+                <div class="mb-6">
+                    <label for="email" class="block text-left text-slate-300 text-sm font-semibold mb-2">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="john.doe@example.com" class="input-field" required>
                 </div>
+                <button type="submit" class="btn-primary w-full">
+                    Join the VIP Waitlist Now!
+                </button>
+                <p class="text-xs text-slate-400 mt-4">We respect your privacy. Your information will not be shared. <a href="#" class="text-purple-400 hover:underline">Privacy Policy</a>.</p>
             </form>
-            <p class="text-sm text-gray-400 mt-6">
-                Your privacy is important to us. We will never share your email.
-            </p>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="bg-gray-900 py-8 px-4 sm:px-8 text-center text-gray-400 text-sm">
-        <p>&copy; 2023 Digital Education Authority. All rights reserved.</p>
-        <p class="mt-2">"Unlock Your Galaxy's AI Vision" is an independent guide and is not affiliated with Samsung Electronics.</p>
+    <footer class="bg-slate-900 py-8 text-center text-slate-400 text-sm">
+        <div class="max-w-7xl mx-auto px-6">
+            <p>&copy; 2023 GTA 6 Completion Accelerator. All rights reserved.</p>
+            <p class="mt-2">Disclaimer: This product is an independent digital guide/companion app and is not endorsed by or affiliated with Rockstar Games or Take-Two Interactive. "GTA 6" is a trademark of Take-Two Interactive.</p>
+        </div>
     </footer>
 
+    <!-- Countdown Timer JavaScript -->
     <script>
-        // Set the date we're counting down to (e.g., 7 days from now)
-        const countdownDate = new Date();
-        countdownDate.setDate(countdownDate.getDate() + 7); // Set to 7 days from now
+        document.addEventListener('DOMContentLoaded', function() {
+            // Set the date we're counting down to (e.g., 14 days from now for a 'short-term subscription' / peak interest)
+            const twoWeeksFromNow = new Date();
+            twoWeeksFromNow.setDate(twoWeeksFromNow.getDate() + 14); // Example: 14 days from the current date
 
-        const x = setInterval(function() {
-            const now = new Date().getTime();
-            const distance = countdownDate - now;
+            const countDownDate = twoWeeksFromNow.getTime();
 
-            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
-            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
-            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+            // Update the count down every 1 second
+            const x = setInterval(function() {
 
-            // Display the result in the elements
-            document.getElementById("days").innerHTML = String(days).padStart(2, '0');
-            document.getElementById("hours").innerHTML = String(hours).padStart(2, '0');
-            document.getElementById("minutes").innerHTML = String(minutes).padStart(2, '0');
-            document.getElementById("seconds").innerHTML = String(seconds).padStart(2, '0');
+                // Get today's date and time
+                const now = new Date().getTime();
 
-            // If the countdown is finished, write some text
-            if (distance < 0) {
-                clearInterval(x);
-                document.getElementById("countdown").innerHTML = "<p class='text-red-500 text-3xl font-bold'>OFFER EXPIRED!</p>";
-                // Optionally disable the button or change its text
-                document.querySelector('a[href="#access-form"]').innerHTML = "Offer Expired - Learn More";
-                document.querySelector('a[href="#access-form"]').classList.remove('gradient-button');
-                document.querySelector('a[href="#access-form"]').classList.add('bg-gray-600', 'cursor-not-allowed');
-                document.querySelector('button[type="submit"]').innerHTML = "Offer Expired - Get Updates";
-                document.querySelector('button[type="submit"]').classList.remove('gradient-button');
-                document.querySelector('button[type="submit"]').classList.add('bg-gray-600', 'cursor-not-allowed');
-            }
-        }, 1000);
+                // Find the distance between now and the count down date
+                const distance = countDownDate - now;
+
+                // Time calculations for days, hours, minutes and seconds
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                // Display the result in the element with id="countdown"
+                if (document.getElementById("days")) { // Check if elements exist before updating
+                    document.getElementById("days").innerHTML = String(days).padStart(2, '0');
+                    document.getElementById("hours").innerHTML = String(hours).padStart(2, '0');
+                    document.getElementById("minutes").innerHTML = String(minutes).padStart(2, '0');
+                    document.getElementById("seconds").innerHTML = String(seconds).padStart(2, '0');
+                }
+
+                // If the count down is finished, write some text
+                if (distance < 0) {
+                    clearInterval(x);
+                    const countdownElement = document.getElementById("countdown");
+                    if (countdownElement) {
+                        countdownElement.innerHTML = `<span class="text-red-500 text-3xl sm:text-4xl font-bold">Offer Expired!</span>`;
+                    }
+                    // Optionally disable the waitlist button or change its text
+                    const waitlistBtn = document.querySelector('.btn-primary');
+                    if (waitlistBtn) {
+                        waitlistBtn.textContent = "Join Regular Waitlist";
+                        waitlistBtn.classList.add('opacity-50', 'cursor-not-allowed'); // Visually indicate it's different
+                        waitlistBtn.classList.remove('transform', 'hover:-translate-y-1'); // Remove hover effect
+                    }
+                    const offerText = document.querySelector('.bg-slate-800/70 p-6 sm:p-8 p');
+                    if(offerText) {
+                        offerText.textContent = "The exclusive launch offer has ended. You can still join the waitlist for future updates.";
+                    }
+                }
+            }, 1000);
+        });
     </script>
+
 </body>
 </html>
