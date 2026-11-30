@@ -1,236 +1,210 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GTA 6 100% Completion & Platinum Trophy Accelerator</title>
+    <title>Secure Your RuneScape Account NOW - Limited Time Offer!</title>
+    <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
-        /* Custom styles for dark mode and premium feel */
+        /* Custom styles for dark mode and responsiveness */
         body {
-            font-family: 'Inter', sans-serif; /* A modern, clean font */
-            background-color: #0f172a; /* Slate-900 equivalent */
-            color: #e2e8f0; /* Slate-200 equivalent */
+            font-family: 'Inter', sans-serif;
+            @apply bg-gray-900 text-gray-100;
         }
-        .hero-background {
-            background-image: url('https://source.unsplash.com/1600x900/?A,tech');
+
+        .hero-bg {
+            background-image: url('https://source.unsplash.com/1600x900/?The,tech');
             background-size: cover;
             background-position: center;
-            background-repeat: no-repeat;
+            background-attachment: fixed; /* Optional: for parallax-like effect */
+            height: 100vh; /* Full viewport height */
+            position: relative;
         }
-        .gradient-overlay {
-            background: linear-gradient(to bottom, rgba(15, 23, 42, 0.6) 0%, rgba(15, 23, 42, 0.9) 100%);
+
+        .hero-overlay {
+            @apply absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center p-4 md:p-8;
         }
-        .btn-primary {
-            @apply bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-700 hover:to-indigo-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 ease-in-out transform hover:-translate-y-1;
+
+        .cta-button {
+            @apply bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg shadow-lg transition duration-300 ease-in-out text-lg md:text-xl transform hover:scale-105;
         }
+
+        .feature-card {
+            @apply bg-gray-800 p-6 rounded-xl shadow-xl border border-gray-700 transform hover:scale-105 transition duration-300 ease-in-out;
+        }
+
         .input-field {
-            @apply w-full p-3 bg-slate-700 border border-slate-600 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500 text-white placeholder-slate-400;
+            @apply w-full p-3 bg-gray-700 border border-gray-600 rounded-md text-gray-100 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent;
         }
-        .feature-icon {
-            @apply text-purple-400 text-5xl mb-4;
+        
+        /* Countdown Placeholder Styling */
+        .countdown-timer {
+            @apply text-red-400 text-3xl md:text-4xl font-extrabold tracking-wide mt-4;
+            text-shadow: 0 0 10px rgba(255,0,0,0.5);
         }
-        /* Fluid typography */
-        h1 {
-            font-size: clamp(2.5rem, 6vw, 4.5rem); /* Responsive H1 */
-        }
-        h2 {
-            font-size: clamp(2rem, 4.5vw, 3.5rem); /* Responsive H2 */
-        }
-        h3 {
-            font-size: clamp(1.5rem, 3vw, 2.5rem); /* Responsive H3 */
-        }
-        p {
-            font-size: clamp(1rem, 2vw, 1.25rem); /* Responsive P */
-        }
-        .countdown-item span {
-            font-size: clamp(1.5rem, 5vw, 4rem);
-        }
+
+        /* Responsive text sizes using fluid typography concepts */
+        h1 { @apply text-4xl sm:text-5xl lg:text-6xl xl:text-7xl leading-tight; }
+        h2 { @apply text-3xl sm:text-4xl lg:text-5xl; }
+        h3 { @apply text-2xl sm:text-3xl; }
+        p { @apply text-base sm:text-lg; }
     </style>
-    <!-- Preconnect for Google Fonts for 'Inter' -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
     <!-- Hero Section -->
-    <section class="hero-background relative min-h-screen flex items-center justify-center text-center">
-        <div class="gradient-overlay absolute inset-0"></div>
-        <div class="relative z-10 max-w-7xl mx-auto px-6 py-20 lg:py-32 text-white">
-            <h1 class="font-extrabold leading-tight mb-6 tracking-tight">
-                Master GTA 6 in Record Time: <br class="hidden sm:inline"> The Ultimate 100% Completion Accelerator
-            </h1>
-            <p class="text-xl md:text-2xl mb-10 max-w-3xl mx-auto opacity-90">
-                Unlock every achievement, discover every secret, and conquer Los Santos efficiently with AI-powered precision. Designed for the ultimate gamer, built for productivity.
-            </p>
-
-            <!-- Limited Time Offer & Countdown -->
-            <div class="bg-slate-800/70 p-6 sm:p-8 rounded-lg mb-12 max-w-2xl mx-auto shadow-xl border border-purple-500/50">
-                <h3 class="text-yellow-400 text-2xl sm:text-3xl font-bold mb-4">Exclusive Launch Offer Ends In:</h3>
-                <div id="countdown" class="flex justify-center gap-4 sm:gap-6 lg:gap-8 text-white font-mono font-bold">
-                    <div class="countdown-item flex flex-col items-center">
-                        <span class="text-4xl sm:text-5xl lg:text-6xl" id="days">00</span>
-                        <span class="text-sm sm:text-base opacity-80">Days</span>
+    <header class="hero-bg">
+        <div class="hero-overlay">
+            <div class="text-center max-w-4xl space-y-6">
+                <h1 class="font-extrabold text-white">
+                    RuneScape Breach Alert: <br><span class="text-blue-400">Reclaim & Fortify Your Account NOW!</span>
+                </h1>
+                <p class="text-gray-300 text-lg md:text-xl leading-relaxed">
+                    The official word is clear: Change your password. But is that enough? Uncover the comprehensive steps to defend your digital legacy in Gielinor.
+                </p>
+                <h2 class="text-blue-300 font-semibold mt-4 text-2xl md:text-3xl">
+                    Introducing: The Ultimate RuneScape Post-Breach Security & Recovery Kit
+                </h2>
+                
+                <!-- Limited Time Offer & Countdown Placeholder -->
+                <div class="bg-gray-800 p-4 md:p-6 rounded-lg shadow-inner border border-red-500 max-w-md mx-auto mt-8">
+                    <p class="text-red-300 font-bold text-xl md:text-2xl animate-pulse">
+                        ⚠️ LIMITED TIME OFFER! ⚠️
+                    </p>
+                    <p class="text-gray-300 text-lg mt-2">
+                        Ensure Your Account's Safety Before It's Too Late!
+                    </p>
+                    <!-- This section implies a countdown. For a real countdown, JavaScript would be required. -->
+                    <div class="countdown-timer flex justify-center space-x-4 mt-4">
+                        <span class="block">02<span class="text-base block font-normal">Days</span></span>
+                        <span class="block">18<span class="text-base block font-normal">Hrs</span></span>
+                        <span class="block">34<span class="text-base block font-normal">Mins</span></span>
+                        <span class="block">59<span class="text-base block font-normal">Secs</span></span>
                     </div>
-                    <div class="countdown-item flex flex-col items-center">
-                        <span class="text-4xl sm:text-5xl lg:text-6xl" id="hours">00</span>
-                        <span class="text-sm sm:text-base opacity-80">Hours</span>
-                    </div>
-                    <div class="countdown-item flex flex-col items-center">
-                        <span class="text-4xl sm:text-5xl lg:text-6xl" id="minutes">00</span>
-                        <span class="text-sm sm:text-base opacity-80">Minutes</span>
-                    </div>
-                    <div class="countdown-item flex flex-col items-center">
-                        <span class="text-4xl sm:text-5xl lg:text-6xl" id="seconds">00</span>
-                        <span class="text-sm sm:text-base opacity-80">Seconds</span>
-                    </div>
+                    <p class="text-xs text-gray-500 mt-2">Offer ends dynamically. Act fast!</p>
                 </div>
-                <p class="text-sm mt-4 text-slate-300">Join the waitlist now to secure this limited-time early bird pricing and exclusive launch bonuses!</p>
-            </div>
 
-            <a href="#waitlist" class="btn-primary">
-                Join the Waitlist & Get Early Access Perks
-            </a>
+                <a href="#waitlist-form" class="cta-button mt-10">
+                    Secure My RuneScape Account Today!
+                </a>
+            </div>
         </div>
-    </section>
+    </header>
 
     <!-- Features Section -->
-    <section id="features" class="py-16 md:py-24 bg-slate-900 text-white">
-        <div class="max-w-7xl mx-auto px-6 text-center">
-            <h2 class="font-bold mb-4 text-purple-400">Revolutionize Your GTA 6 Journey</h2>
-            <p class="text-xl md:text-2xl max-w-3xl mx-auto mb-16 text-slate-300">
-                The GTA 6 Accelerator is more than a guide – it's your personal AI co-pilot designed for ultimate gaming productivity and unrivaled completion speed.
-            </p>
+    <section class="py-16 md:py-24 bg-gray-900">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-white font-bold mb-12">
+                What's Inside The Ultimate Security & Recovery Kit?
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="feature-card">
+                    <div class="text-blue-400 text-5xl mb-4">
+                        🛡️
+                    </div>
+                    <h3 class="text-white font-semibold mb-3">Instant Account Recovery</h3>
+                    <p class="text-gray-400">
+                        Step-by-step guides to regain access to compromised accounts quickly and efficiently, minimizing downtime and loss.
+                    </p>
+                </div>
+                
+                <!-- Feature 2 -->
+                <div class="feature-card">
+                    <div class="text-blue-400 text-5xl mb-4">
+                        🎣
+                    </div>
+                    <h3 class="text-white font-semibold mb-3">Advanced Phishing Detection</h3>
+                    <p class="text-gray-400">
+                        Learn to identify and avoid sophisticated phishing attempts and malicious links targeting RuneScape players, keeping your credentials safe.
+                    </p>
+                </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12">
-                <!-- Feature 1: AI-Powered Route Optimization -->
-                <div class="bg-slate-800 p-8 rounded-lg shadow-xl border border-slate-700 transform hover:scale-105 transition duration-300 ease-in-out">
-                    <div class="feature-icon mb-4">🚀</div>
-                    <h3 class="font-bold text-2xl mb-3 text-purple-300">AI-Powered Route Optimization</h3>
-                    <p class="text-slate-300">Our intelligent algorithms map the most efficient paths for every collectible and challenge, cutting down your completion time dramatically.</p>
+                <!-- Feature 3 -->
+                <div class="feature-card">
+                    <div class="text-blue-400 text-5xl mb-4">
+                        🔒
+                    </div>
+                    <h3 class="text-white font-semibold mb-3">Long-Term Protection Strategies</h3>
+                    <p class="text-gray-400">
+                        Implement expert-level security measures, including 2FA best practices, unique password generation, and ongoing monitoring.
+                    </p>
                 </div>
-                <!-- Feature 2: Real-Time Progress Tracking -->
-                <div class="bg-slate-800 p-8 rounded-lg shadow-xl border border-slate-700 transform hover:scale-105 transition duration-300 ease-in-out">
-                    <div class="feature-icon mb-4">📊</div>
-                    <h3 class="font-bold text-2xl mb-3 text-purple-300">Real-Time Progress Tracking</h3>
-                    <p class="text-slate-300">Never lose your way. Sync your game progress and always know what's next on your journey to 100% with live updates.</p>
+
+                <!-- Feature 4 -->
+                <div class="feature-card">
+                    <div class="text-blue-400 text-5xl mb-4">
+                        💰
+                    </div>
+                    <h3 class="text-white font-semibold mb-3">Asset Protection & Inventory Safeguard</h3>
+                    <p class="text-gray-400">
+                        Techniques to protect your hard-earned gold, items, and rare drops from unauthorized access and ensure your inventory remains intact.
+                    </p>
                 </div>
-                <!-- Feature 3: Custom Checklists & Goals -->
-                <div class="bg-slate-800 p-8 rounded-lg shadow-xl border border-slate-700 transform hover:scale-105 transition duration-300 ease-in-out">
-                    <div class="feature-icon mb-4">✅</div>
-                    <h3 class="font-bold text-2xl mb-3 text-purple-300">Custom Checklists & Goals</h3>
-                    <p class="text-slate-300">Tailor your completion strategy. Create personalized checklists and track specific objectives with unparalleled ease.</p>
+
+                <!-- Feature 5 -->
+                <div class="feature-card">
+                    <div class="text-blue-400 text-5xl mb-4">
+                        🚨
+                    </div>
+                    <h3 class="text-white font-semibold mb-3">Post-Breach Damage Control</h3>
+                    <p class="text-gray-400">
+                        A systematic approach to assess the damage, revoke malicious access, and restore your account to its pre-breach state with confidence.
+                    </p>
                 </div>
-                <!-- Feature 4: Exclusive Video Walkthroughs -->
-                <div class="bg-slate-800 p-8 rounded-lg shadow-xl border border-slate-700 transform hover:scale-105 transition duration-300 ease-in-out">
-                    <div class="feature-icon mb-4">📺</div>
-                    <h3 class="font-bold text-2xl mb-3 text-purple-300">Exclusive Video Walkthroughs</h3>
-                    <p class="text-slate-300">Stuck on a tricky mission or a hidden collectible? Access premium, in-depth video guides for every challenging section.</p>
-                </div>
-                <!-- Feature 5: Time-Saving Productivity Focus -->
-                <div class="bg-slate-800 p-8 rounded-lg shadow-xl border border-slate-700 transform hover:scale-105 transition duration-300 ease-in-out">
-                    <div class="feature-icon mb-4">⏱️</div>
-                    <h3 class="font-bold text-2xl mb-3 text-purple-300">Time-Saving Productivity Focus</h3>
-                    <p class="text-slate-300">Spend less time searching, more time playing. The Accelerator is built to achieve 100% faster, making gaming more rewarding.</p>
-                </div>
-                <!-- Feature 6: Platinum Trophy Guaranteed -->
-                <div class="bg-slate-800 p-8 rounded-lg shadow-xl border border-slate-700 transform hover:scale-105 transition duration-300 ease-in-out">
-                    <div class="feature-icon mb-4">🏆</div>
-                    <h3 class="font-bold text-2xl mb-3 text-purple-300">Platinum Trophy Guaranteed</h3>
-                    <p class="text-slate-300">Follow our optimized path and unlock that coveted Platinum Trophy with confidence and ease. We make perfection achievable.</p>
+
+                <!-- Feature 6 -->
+                <div class="feature-card">
+                    <div class="text-blue-400 text-5xl mb-4">
+                        📚
+                    </div>
+                    <h3 class="text-white font-semibold mb-3">Exclusive Video Tutorials & PDF Guide</h3>
+                    <p class="text-gray-400">
+                        Easy-to-follow video walkthroughs and a detailed PDF guide, accessible anytime, anywhere, designed for all levels of technical expertise.
+                    </p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Waitlist Form Section -->
-    <section id="waitlist" class="py-16 md:py-24 bg-slate-950 text-white">
-        <div class="max-w-xl mx-auto px-6 text-center">
-            <h2 class="font-bold mb-4 text-yellow-400">Don't Miss Out! Join the Exclusive Waitlist</h2>
-            <p class="text-xl md:text-2xl max-w-2xl mx-auto mb-10 text-slate-300">
-                Be among the first to experience the GTA 6 Accelerator. Join now to secure exclusive early access, special launch discounts, and product updates.
+    <section id="waitlist-form" class="py-16 md:py-24 bg-gray-800">
+        <div class="container mx-auto px-4 text-center max-w-2xl">
+            <h2 class="text-white font-bold mb-6">
+                Don't Wait Until It's Too Late. Secure Your Kit.
+            </h2>
+            <p class="text-gray-300 text-lg md:text-xl mb-10">
+                Be the first to get 'The Ultimate RuneScape Post-Breach Security & Recovery Kit' upon release. Join our priority waitlist for exclusive early access, updates, and further security tips.
             </p>
 
-            <form action="#" method="POST" class="bg-slate-800 p-8 rounded-lg shadow-2xl border border-purple-600/50">
-                <div class="mb-6">
-                    <label for="name" class="block text-left text-slate-300 text-sm font-semibold mb-2">Full Name</label>
-                    <input type="text" id="name" name="name" placeholder="John Doe" class="input-field" required>
+            <form action="#" method="POST" class="bg-gray-900 p-8 rounded-xl shadow-2xl border border-gray-700 space-y-6">
+                <div>
+                    <label for="full-name" class="sr-only">Full Name</label>
+                    <input type="text" id="full-name" name="full_name" placeholder="Your Full Name" required class="input-field">
                 </div>
-                <div class="mb-6">
-                    <label for="email" class="block text-left text-slate-300 text-sm font-semibold mb-2">Email Address</label>
-                    <input type="email" id="email" name="email" placeholder="john.doe@example.com" class="input-field" required>
+                <div>
+                    <label for="email-address" class="sr-only">Email Address</label>
+                    <input type="email" id="email-address" name="email_address" placeholder="Your Email Address" required class="input-field">
                 </div>
-                <button type="submit" class="btn-primary w-full">
-                    Join the VIP Waitlist Now!
-                </button>
-                <p class="text-xs text-slate-400 mt-4">We respect your privacy. Your information will not be shared. <a href="#" class="text-purple-400 hover:underline">Privacy Policy</a>.</p>
+                <div>
+                    <button type="submit" class="cta-button w-full">
+                        Join Priority Waitlist
+                    </button>
+                </div>
+                <p class="text-xs text-gray-500 mt-4">
+                    We value your privacy. Your information will only be used to send you updates about the security kit.
+                </p>
             </form>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="bg-slate-900 py-8 text-center text-slate-400 text-sm">
-        <div class="max-w-7xl mx-auto px-6">
-            <p>&copy; 2023 GTA 6 Completion Accelerator. All rights reserved.</p>
-            <p class="mt-2">Disclaimer: This product is an independent digital guide/companion app and is not endorsed by or affiliated with Rockstar Games or Take-Two Interactive. "GTA 6" is a trademark of Take-Two Interactive.</p>
+    <footer class="bg-gray-950 py-8 text-center text-gray-500 text-sm">
+        <div class="container mx-auto px-4">
+            <p>&copy; 2023 Digital Education Authority. All rights reserved. | Not affiliated with Jagex or RuneScape.</p>
         </div>
     </footer>
-
-    <!-- Countdown Timer JavaScript -->
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            // Set the date we're counting down to (e.g., 14 days from now for a 'short-term subscription' / peak interest)
-            const twoWeeksFromNow = new Date();
-            twoWeeksFromNow.setDate(twoWeeksFromNow.getDate() + 14); // Example: 14 days from the current date
-
-            const countDownDate = twoWeeksFromNow.getTime();
-
-            // Update the count down every 1 second
-            const x = setInterval(function() {
-
-                // Get today's date and time
-                const now = new Date().getTime();
-
-                // Find the distance between now and the count down date
-                const distance = countDownDate - now;
-
-                // Time calculations for days, hours, minutes and seconds
-                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
-                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
-                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
-
-                // Display the result in the element with id="countdown"
-                if (document.getElementById("days")) { // Check if elements exist before updating
-                    document.getElementById("days").innerHTML = String(days).padStart(2, '0');
-                    document.getElementById("hours").innerHTML = String(hours).padStart(2, '0');
-                    document.getElementById("minutes").innerHTML = String(minutes).padStart(2, '0');
-                    document.getElementById("seconds").innerHTML = String(seconds).padStart(2, '0');
-                }
-
-                // If the count down is finished, write some text
-                if (distance < 0) {
-                    clearInterval(x);
-                    const countdownElement = document.getElementById("countdown");
-                    if (countdownElement) {
-                        countdownElement.innerHTML = `<span class="text-red-500 text-3xl sm:text-4xl font-bold">Offer Expired!</span>`;
-                    }
-                    // Optionally disable the waitlist button or change its text
-                    const waitlistBtn = document.querySelector('.btn-primary');
-                    if (waitlistBtn) {
-                        waitlistBtn.textContent = "Join Regular Waitlist";
-                        waitlistBtn.classList.add('opacity-50', 'cursor-not-allowed'); // Visually indicate it's different
-                        waitlistBtn.classList.remove('transform', 'hover:-translate-y-1'); // Remove hover effect
-                    }
-                    const offerText = document.querySelector('.bg-slate-800/70 p-6 sm:p-8 p');
-                    if(offerText) {
-                        offerText.textContent = "The exclusive launch offer has ended. You can still join the waitlist for future updates.";
-                    }
-                }
-            }, 1000);
-        });
-    </script>
 
 </body>
 </html>
