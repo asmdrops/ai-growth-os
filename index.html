@@ -1,180 +1,174 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI-Rank: Dominate Google's AI Overviews & AI Mode</title>
-    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <title>LocalMatrix — Secure Local AI Dashboard & Provisioning Engine</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        darkbg: '#0a0f1d',
+                        cardbg: '#111827',
+                        accent: '#3b82f6',
+                        accenthover: '#2563eb'
+                    }
+                }
+            }
+        }
+    </script>
     <style>
-        /* Custom styles for gradients and potential animations */
-        .bg-hero-image {
-            background-image: url('https://source.unsplash.com/1600x900/?A,tech');
-            background-size: cover;
-            background-position: center;
-        }
-        .gradient-overlay {
-            background: linear-gradient(to bottom, rgba(17, 24, 39, 0.8) 0%, rgba(17, 24, 39, 0.95) 100%);
-        }
-        .btn-primary {
-            @apply bg-purple-600 hover:bg-purple-700 text-white font-bold py-3 px-8 rounded-full transition duration-300 ease-in-out transform hover:scale-105 shadow-lg;
-        }
-        .feature-icon {
-            @apply text-purple-400 text-4xl mb-4; /* Using emojis for icon visual effect */
-        }
-        input[type="email"] {
-            @apply bg-gray-700 border border-gray-600 text-gray-100 rounded-lg focus:ring-purple-500 focus:border-purple-500 block w-full p-3 shadow-md;
-        }
-        .countdown-segment {
-            @apply flex flex-col items-center justify-center p-3 sm:p-4 bg-gray-800 bg-opacity-70 backdrop-filter backdrop-blur-sm rounded-lg shadow-inner;
-        }
-        .countdown-value {
-            @apply text-3xl sm:text-4xl font-extrabold text-white;
-        }
-        .countdown-label {
-            @apply text-sm sm:text-base text-gray-400 mt-1;
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
         }
     </style>
 </head>
-<body class="bg-gray-900 text-gray-100 font-sans antialiased">
+<body class="bg-darkbg text-gray-100 antialiased selection:bg-accent selection:text-white">
+
+    <!-- Top Banner: Limited Time Conversion Booster -->
+    <div class="bg-gradient-to-r from-blue-600 to-indigo-600 text-white text-xs sm:text-sm font-medium py-2.5 px-4 text-center relative z-50 flex flex-wrap items-center justify-center gap-2">
+        <span>⚡ Early Access Founder Pricing: <strong>50% OFF</strong> for the next cohort.</span>
+        <span id="countdown" class="bg-black/35 px-2.5 py-1 rounded font-mono font-bold tracking-wider">04h : 59m : 59s</span>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-40 backdrop-blur-md bg-darkbg/80 border-b border-gray-800/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="h-10 w-10 rounded-xl bg-gradient-to-tr from-accent to-indigo-500 flex items-center justify-center shadow-lg shadow-blue-500/20">
+                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                </div>
+                <span class="text-xl font-extrabold tracking-tight text-white">LocalMatrix</span>
+            </div>
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
+                <a href="#features" class="hover:text-white transition-colors">Features</a>
+                <a href="#security" class="hover:text-white transition-colors">Enterprise Security</a>
+                <a href="#hardware" class="hover:text-white transition-colors">Hardware Profiling</a>
+            </div>
+            <div>
+                <a href="#waitlist" class="bg-accent hover:bg-accenthover text-white text-sm font-semibold px-5 py-2.5 rounded-lg shadow-md transition-all">Secure Access</a>
+            </div>
+        </div>
+    </nav>
 
     <!-- Hero Section -->
-    <header class="bg-hero-image relative min-h-screen flex items-center justify-center overflow-hidden">
-        <div class="absolute inset-0 gradient-overlay"></div>
-        <div class="container mx-auto px-4 py-16 relative z-10 text-center max-w-screen-xl">
-            <h1 class="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-extrabold leading-tight mb-6 text-white drop-shadow-lg">
-                <span class="text-purple-400">AI-Rank:</span> Dominate Google's AI Overviews & AI Mode
-            </h1>
-            <p class="text-lg sm:text-xl lg:text-2xl mb-8 max-w-4xl mx-auto text-gray-200">
-                Go beyond GSC. Get unparalleled insights, competitive intelligence, and AI-powered recommendations to make your content rank and generate clicks in the new AI search landscape.
-            </p>
+    <header class="relative pt-16 pb-24 overflow-hidden border-b border-gray-800/60">
+        <div class="absolute inset-0 z-0 opacity-15">
+            <img src="https://source.unsplash.com/1600x900/?A,tech" alt="Background Tech" class="w-full h-full object-cover">
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-b from-darkbg/60 via-darkbg/90 to-darkbg"></div>
 
-            <!-- Limited Time Countdown & CTA -->
-            <div class="bg-gradient-to-r from-purple-700 to-indigo-600 text-white p-6 rounded-lg shadow-xl mb-10 mx-auto max-w-3xl">
-                <p class="text-xl sm:text-2xl font-bold mb-4">✨ Limited Time Early Access Offer! ✨</p>
-                <p class="text-lg sm:text-xl mb-4">Secure exclusive pricing for the first 500 waitlist sign-ups.</p>
-                <div class="flex justify-center gap-4 sm:gap-6 lg:gap-8">
-                    <div class="countdown-segment">
-                        <span class="countdown-value">07</span>
-                        <span class="countdown-label">Days</span>
-                    </div>
-                    <div class="countdown-segment">
-                        <span class="countdown-value">14</span>
-                        <span class="countdown-label">Hours</span>
-                    </div>
-                    <div class="countdown-segment">
-                        <span class="countdown-value">38</span>
-                        <span class="countdown-label">Mins</span>
-                    </div>
-                    <div class="countdown-segment">
-                        <span class="countdown-value">55</span>
-                        <span class="countdown-label">Secs</span>
-                    </div>
-                </div>
-                <p class="text-sm mt-4 text-gray-200 opacity-80">*Offer price valid upon launch if you sign up now.</p>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-xs sm:text-sm font-semibold mb-6">
+                <span class="relative flex h-2 w-2">
+                  <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+                  <span class="relative inline-flex rounded-full h-2 w-2 bg-blue-500"></span>
+                </span>
+                WIRED Trend Update: Local AI Solves Privacy, Latency & Cost
             </div>
-
-            <a href="#waitlist-form" class="btn-primary">
-                🚀 Join the AI SEO Revolution - Get Early Access Now!
-            </a>
-            <p class="mt-4 text-sm text-gray-400">
-                Enhance your Google Search Console data for the AI-first web.
+            
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white tracking-tight max-w-5xl mx-auto leading-tight">
+                Provision, Monitor & Secure <span class="bg-gradient-to-r from-blue-400 to-indigo-400 bg-clip-text text-transparent">Local AI Models</span> On Any Hardware
+            </h1>
+            
+            <p class="mt-6 text-lg sm:text-xl text-gray-400 max-w-3xl mx-auto font-normal">
+                As data leakage and API cloud bottlenecks escalate, enterprises are moving away from external wrappers. LocalMatrix gives you a unified desktop SaaS command center to orchestrate local agents safely.
             </p>
+
+            <!-- Waitlist Form CTA -->
+            <div id="waitlist" class="mt-10 max-w-xl mx-auto">
+                <form class="flex flex-col sm:flex-row gap-3 p-2 bg-cardbg/80 border border-gray-700/80 rounded-2xl shadow-2xl backdrop-blur-md">
+                    <input type="email" required placeholder="Enter your work email..." class="flex-1 bg-transparent px-4 py-3.5 text-sm text-white placeholder-gray-500 focus:outline-none">
+                    <button type="submit" class="bg-accent hover:bg-accenthover text-white text-sm font-semibold px-8 py-3.5 rounded-xl transition-all shadow-lg shadow-blue-500/25 flex items-center justify-center gap-2">
+                        Get Early Access
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                    </button>
+                </form>
+                <p class="text-xs text-gray-500 mt-3">🔒 No spam. Zero credit card required. Instant sandbox download on launch.</p>
+            </div>
         </div>
     </header>
 
-    <!-- Features Section -->
-    <section id="features" class="py-16 sm:py-20 lg:py-28 bg-gray-950">
-        <div class="container mx-auto px-4 max-w-screen-xl">
-            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-center mb-12 text-white">
-                How AI-Rank Transforms Your AI SEO Strategy
-            </h2>
-            <p class="text-lg text-center text-gray-300 max-w-3xl mx-auto mb-16">
-                Google Search Console now shows AI Overview clicks, but what's next? AI-Rank empowers you with the tools to truly understand and optimize for this new paradigm.
-            </p>
+    <!-- Features Grid -->
+    <section id="features" class="py-24 bg-darkbg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white">Engineered For Zero-Trust Local Operations</h2>
+                <p class="mt-4 text-gray-400">Everything your engineering team needs to run autonomous agent swarms and LLMs locally without leaking proprietary vectors.</p>
+            </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 sm:gap-10 lg:gap-12">
-
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <!-- Feature 1 -->
-                <div class="bg-gray-800 p-8 rounded-lg shadow-xl hover:shadow-2xl transition duration-300 ease-in-out transform hover:-translate-y-1 border border-gray-700">
-                    <div class="feature-icon">🔍</div>
-                    <h3 class="text-2xl font-bold mb-4 text-white">Deep AI Search User Intent</h3>
-                    <p class="text-gray-300">Uncover the specific user queries and intent patterns driving clicks from AI Overviews, going far beyond standard keyword analysis.</p>
+                <div class="bg-cardbg border border-gray-800/80 rounded-2xl p-8 hover:border-blue-500/50 transition-all group">
+                    <div class="h-12 w-12 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 mb-6 group-hover:scale-110 transition-transform">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-3">One-Click Model Provisioning</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Instantly pull and configure Llama 3, Mistral, CodeGemma, and custom weights optimized directly for your local CPU, Apple Silicon, or NVIDIA/AMD GPUs.</p>
                 </div>
 
                 <!-- Feature 2 -->
-                <div class="bg-gray-800 p-8 rounded-lg shadow-xl hover:shadow-2xl transition duration-300 ease-in-out transform hover:-translate-y-1 border border-gray-700">
-                    <div class="feature-icon">🧠</div>
-                    <h3 class="text-2xl font-bold mb-4 text-white">AI-Powered Content Optimization</h3>
-                    <p class="text-gray-300">Receive actionable, AI-driven recommendations for content restructuring, semantic enrichment, and prompt engineering to optimize for AI snippets.</p>
+                <div class="bg-cardbg border border-gray-800/80 rounded-2xl p-8 hover:border-blue-500/50 transition-all group">
+                    <div class="h-12 w-12 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 mb-6 group-hover:scale-110 transition-transform">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-3">Real-Time Telemetry & VRAM Watcher</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Monitor tokens per second, memory footprints, thermal output, and execution bottlenecks via an ultra-low overhead native desktop dashboard.</p>
                 </div>
 
                 <!-- Feature 3 -->
-                <div class="bg-gray-800 p-8 rounded-lg shadow-xl hover:shadow-2xl transition duration-300 ease-in-out transform hover:-translate-y-1 border border-gray-700">
-                    <div class="feature-icon">📈</div>
-                    <h3 class="text-2xl font-bold mb-4 text-white">Advanced Performance Tracking</h3>
-                    <p class="text-gray-300">Track unique metrics related to AI Overviews and AI Mode performance, giving you a complete picture that GSC alone can't provide.</p>
+                <div class="bg-cardbg border border-gray-800/80 rounded-2xl p-8 hover:border-blue-500/50 transition-all group">
+                    <div class="h-12 w-12 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 mb-6 group-hover:scale-110 transition-transform">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-white mb-3">Air-Gapped Sandbox Security</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Run local AI agents with strict permission boundaries. Restrict network egress, isolate system folders, and guarantee your data never leaves the hardware boundary.</p>
                 </div>
-
-                <!-- Feature 4 -->
-                <div class="bg-gray-800 p-8 rounded-lg shadow-xl hover:shadow-2xl transition duration-300 ease-in-out transform hover:-translate-y-1 border border-gray-700">
-                    <div class="feature-icon">⚔️</div>
-                    <h3 class="text-2xl font-bold mb-4 text-white">Competitive Intelligence for AI</h3>
-                    <p class="text-gray-300">See what your competitors are doing right (or wrong) in the AI search results and identify opportunities to outperform them.</p>
-                </div>
-
-                <!-- Feature 5 -->
-                <div class="bg-gray-800 p-8 rounded-lg shadow-xl hover:shadow-2xl transition duration-300 ease-in-out transform hover:-translate-y-1 border border-gray-700">
-                    <div class="feature-icon">⚡</div>
-                    <h3 class="text-2xl font-bold mb-4 text-white">Real-time AI Snippet Monitoring</h3>
-                    <p class="text-gray-300">Get alerts and insights when your content is selected (or loses out) for AI Overviews and dynamically adapt your strategy.</p>
-                </div>
-
-                <!-- Feature 6 -->
-                <div class="bg-gray-800 p-8 rounded-lg shadow-xl hover:shadow-2xl transition duration-300 ease-in-out transform hover:-translate-y-1 border border-gray-700">
-                    <div class="feature-icon">📊</div>
-                    <h3 class="text-2xl font-bold mb-4 text-white">Integrated GSC Data Enrichment</h3>
-                    <p class="text-gray-300">Seamlessly connect with your Google Search Console data, enriching it with AI-Rank's specialized analytics for a unified view.</p>
-                </div>
-
             </div>
-        </div>
-    </section>
-
-    <!-- Waitlist Form Section -->
-    <section id="waitlist-form" class="py-16 sm:py-20 lg:py-28 bg-gray-900 text-center">
-        <div class="container mx-auto px-4 max-w-xl">
-            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold mb-8 text-white">
-                Be First in Line for AI-Rank
-            </h2>
-            <p class="text-lg sm:text-xl text-gray-300 mb-8">
-                Join our exclusive waitlist now to secure early access and lock in special introductory pricing. Don't let your competitors dominate the new AI search frontier!
-            </p>
-
-            <form class="bg-gray-800 p-8 rounded-lg shadow-2xl border border-gray-700">
-                <div class="mb-6">
-                    <label for="email" class="block text-left text-gray-300 text-sm font-bold mb-2">Email Address</label>
-                    <input type="email" id="email" name="email" placeholder="you@example.com" required class="input[type='email']">
-                </div>
-                <button type="submit" class="btn-primary w-full">
-                    ✅ Join the Waitlist & Claim Early Access!
-                </button>
-                <p class="mt-4 text-sm text-gray-400">
-                    We respect your privacy. No spam, just updates on AI-Rank's launch and special offers.
-                </p>
-            </form>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="bg-gray-950 py-8 text-center text-gray-500 text-sm border-t border-gray-800">
-        <div class="container mx-auto px-4">
-            <p>&copy; 2024 AI-Rank. All rights reserved.</p>
-            <p class="mt-2">
-                <a href="#" class="text-purple-400 hover:text-purple-300 transition duration-200">Privacy Policy</a> |
-                <a href="#" class="text-purple-400 hover:text-purple-300 transition duration-200">Terms of Service</a>
-            </p>
+    <footer class="border-t border-gray-800/80 bg-darkbg py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-2">
+                <div class="h-8 w-8 rounded-lg bg-accent flex items-center justify-center text-white font-bold">L</div>
+                <span class="text-sm font-bold text-white">LocalMatrix SaaS</span>
+            </div>
+            <p class="text-xs text-gray-500">© 2026 LocalMatrix Inc. All rights reserved. Built for secure local AI execution.</p>
         </div>
     </footer>
 
+    <!-- Countdown Timer Script -->
+    <script>
+        function startCountdown(duration, display) {
+            let timer = duration, hours, minutes, seconds;
+            setInterval(function () {
+                hours = parseInt(timer / 3600, 10);
+                minutes = parseInt((timer % 3600) / 60, 10);
+                seconds = parseInt(timer % 60, 10);
+
+                hours = hours < 10 ? "0" + hours : hours;
+                minutes = minutes < 10 ? "0" + minutes : minutes;
+                seconds = seconds < 10 ? "0" + seconds : seconds;
+
+                display.textContent = hours + "h : " + minutes + "m : " + seconds + "s";
+
+                if (--timer < 0) {
+                    timer = duration;
+                }
+            }, 1000);
+        }
+        window.onload = function () {
+            let fiveHours = 60 * 60 * 5,
+                display = document.querySelector('#countdown');
+            startCountdown(fiveHours, display);
+        };
+    </script>
 </body>
 </html>
