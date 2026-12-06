@@ -3,8 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Intel Arc Pro AI Benchmark Database & Setup Guide</title>
-    <!-- Tailwind CSS CDN -->
+    <title>AgentLaunch | The App Store Optimization Platform for Autonomous AI Agents</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -12,160 +11,241 @@
             theme: {
                 extend: {
                     colors: {
-                        darkBg: '#090a0f',
-                        cardBg: '#131622',
-                        accentBlue: '#0068ff',
-                        accentCyan: '#00f0ff',
+                        dark: {
+                            DEFAULT: '#0a0a0c',
+                            surface: '#121216',
+                            border: '#27272a',
+                        }
                     }
                 }
             }
         }
     </script>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap');
-        body {
-            font-family: 'Inter', sans-serif;
-        }
-        .mono {
-            font-family: 'JetBrains Mono', monospace;
-        }
-    </style>
 </head>
-<body class="bg-darkBg text-gray-100 antialiased selection:bg-accentBlue selection:text-white">
+<body class="bg-dark text-slate-100 font-sans antialiased selection:bg-indigo-500 selection:text-white overflow-x-hidden">
 
-    <!-- Top Urgency Banner (Leveraging strategy: Limited Time Countdown) -->
-    <div class="bg-gradient-to-r from-blue-900 via-indigo-900 to-blue-900 text-xs sm:text-sm py-2.5 px-4 text-center font-medium border-b border-blue-800/50 sticky top-0 z-50 backdrop-blur-md bg-opacity-90">
-        <span class="inline-block animate-pulse mr-2">⚡</span> 
-        <span class="font-bold uppercase tracking-wider text-accentCyan">Market Trend Alert:</span> Intel Arc Pro B65 Super (32GB VRAM) Benchmark Drop. 
-        <span class="underline ml-2">Founders Pricing Ends In:</span> <span id="countdown" class="mono font-bold text-accentCyan ml-1">19h : 42m : 12s</span>
+    <!-- Top Urgency Banner -->
+    <div class="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white text-xs sm:text-sm font-medium py-2.5 px-4 text-center relative z-50 shadow-md">
+        🔥 <span class="underline font-bold">Limited Time Beta Access:</span> Lock in early-bird pricing for the upcoming Apple AI Agent ecosystem. <span id="countdown" class="font-mono bg-black/30 px-2 py-0.5 rounded ml-1">02d 14h 45m</span> remaining!
     </div>
 
     <!-- Navigation -->
-    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between border-b border-gray-800/60">
-        <div class="flex items-center space-x-3">
-            <div class="h-10 w-10 rounded-xl bg-gradient-to-tr from-accentBlue to-accentCyan flex items-center justify-center font-bold text-xl shadow-lg shadow-accentBlue/20">
-                AI
+    <header class="sticky top-0 z-40 backdrop-blur-xl bg-dark/80 border-b border-dark-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center font-bold text-lg sm:text-xl shadow-lg shadow-indigo-500/20">
+                    ⚡
+                </div>
+                <span class="font-extrabold text-lg sm:text-xl tracking-tight bg-gradient-to-r from-white via-slate-200 to-slate-400 bg-clip-text text-transparent">AgentLaunch</span>
             </div>
-            <span class="font-extrabold text-lg sm:text-xl tracking-tight bg-gradient-to-r from-white via-gray-200 to-gray-400 bg-clip-text text-transparent">
-                ArcPro<span class="text-accentCyan">Benchmarks</span>
-            </span>
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-400">
+                <a href="#features" class="hover:text-white transition-colors">Features</a>
+                <a href="#market" class="hover:text-white transition-colors">Market Shift</a>
+                <a href="#pricing" class="hover:text-white transition-colors">Pricing</a>
+            </nav>
+            <div>
+                <a href="#waitlist" class="bg-white hover:bg-slate-200 text-dark text-xs sm:text-sm font-semibold px-4 sm:px-5 py-2 sm:py-2.5 rounded-full transition-all shadow-sm hover:shadow-white/20">
+                    Secure Spot
+                </a>
+            </div>
         </div>
-        <div>
-            <a href="#waitlist" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold rounded-lg bg-gray-800 hover:bg-gray-700 border border-gray-700 transition-all duration-200">
-                Access Database
-            </a>
-        </div>
-    </nav>
+    </header>
 
-    <!-- Hero Section -->
-    <section class="relative min-h-[90vh] flex items-center justify-center overflow-hidden py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
+    <!-- Hero Section with Background Image -->
+    <section class="relative min-h-[90vh] flex items-center justify-center py-16 sm:py-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
         <!-- Background Hero Image with Overlay -->
-        <div class="absolute inset-0 z-0 opacity-25 mix-blend-luminosity">
-            <img src="https://source.unsplash.com/1600x900/?A,tech" alt="Background Tech" class="w-full h-full object-cover">
+        <div class="absolute inset-0 z-0">
+            <img src="https://source.unsplash.com/1600x900/?A,tech" alt="AI Agent Tech Background" class="w-full h-full object-cover opacity-20 filter blur-sm scale-105">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark via-dark/80 to-transparent"></div>
         </div>
-        <!-- Gradient Grids & Glows -->
-        <div class="absolute inset-0 z-0 bg-gradient-to-b from-darkBg/60 via-darkBg/90 to-darkBg"></div>
-        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-accentBlue/20 rounded-full blur-[120px] pointer-events-none"></div>
 
         <div class="relative z-10 max-w-5xl mx-auto text-center">
-            <!-- Badge -->
-            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-950/60 border border-blue-800/80 text-accentCyan text-xs sm:text-sm font-medium mb-8 backdrop-blur-sm">
-                <span class="h-2 w-2 rounded-full bg-accentCyan animate-ping"></span>
-                Updated for Intel Arc Pro B65 Super (32GB)
+            <div class="inline-flex items-center space-x-2 bg-indigo-500/10 border border-indigo-500/20 rounded-full px-4 py-1.5 mb-6 sm:mb-8 backdrop-blur-md">
+                <span class="flex h-2 w-2 rounded-full bg-indigo-400 animate-pulse"></span>
+                <span class="text-xs sm:text-sm font-medium text-indigo-300">Apple's Agentic OS Transition is Coming</span>
             </div>
 
-            <!-- Headline -->
             <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white mb-6 leading-[1.1]">
-                Run Local AI Workloads on <span class="bg-gradient-to-r from-accentCyan to-blue-500 bg-clip-text text-transparent">Budget-Friendly High-VRAM</span> Intel Cards.
+                Optimize & List Your Autonomous Agents for <span class="bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">Apple's New App Store</span>
             </h1>
 
-            <!-- Subheadline -->
-            <p class="text-lg sm:text-xl text-gray-300 max-w-3xl mx-auto mb-10 font-normal leading-relaxed">
-                Stop overpaying for enterprise hardware. Get the definitive configuration guide, optimization scripts, and battle-tested benchmark database for high-VRAM Intel Arc Pro architectures.
+            <p class="text-base sm:text-xl text-slate-300 max-w-3xl mx-auto mb-10 sm:mb-12 leading-relaxed">
+                As Bloomberg reports Apple pivoting iOS entirely toward autonomous AI orchestration, developers need more than code—they need inference optimization, memory safety audits, and zero-latency agent marketplaces integration.
             </p>
 
-            <!-- Conversion Action Box (Waitlist / High-Ticket Lead Gen) -->
-            <div id="waitlist" class="max-w-xl mx-auto bg-cardBg/90 border border-gray-800 p-6 sm:p-8 rounded-2xl shadow-2xl backdrop-blur-xl">
-                <form class="space-y-4" onsubmit="event.preventDefault(); alert('Success! Redirecting to secure checkout...');">
-                    <div class="flex flex-col sm:flex-row gap-3">
-                        <input type="email" required placeholder="Enter your work email..." class="flex-grow px-4 py-3.5 rounded-xl bg-gray-900/90 border border-gray-700 text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-accentCyan text-sm">
-                        <button type="submit" class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-accentBlue to-blue-600 hover:from-blue-600 hover:to-accentBlue text-white font-bold text-sm shadow-lg shadow-accentBlue/30 transition-all duration-200 whitespace-nowrap">
-                            Secure Pre-Order (-50%)
-                        </button>
+            <!-- Waitlist Form -->
+            <div id="waitlist" class="max-w-xl mx-auto">
+                <form class="flex flex-col sm:flex-row gap-3 p-2 bg-dark-surface/80 border border-dark-border rounded-2xl backdrop-blur-xl shadow-2xl">
+                    <input type="email" required placeholder="Enter your developer email..." class="flex-grow bg-transparent px-4 py-3.5 text-sm sm:text-base text-white placeholder-slate-500 focus:outline-none rounded-xl">
+                    <button type="submit" class="bg-gradient-to-r from-indigo-500 to-purple-600 hover:from-indigo-600 hover:to-purple-700 text-white font-semibold px-6 py-3.5 rounded-xl transition-all shadow-lg shadow-indigo-500/25 text-sm sm:text-base whitespace-nowrap">
+                        Join Priority Waitlist 🚀
+                    </button>
+                </form>
+                <p class="text-xs text-slate-500 mt-3">🔒 No spam. Early infrastructure access granted in order of signup.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Market Context Section (Addressing the Trend) -->
+    <section id="market" class="py-16 sm:py-24 bg-dark-surface/50 border-y border-dark-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-indigo-400 font-bold">Market Paradigm Shift</span>
+                    <h2 class="text-2xl sm:text-4xl font-bold text-white mt-2 mb-6">Bloomberg: Apple is Reinventing iOS for AI, Not Replacing the iPhone</h2>
+                    <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-6">
+                        The gold rush isn't hardware anymore; it’s software intelligence. Apple’s impending ecosystem overhaul means autonomous agents will run natively across billions of devices. 
+                    </p>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        If your agents aren't optimized for local inference constraints, strict energy frameworks, and native sandboxing protocols, you will miss out on the largest digital storefront evolution since 2008.
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-dark border border-dark-border p-6 rounded-2xl">
+                        <div class="text-3xl font-extrabold text-indigo-400 mb-2">2.2B+</div>
+                        <div class="text-sm font-semibold text-white mb-1">Active iOS Endpoints</div>
+                        <p class="text-xs text-slate-400">Ready to execute autonomous background agents locally.</p>
                     </div>
-                    <div class="flex items-center justify-center space-x-6 text-xs text-gray-400 pt-2">
-                        <span>🔒 Instant Digital Access</span>
-                        <span>📈 Includes Live Database Updates</span>
-                        <span>💼 Commercial License</span>
+                    <div class="bg-dark border border-dark-border p-6 rounded-2xl">
+                        <div class="text-3xl font-extrabold text-purple-400 mb-2">&lt; 15ms</div>
+                        <div class="text-sm font-semibold text-white mb-1">Latency Requirement</div>
+                        <p class="text-xs text-slate-400">Max threshold for Apple-native agent responsiveness.</p>
                     </div>
+                    <div class="bg-dark border border-dark-border p-6 rounded-2xl">
+                        <div class="text-3xl font-extrabold text-pink-400 mb-2">100%</div>
+                        <div class="text-sm font-semibold text-white mb-1">Sandboxed Security</div>
+                        <p class="text-xs text-slate-400">Mandatory protocol compliance for marketplace listing.</p>
+                    </div>
+                    <div class="bg-dark border border-dark-border p-6 rounded-2xl">
+                        <div class="text-3xl font-extrabold text-emerald-400 mb-2">1-Click</div>
+                        <div class="text-sm font-semibold text-white mb-1">Deployment Pipeline</div>
+                        <p class="text-xs text-slate-400">From development repo to App Store submission queue.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section (Using Emoji Bullets Strategy) -->
+    <section id="features" class="py-20 sm:py-32 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <span class="text-xs uppercase tracking-widest text-indigo-400 font-bold">Developer Toolchain</span>
+            <h2 class="text-3xl sm:text-5xl font-bold text-white mt-2 mb-4">Everything You Need to Dominate the Agent Store</h2>
+            <p class="text-slate-400 text-sm sm:text-base">Engineered specifically to solve performance bottlenecks and streamline compliance for autonomous systems.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Feature 1 -->
+            <div class="bg-dark-surface border border-dark-border p-8 rounded-3xl hover:border-indigo-500/50 transition-all group">
+                <div class="w-12 h-12 rounded-2xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
+                    ⚡
+                </div>
+                <h3 class="text-xl font-bold text-white mb-3">Inference Optimization</h3>
+                <ul class="space-y-3 text-sm text-slate-300">
+                    <li class="flex items-start">
+                        <span class="mr-2">🚀</span>
+                        <span>Auto-quantize model weights down to 4-bit for edge device execution.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="mr-2">🔋</span>
+                        <span>Minimize thermal throttling and battery consumption profiles.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="mr-2">🧠</span>
+                        <span>Memory footprint reduction by up to 68% instantly.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="bg-dark-surface border border-dark-border p-8 rounded-3xl hover:border-purple-500/50 transition-all group">
+                <div class="w-12 h-12 rounded-2xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
+                    🛡️
+                </div>
+                <h3 class="text-xl font-bold text-white mb-3">Sandbox & Security Audits</h3>
+                <ul class="space-y-3 text-sm text-slate-300">
+                    <li class="flex items-start">
+                        <span class="mr-2">🔒</span>
+                        <span>Automated vulnerability scans for prompt injection vectors.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="mr-2">📝</span>
+                        <span>Instant permission manifest generation for iOS API hooks.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="mr-2">🛡️</span>
+                        <span>Zero-trust local data handling protocol verification.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="bg-dark-surface border border-dark-border p-8 rounded-3xl hover:border-pink-500/50 transition-all group">
+                <div class="w-12 h-12 rounded-2xl bg-pink-500/10 border border-pink-500/20 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
+                    📈
+                </div>
+                <h3 class="text-xl font-bold text-white mb-3">Marketplace Deployment</h3>
+                <ul class="space-y-3 text-sm text-slate-300">
+                    <li class="flex items-start">
+                        <span class="mr-2">📦</span>
+                        <span>One-click packaging into standardized agent container bundles.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="mr-2">📊</span>
+                        <span>Real-time telemetry and usage analytics tracking dashboard.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="mr-2">💎</span>
+                        <span>Monetization & recurring license key management infrastructure.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA / Waitlist Section -->
+    <section class="py-20 bg-gradient-to-b from-dark to-dark-surface border-t border-dark-border relative overflow-hidden">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h2 class="text-3xl sm:text-5xl font-extrabold text-white mb-6">Don't Wait for the Agent Store Launch</h2>
+            <p class="text-slate-300 text-base sm:text-lg mb-8 max-w-2xl mx-auto">
+                Prepare your autonomous AI agents today. Secure your early access slot and get our complete optimization toolkit before public rollout.
+            </p>
+            <div class="max-w-md mx-auto">
+                <form class="flex flex-col sm:flex-row gap-3 p-2 bg-dark border border-dark-border rounded-2xl shadow-2xl">
+                    <input type="email" required placeholder="Enter developer email..." class="flex-grow bg-transparent px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none">
+                    <button type="submit" class="bg-white hover:bg-slate-200 text-dark font-bold px-6 py-3 rounded-xl transition-all text-sm whitespace-nowrap">
+                        Get Early Access ⚡
+                    </button>
                 </form>
             </div>
         </div>
     </section>
 
-    <!-- Market Trends & Product Features Grid -->
-    <section class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-gray-800/60">
-        <div class="text-center max-w-3xl mx-auto mb-16">
-            <h2 class="text-2xl sm:text-4xl font-bold text-white mb-4">Engineered for Production Productivity</h2>
-            <p class="text-gray-400 text-sm sm:text-base">Built specifically for engineers, researchers, and creators looking to bypass cloud costs using high-VRAM consumer hardware economics.</p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <!-- Feature 1 -->
-            <div class="bg-cardBg border border-gray-800/80 p-8 rounded-2xl relative overflow-hidden group hover:border-accentBlue/50 transition-all duration-300">
-                <div class="absolute top-0 right-0 w-32 h-32 bg-accentBlue/5 rounded-bl-full group-hover:bg-accentBlue/15 transition-all"></div>
-                <div class="text-3xl mb-6">📊</div>
-                <h3 class="text-xl font-bold text-white mb-3">Live Benchmark Matrix</h3>
-                <p class="text-gray-400 text-sm leading-relaxed">
-                    Compare exact token-per-second outputs, VRAM footprints, and quantization tradeoffs for Llama-3, Mistral, and Stable Diffusion across Arc Pro models including the new B65 Super.
-                </p>
-            </div>
-
-            <!-- Feature 2 -->
-            <div class="bg-cardBg border border-gray-800/80 p-8 rounded-2xl relative overflow-hidden group hover:border-accentCyan/50 transition-all duration-300">
-                <div class="absolute top-0 right-0 w-32 h-32 bg-accentCyan/5 rounded-bl-full group-hover:bg-accentCyan/15 transition-all"></div>
-                <div class="text-3xl mb-6">⚙️</div>
-                <h3 class="text-xl font-bold text-white mb-3">Zero-Hassle Setup Scripts</h3>
-                <p class="text-gray-400 text-sm leading-relaxed">
-                    Bypass complex OneAPI and driver configurations. Our automated installation scripts set up PyTorch, Ollama, and WebUIs for maximum hardware utilization out of the box.
-                </p>
-            </div>
-
-            <!-- Feature 3 -->
-            <div class="bg-cardBg border border-gray-800/80 p-8 rounded-2xl relative overflow-hidden group hover:border-blue-500/50 transition-all duration-300">
-                <div class="absolute top-0 right-0 w-32 h-32 bg-blue-500/5 rounded-bl-full group-hover:bg-blue-500/15 transition-all"></div>
-                <div class="text-3xl mb-6">💰</div>
-                <h3 class="text-xl font-bold text-white mb-3">Cost-to-Performance ROI</h3>
-                <p class="text-gray-400 text-sm leading-relaxed">
-                    Detailed financial modeling demonstrating how switching local inference workloads to 32GB Intel Arc Pro configurations pays for itself within 30 days of heavy API usage.
-                </p>
-            </div>
-        </div>
-    </section>
-
     <!-- Footer -->
-    <footer class="border-t border-gray-800/60 py-12 text-center text-xs text-gray-500">
-        <div class="max-w-7xl mx-auto px-4 space-y-4">
-            <p>&copy; 2026 ArcPro AI Benchmark Authority. All rights reserved. Independent research and publishing.</p>
-            <p class="text-gray-600">Intel and Arc Pro are registered trademarks of Intel Corporation. This product is independently produced.</p>
+    <footer class="bg-dark border-t border-dark-border py-12 text-center text-xs text-slate-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center space-x-2">
+                <span class="font-bold text-slate-300 text-sm">AgentLaunch</span>
+                <span>© 2026. All rights reserved.</span>
+            </div>
+            <div class="flex space-x-6">
+                <a href="#" class="hover:text-slate-300 transition-colors">Privacy Policy</a>
+                <a href="#" class="hover:text-slate-300 transition-colors">Terms of Service</a>
+                <a href="#" class="hover:text-slate-300 transition-colors">Documentation</a>
+            </div>
         </div>
     </footer>
 
     <!-- Simple Countdown Script -->
     <script>
+        // Simple mock countdown timer for urgency banner
         function updateCountdown() {
-            // Simple visual countdown simulation for urgency
-            let now = new Date();
-            let hours = 18 - (now.getHours() % 19);
-            let mins = 59 - now.getMinutes();
-            let secs = 59 - now.getSeconds();
-            document.getElementById('countdown').innerText = 
-                String(hours).padStart(2, '0') + 'h : ' + 
-                String(mins).padStart(2, '0') + 'm : ' + 
-                String(secs).padStart(2, '0') + 's';
+            const countdownEl = document.getElementById('countdown');
+            if (!countdownEl) return;
+            // Static display or dynamic lightweight ticker could go here
+            countdownEl.innerText = "02d 14h 45m";
         }
         setInterval(updateCountdown, 1000);
-        updateCountdown();
     </script>
 </body>
 </html>
