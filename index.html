@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en" class="dark scroll-smooth">
+<html lang="en" class="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GarageGuard - Local-Only Smart Garage & IoT Privacy Monitor</title>
+    <title>Intel Arc Pro AI Benchmark Database & Setup Guide</title>
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -12,321 +12,160 @@
             theme: {
                 extend: {
                     colors: {
-                        dark: {
-                            DEFAULT: '#090d16',
-                            surface: '#111827',
-                            border: '#1f2937'
-                        },
-                        accent: {
-                            DEFAULT: '#ef4444',
-                            hover: '#dc2626'
-                        }
+                        darkBg: '#090a0f',
+                        cardBg: '#131622',
+                        accentBlue: '#0068ff',
+                        accentCyan: '#00f0ff',
                     }
                 }
             }
         }
     </script>
-    <!-- FontAwesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .mono {
+            font-family: 'JetBrains Mono', monospace;
+        }
+    </style>
 </head>
-<body class="bg-dark text-gray-100 antialiased selection:bg-accent selection:text-white font-sans overflow-x-hidden">
+<body class="bg-darkBg text-gray-100 antialiased selection:bg-accentBlue selection:text-white">
 
-    <!-- Top Urgency Banner -->
-    <div class="bg-gradient-to-r from-red-900 via-accent to-red-900 text-white text-xs sm:text-sm py-2 px-4 text-center font-medium sticky top-0 z-50 shadow-lg">
-        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-2 sm:gap-4">
-            <span class="flex items-center gap-1.5"><i class="fa-solid fa-triangle-exclamation"><b>ALERT:</b> Major IoT providers are updating ToS to harvest your data for AI training.</i></span>
-            <span class="bg-black/30 px-3 py-0.5 rounded-full text-xs font-bold border border-white/20">
-                ⏳ Founder Pricing Closes In: <span id="countdown" class="font-mono">12:45:30</span>
-            </span>
-        </div>
+    <!-- Top Urgency Banner (Leveraging strategy: Limited Time Countdown) -->
+    <div class="bg-gradient-to-r from-blue-900 via-indigo-900 to-blue-900 text-xs sm:text-sm py-2.5 px-4 text-center font-medium border-b border-blue-800/50 sticky top-0 z-50 backdrop-blur-md bg-opacity-90">
+        <span class="inline-block animate-pulse mr-2">⚡</span> 
+        <span class="font-bold uppercase tracking-wider text-accentCyan">Market Trend Alert:</span> Intel Arc Pro B65 Super (32GB VRAM) Benchmark Drop. 
+        <span class="underline ml-2">Founders Pricing Ends In:</span> <span id="countdown" class="mono font-bold text-accentCyan ml-1">19h : 42m : 12s</span>
     </div>
 
     <!-- Navigation -->
-    <nav class="border-b border-dark-border bg-dark/80 backdrop-blur-md sticky top-[37px] sm:top-[41px] z-40 transition-all">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
-            <div class="flex items-center gap-3">
-                <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-accent to-red-700 flex items-center justify-center shadow-lg shadow-accent/20">
-                    <i class="fa-solid fa-shield-halved text-white text-base sm:text-lg"></i>
-                </div>
-                <span class="text-lg sm:text-xl font-bold tracking-tight text-white">Garage<span class="text-accent">Guard</span></span>
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between border-b border-gray-800/60">
+        <div class="flex items-center space-x-3">
+            <div class="h-10 w-10 rounded-xl bg-gradient-to-tr from-accentBlue to-accentCyan flex items-center justify-center font-bold text-xl shadow-lg shadow-accentBlue/20">
+                AI
             </div>
-            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
-                <a href="#features" class="hover:text-accent transition-colors">Features</a>
-                <a href="#privacy" class="hover:text-accent transition-colors">AI & Privacy Crisis</a>
-                <a href="#pricing" class="hover:text-accent transition-colors">Pricing</a>
-            </div>
-            <div>
-                <a href="#waitlist" class="bg-accent hover:bg-accent-hover text-white text-xs sm:text-sm font-semibold px-4 sm:px-5 py-2 sm:py-2.5 rounded-lg shadow-lg shadow-accent/20 transition-all transform hover:-translate-y-0.5">
-                    Secure Your Hub
-                </a>
-            </div>
+            <span class="font-extrabold text-lg sm:text-xl tracking-tight bg-gradient-to-r from-white via-gray-200 to-gray-400 bg-clip-text text-transparent">
+                ArcPro<span class="text-accentCyan">Benchmarks</span>
+            </span>
+        </div>
+        <div>
+            <a href="#waitlist" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold rounded-lg bg-gray-800 hover:bg-gray-700 border border-gray-700 transition-all duration-200">
+                Access Database
+            </a>
         </div>
     </nav>
 
     <!-- Hero Section -->
-    <header class="relative pt-12 pb-20 md:pt-24 md:pb-32 overflow-hidden">
-        <!-- Background Image with Overlay -->
-        <div class="absolute inset-0 z-0 opacity-15 mix-blend-luminosity">
-            <img src="https://source.unsplash.com/1600x900/?A,tech" alt="Tech Background" class="w-full h-full object-cover">
+    <section class="relative min-h-[90vh] flex items-center justify-center overflow-hidden py-16 lg:py-24 px-4 sm:px-6 lg:px-8">
+        <!-- Background Hero Image with Overlay -->
+        <div class="absolute inset-0 z-0 opacity-25 mix-blend-luminosity">
+            <img src="https://source.unsplash.com/1600x900/?A,tech" alt="Background Tech" class="w-full h-full object-cover">
         </div>
-        <div class="absolute inset-0 bg-gradient-to-b from-dark via-dark/95 to-dark z-0"></div>
+        <!-- Gradient Grids & Glows -->
+        <div class="absolute inset-0 z-0 bg-gradient-to-b from-darkBg/60 via-darkBg/90 to-darkBg"></div>
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-accentBlue/20 rounded-full blur-[120px] pointer-events-none"></div>
 
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="grid lg:grid-cols-12 gap-12 lg:gap-8 items-center">
-                
-                <!-- Left Content -->
-                <div class="lg:col-span-7 text-center lg:text-left space-y-6 sm:space-y-8">
-                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-red-500/10 border border-red-500/20 text-accent text-xs sm:text-sm font-semibold">
-                        <span class="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
-                        Zero Cloud Dependendency • 100% Local Control
-                    </div>
-                    
-                    <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.1]">
-                        Stop Brands From Mining Your <span class="text-transparent bg-clip-text bg-gradient-to-r from-accent to-orange-500">Garage Data</span> for AI.
-                    </h1>
-                    
-                    <p class="text-base sm:text-lg text-gray-400 max-w-2xl mx-auto lg:mx-0 font-normal leading-relaxed">
-                        Major garage tech companies are quietly updating their Terms of Service to take permanent licenses over your home data for AI training. Take back control with our local-only smart garage controller paired with an automated legal SaaS privacy monitor.
-                    </p>
-
-                    <!-- Waitlist Form Container -->
-                    <div id="waitlist" class="max-w-md mx-auto lg:mx-0 bg-dark-surface p-4 sm:p-5 rounded-2xl border border-dark-border shadow-2xl">
-                        <form onsubmit="handleWaitlist(event)" class="space-y-3">
-                            <div class="flex flex-col sm:flex-row gap-2">
-                                <input type="email" required placeholder="Enter your work or personal email..." 
-                                    class="bg-dark border border-dark-border text-gray-100 placeholder-gray-500 text-sm rounded-xl px-4 py-3 focus:outline-none focus:border-accent flex-grow transition-colors">
-                                <button type="submit" class="bg-accent hover:bg-accent-hover text-white font-semibold px-6 py-3 rounded-xl text-sm transition-all shadow-md shadow-accent/20 whitespace-nowrap">
-                                    Join Priority List
-                                </button>
-                            </div>
-                            <p class="text-xs text-gray-500 text-center sm:text-left">🔒 No spam. Secure hardware shipping Q3. Limited batch allocation.</p>
-                        </form>
-                    </div>
-
-                    <!-- Trust metrics -->
-                    <div class="pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-6 text-xs text-gray-400">
-                        <div class="flex items-center gap-2"><i class="fa-solid fa-check text-accent"></i> Local MQTT & HomeKit</div>
-                        <div class="flex items-center gap-2"><i class="fa-solid fa-check text-accent"></i> Real-time ToS Change Alerts</div>
-                        <div class="flex items-center gap-2"><i class="fa-solid fa-check text-accent"></i> No Monthly Cloud Fees</div>
-                    </div>
-                </div>
-
-                <!-- Right Visual / Mockup -->
-                <div class="lg:col-span-5">
-                    <div class="relative mx-auto max-w-md lg:max-w-none">
-                        <div class="absolute -inset-1 bg-gradient-to-r from-accent to-purple-600 rounded-3xl blur-xl opacity-30 animate-pulse"></div>
-                        <div class="relative bg-dark-surface border border-dark-border rounded-2xl p-6 sm:p-8 shadow-2xl space-y-6">
-                            
-                            <div class="flex items-center justify-between pb-4 border-b border-dark-border">
-                                <div class="flex items-center gap-3">
-                                    <div class="w-3 h-3 rounded-full bg-emerald-500"></div>
-                                    <span class="text-sm font-mono text-gray-300">HUB_LOCAL_01</span>
-                                </div>
-                                <span class="bg-emerald-500/10 text-emerald-400 text-xs px-2.5 py-1 rounded-md font-medium border border-emerald-500/20">Secure & Offline</span>
-                            </div>
-
-                            <!-- Alert Box Simulation -->
-                            <div class="bg-red-950/30 border border-red-500/30 rounded-xl p-4 space-y-2">
-                                <div class="flex items-center justify-between text-xs text-red-400 font-semibold">
-                                    <span class="flex items-center gap-1.5"><i class="fa-solid fa-triangle-exclamation"></i> ToS Scanner Alert</span>
-                                    <span>2h ago</span>
-                                </div>
-                                <p class="text-xs text-gray-300 leading-snug">
-                                    <b>Chamberlain Group</b> updated Section 4b: Added clause granting perpetual rights to utilize usage logs for external machine learning models.
-                                </p>
-                            </div>
-
-                            <!-- Hardware Status Grid -->
-                            <div class="grid grid-cols-2 gap-4">
-                                <div class="bg-dark p-4 rounded-xl border border-dark-border">
-                                    <div class="text-gray-500 text-xs font-medium">Cloud Connection</div>
-                                    <div class="text-lg font-bold text-red-400 mt-1 flex items-center gap-2"><i class="fa-solid fa-ban text-sm"></i> Blocked</div>
-                                </div>
-                                <div class="bg-dark p-4 rounded-xl border border-dark-border">
-                                    <div class="text-gray-500 text-xs font-medium">Local Response</div>
-                                    <div class="text-lg font-bold text-emerald-400 mt-1 flex items-center gap-2"><i class="fa-solid fa-bolt text-sm"></i> 12ms</div>
-                                </div>
-                            </div>
-
-                            <div class="text-center pt-2">
-                                <span class="text-xs text-gray-500">Continuous Legal Monitoring Engine v2.4 Active</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </header>
-
-    <!-- The Problem / Trend Section -->
-    <section id="privacy" class="py-20 bg-dark-surface/50 border-y border-dark-border">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
-                <h2 class="text-xs font-semibold tracking-wider text-accent uppercase">Market Trends & Privacy Crisis</h2>
-                <h3 class="text-2xl sm:text-4xl font-extrabold text-white">Your Smart Home Is Turning Against You</h3>
-                <p class="text-gray-400 text-base">When major garage automation corporations rewrite their legal terms overnight, your property patterns become training material for AI models without your explicit consent.</p>
+        <div class="relative z-10 max-w-5xl mx-auto text-center">
+            <!-- Badge -->
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-950/60 border border-blue-800/80 text-accentCyan text-xs sm:text-sm font-medium mb-8 backdrop-blur-sm">
+                <span class="h-2 w-2 rounded-full bg-accentCyan animate-ping"></span>
+                Updated for Intel Arc Pro B65 Super (32GB)
             </div>
 
-            <div class="grid md:grid-cols-3 gap-8">
-                <div class="bg-dark p-6 sm:p-8 rounded-2xl border border-dark-border space-y-4 relative">
-                    <div class="w-12 h-12 rounded-xl bg-red-500/10 flex items-center justify-center text-accent text-xl">
-                        <i class="fa-solid fa-file-contract"></i>
-                    </div>
-                    <h4 class="text-lg font-bold text-white">Hidden ToS Changes</h4>
-                    <p class="text-sm text-gray-400 leading-relaxed">Companies alter their legal agreements silently. Standard users never read the 40-page updates giving away perpetual licenses to your private habits.</p>
-                </div>
+            <!-- Headline -->
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white mb-6 leading-[1.1]">
+                Run Local AI Workloads on <span class="bg-gradient-to-r from-accentCyan to-blue-500 bg-clip-text text-transparent">Budget-Friendly High-VRAM</span> Intel Cards.
+            </h1>
 
-                <div class="bg-dark p-6 sm:p-8 rounded-2xl border border-dark-border space-y-4 relative">
-                    <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center text-accent text-xl">
-                        <i class="fa-solid fa-brain"></i>
-                    </div>
-                    <h4 class="text-lg font-bold text-white">AI Data Harvesting</h4>
-                    <p class="text-sm text-gray-400 leading-relaxed">When you leave for work, when you return, and how often your garage opens are packaged data points valuable for predictive AI training sets.</p>
-                </div>
-
-                <div class="bg-dark p-6 sm:p-8 rounded-2xl border border-dark-border space-y-4 relative">
-                    <div class="w-12 h-12 rounded-xl bg-purple-500/10 flex items-center justify-center text-purple-400 text-xl">
-                        <i class="fa-solid fa-cloud-slash"></i>
-                    </div>
-                    <h4 class="text-lg font-bold text-white">Cloud Vulnerability</h4>
-                    <p class="text-sm text-gray-400 leading-relaxed">Cloud-dependent smart openers create security single points of failure. If their servers go down, your door doesn't open. If they change rules, you comply.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Features Section -->
-    <section id="features" class="py-20 md:py-32">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
-                <h2 class="text-xs font-semibold tracking-wider text-accent uppercase">Engineered for Absolute Privacy</h2>
-                <h3 class="text-2xl sm:text-4xl font-extrabold text-white">Hardware + SaaS Synergy</h3>
-                <p class="text-gray-400 text-base">We combined a bulletproof local hardware relay controller with an automated legal parsing engine that watches out for your rights 24/7.</p>
-            </div>
-
-            <div class="grid lg:grid-cols-2 gap-8 items-center">
-                <!-- Feature 1 -->
-                <div class="bg-dark-surface p-8 rounded-2xl border border-dark-border space-y-6">
-                    <div class="w-12 h-12 rounded-xl bg-blue-500/10 flex items-center justify-center text-blue-400 text-xl">
-                        <i class="fa-solid fa-microchip"></i>
-                    </div>
-                    <h4 class="text-xl font-bold text-white">Local-Only Smart Garage Hub</h4>
-                    <p class="text-gray-400 text-sm leading-relaxed">
-                        Connects directly to your opener via dry contacts. Operates purely on your local network using HomeKit, Home Assistant, and MQTT. Zero cloud servers required, zero telemetry data leaked.
-                    </p>
-                    <ul class="space-y-2.5 text-sm text-gray-300">
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-accent"></i> Works entirely offline without internet connection</li>
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-accent"></i> Instant response times (&lt;15ms local trigger)</li>
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-accent"></i> Compatible with 99% of garage door openers</li>
-                    </ul>
-                </div>
-
-                <!-- Feature 2 -->
-                <div class="bg-dark-surface p-8 rounded-2xl border border-dark-border space-y-6">
-                    <div class="w-12 h-12 rounded-xl bg-emerald-500/10 flex items-center justify-center text-emerald-400 text-xl">
-                        <i class="fa-solid fa-scale-balanced"></i>
-                    </div>
-                    <h4 class="text-xl font-bold text-white">Automated IoT ToS Compliance SaaS</h4>
-                    <p class="text-gray-400 text-sm leading-relaxed">
-                        Our legal bot continuously monitors Terms of Service updates across every smart device ecosystem in your home. When a brand alters data rights or AI training clauses, you get immediate alerts.
-                    </p>
-                    <ul class="space-y-2.5 text-sm text-gray-300">
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-accent"></i> AI-powered legal text diff analysis</li>
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-accent"></i> Plain-English summaries of privacy policy changes</li>
-                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-accent"></i> One-click opt-out generation templates</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Pricing / Waitlist CTA Section -->
-    <section class="py-20 bg-dark-surface/50 border-t border-dark-border relative overflow-hidden">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 space-y-8">
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/10 border border-accent/20 text-accent text-xs font-semibold">
-                🔒 Limited Founding Member Allocation
-            </div>
-            
-            <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">
-                Secure Your Garage Before the Next ToS Update
-            </h2>
-            
-            <p class="text-gray-400 text-base max-w-2xl mx-auto">
-                Join the early access waitlist today to lock in lifetime discounted SaaS monitoring and priority hardware shipping from our first production batch.
+            <!-- Subheadline -->
+            <p class="text-lg sm:text-xl text-gray-300 max-w-3xl mx-auto mb-10 font-normal leading-relaxed">
+                Stop overpaying for enterprise hardware. Get the definitive configuration guide, optimization scripts, and battle-tested benchmark database for high-VRAM Intel Arc Pro architectures.
             </p>
 
-            <div class="max-w-md mx-auto bg-dark p-6 rounded-2xl border border-dark-border shadow-2xl">
-                <form onsubmit="handleWaitlist(event)" class="space-y-4">
-                    <input type="email" required placeholder="Enter your email address..." 
-                        class="w-full bg-dark-surface border border-dark-border text-gray-100 placeholder-gray-500 text-sm rounded-xl px-4 py-3.5 focus:outline-none focus:border-accent transition-colors">
-                    <button type="submit" class="w-full bg-accent hover:bg-accent-hover text-white font-semibold py-3.5 rounded-xl text-sm transition-all shadow-lg shadow-accent/20">
-                        Claim Your Founding Spot Now
-                    </button>
-                    <p class="text-xs text-gray-500">Limited to 1,000 units in Batch #1. No credit card required.</p>
+            <!-- Conversion Action Box (Waitlist / High-Ticket Lead Gen) -->
+            <div id="waitlist" class="max-w-xl mx-auto bg-cardBg/90 border border-gray-800 p-6 sm:p-8 rounded-2xl shadow-2xl backdrop-blur-xl">
+                <form class="space-y-4" onsubmit="event.preventDefault(); alert('Success! Redirecting to secure checkout...');">
+                    <div class="flex flex-col sm:flex-row gap-3">
+                        <input type="email" required placeholder="Enter your work email..." class="flex-grow px-4 py-3.5 rounded-xl bg-gray-900/90 border border-gray-700 text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-accentCyan text-sm">
+                        <button type="submit" class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-accentBlue to-blue-600 hover:from-blue-600 hover:to-accentBlue text-white font-bold text-sm shadow-lg shadow-accentBlue/30 transition-all duration-200 whitespace-nowrap">
+                            Secure Pre-Order (-50%)
+                        </button>
+                    </div>
+                    <div class="flex items-center justify-center space-x-6 text-xs text-gray-400 pt-2">
+                        <span>🔒 Instant Digital Access</span>
+                        <span>📈 Includes Live Database Updates</span>
+                        <span>💼 Commercial License</span>
+                    </div>
                 </form>
             </div>
         </div>
     </section>
 
+    <!-- Market Trends & Product Features Grid -->
+    <section class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-gray-800/60">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <h2 class="text-2xl sm:text-4xl font-bold text-white mb-4">Engineered for Production Productivity</h2>
+            <p class="text-gray-400 text-sm sm:text-base">Built specifically for engineers, researchers, and creators looking to bypass cloud costs using high-VRAM consumer hardware economics.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Feature 1 -->
+            <div class="bg-cardBg border border-gray-800/80 p-8 rounded-2xl relative overflow-hidden group hover:border-accentBlue/50 transition-all duration-300">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-accentBlue/5 rounded-bl-full group-hover:bg-accentBlue/15 transition-all"></div>
+                <div class="text-3xl mb-6">📊</div>
+                <h3 class="text-xl font-bold text-white mb-3">Live Benchmark Matrix</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Compare exact token-per-second outputs, VRAM footprints, and quantization tradeoffs for Llama-3, Mistral, and Stable Diffusion across Arc Pro models including the new B65 Super.
+                </p>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="bg-cardBg border border-gray-800/80 p-8 rounded-2xl relative overflow-hidden group hover:border-accentCyan/50 transition-all duration-300">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-accentCyan/5 rounded-bl-full group-hover:bg-accentCyan/15 transition-all"></div>
+                <div class="text-3xl mb-6">⚙️</div>
+                <h3 class="text-xl font-bold text-white mb-3">Zero-Hassle Setup Scripts</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Bypass complex OneAPI and driver configurations. Our automated installation scripts set up PyTorch, Ollama, and WebUIs for maximum hardware utilization out of the box.
+                </p>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="bg-cardBg border border-gray-800/80 p-8 rounded-2xl relative overflow-hidden group hover:border-blue-500/50 transition-all duration-300">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-blue-500/5 rounded-bl-full group-hover:bg-blue-500/15 transition-all"></div>
+                <div class="text-3xl mb-6">💰</div>
+                <h3 class="text-xl font-bold text-white mb-3">Cost-to-Performance ROI</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Detailed financial modeling demonstrating how switching local inference workloads to 32GB Intel Arc Pro configurations pays for itself within 30 days of heavy API usage.
+                </p>
+            </div>
+        </div>
+    </section>
+
     <!-- Footer -->
-    <footer class="border-t border-dark-border py-12 text-center text-xs text-gray-500">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-            <div class="flex items-center gap-2">
-                <div class="w-6 h-6 rounded-md bg-accent flex items-center justify-center text-white text-xs">
-                    <i class="fa-solid fa-shield-halved"></i>
-                </div>
-                <span class="font-bold text-gray-300">GarageGuard</span>
-            </div>
-            <p>&copy; 2024 GarageGuard Inc. All rights reserved. Built for local privacy sovereignty.</p>
-            <div class="flex gap-4">
-                <a href="#" class="hover:text-gray-300 transition-colors">Privacy Policy</a>
-                <a href="#" class="hover:text-gray-300 transition-colors">Terms of Service</a>
-            </div>
+    <footer class="border-t border-gray-800/60 py-12 text-center text-xs text-gray-500">
+        <div class="max-w-7xl mx-auto px-4 space-y-4">
+            <p>&copy; 2026 ArcPro AI Benchmark Authority. All rights reserved. Independent research and publishing.</p>
+            <p class="text-gray-600">Intel and Arc Pro are registered trademarks of Intel Corporation. This product is independently produced.</p>
         </div>
     </footer>
 
-    <!-- Countdown Timer Script & Interaction Handler -->
+    <!-- Simple Countdown Script -->
     <script>
-        // Countdown Timer Logic
-        function startTimer(duration, display) {
-            let timer = duration, hours, minutes, seconds;
-            setInterval(function () {
-                hours = parseInt(timer / 3600, 10);
-                minutes = parseInt((timer % 3600) / 60, 10);
-                seconds = parseInt(timer % 60, 10);
-
-                hours = hours < 10 ? "0" + hours : hours;
-                minutes = minutes < 10 ? "0" + minutes : minutes;
-                seconds = seconds < 10 ? "0" + seconds : seconds;
-
-                display.textContent = hours + ":" + minutes + ":" + seconds;
-
-                if (--timer < 0) {
-                    timer = duration;
-                }
-            }, 1000);
+        function updateCountdown() {
+            // Simple visual countdown simulation for urgency
+            let now = new Date();
+            let hours = 18 - (now.getHours() % 19);
+            let mins = 59 - now.getMinutes();
+            let secs = 59 - now.getSeconds();
+            document.getElementById('countdown').innerText = 
+                String(hours).padStart(2, '0') + 'h : ' + 
+                String(mins).padStart(2, '0') + 'm : ' + 
+                String(secs).padStart(2, '0') + 's';
         }
-
-        window.onload = function () {
-            let fiveHours = 60 * 60 * 12 + 45 * 60 + 30,
-                display = document.querySelector('#countdown');
-            startTimer(fiveHours, display);
-        };
-
-        // Simple Waitlist Submission Simulation
-        function handleWaitlist(event) {
-            event.preventDefault();
-            const form = event.target;
-            const input = form.querySelector('input[type="email"]');
-            if(input && input.value) {
-                form.innerHTML = `
-                    <div class="bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 p-4 rounded-xl text-center text-sm font-medium">
-                        🎉 You're on the priority list! We'll notify you when Batch #1 ships.
-                    </div>
-                `;
-            }
-        }
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
     </script>
 </body>
 </html>
