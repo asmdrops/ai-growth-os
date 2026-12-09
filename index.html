@@ -1,223 +1,159 @@
 <!DOCTYPE html>
-<html lang="en" class="dark">
+<html lang="en" class="scroll-smooth dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Apple AI Agent Directory & Framework | Build for the Next App Store</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            darkMode: 'class',
-            theme: {
-                extend: {
-                    colors: {
-                        dark: {
-                            DEFAULT: '#0a0a0c',
-                            surface: '#121216',
-                            border: '#27272a'
-                        }
-                    }
-                }
-            }
-        }
-    </script>
+    <title>Google Nano Banana 3 Masterclass & Prompt Engineering Toolkit</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
-        @keyframes pulse-slow {
-            0%, 100% { opacity: 0.2; }
-            50% { opacity: 0.4; }
-        }
-        .animate-pulse-slow {
-            animation: pulse-slow 6s cubic-bezier(0.4, 0, 0.6, 1) infinite;
-        }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
     </style>
 </head>
-<body class="bg-dark text-slate-100 font-sans antialiased selection:bg-indigo-500 selection:text-white overflow-x-hidden">
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-indigo-500 selection:text-white">
 
-    <!-- Top Notification Bar (Urgency Factor) -->
-    <div class="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white text-xs sm:text-sm font-medium py-2.5 px-4 text-center relative z-50 shadow-md">
-        <span class="inline-block mr-2">⚡️ Market Shift Alert:</span> Apple’s Agentic App Store is coming. Early framework access closes in: 
-        <span id="countdown" class="font-bold bg-black/30 px-2 py-0.5 rounded ml-1 tracking-wider">03d : 14h : 22m : 45s</span>
+    <!-- Top Banner: Limited Time Launch Discount -->
+    <div class="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 px-4 py-3 text-center text-xs sm:text-sm font-semibold text-white shadow-lg relative z-50">
+        <span class="inline-flex items-center gap-1.5">
+            <svg class="w-4 h-4 animate-pulse" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            LAUNCH SPECIAL: 50% OFF + Prompt Engineering Toolkit expires in:
+        </span>
+        <span id="countdown" class="ml-2 font-mono bg-black/30 px-2 py-1 rounded text-amber-300">04h : 59m : 59s</span>
     </div>
 
     <!-- Navigation -->
-    <header class="sticky top-0 z-40 w-full border-b border-dark-border bg-dark/80 backdrop-blur-md">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+    <header class="sticky top-0 z-40 border-b border-slate-800/80 bg-slate-950/80 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
             <div class="flex items-center gap-3">
-                <div class="h-9 w-9 rounded-xl bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center shadow-lg shadow-indigo-500/20">
-                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-tr from-indigo-500 to-purple-500 flex items-center justify-center font-black text-lg text-white shadow-md shadow-indigo-500/20">
+                    N3
                 </div>
-                <span class="font-bold text-lg tracking-tight bg-gradient-to-r from-white to-slate-400 bg-clip-text text-transparent">AgentApple.io</span>
+                <div>
+                    <span class="font-bold text-base sm:text-lg tracking-tight bg-gradient-to-r from-white via-slate-200 to-slate-400 bg-clip-text text-transparent">NanoBanana3.ai</span>
+                    <span class="block text-[10px] text-indigo-400 font-medium tracking-widest uppercase">Masterclass & Toolkit</span>
+                </div>
             </div>
-            <nav class="hidden md:flex items-center gap-8 text-sm text-slate-300 font-medium">
-                <a href="#trends" class="hover:text-white transition-colors">Market Trend</a>
-                <a href="#directory" class="hover:text-white transition-colors">SaaS Directory</a>
-                <a href="#framework" class="hover:text-white transition-colors">Integration Framework</a>
-            </nav>
-            <div>
-                <a href="#waitlist" class="bg-slate-100 hover:bg-white text-dark text-sm font-semibold px-4 py-2 rounded-lg transition-all shadow-sm hover:shadow-white/20">
-                    Secure Early Access
-                </a>
-            </div>
+            <a href="#enroll" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-xl font-semibold text-sm bg-white text-slate-950 hover:bg-slate-200 transition-all shadow-lg hover:scale-[1.02] active:scale-95">
+                Secure Your Spot
+            </a>
         </div>
     </header>
 
-    <!-- Hero Section with Required Image & Trend Focus -->
-    <section class="relative min-h-[90vh] flex items-center justify-center py-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
-        <!-- Background Hero Image with Dark Gradient Overlay -->
+    <!-- Hero Section -->
+    <section class="relative min-h-[90vh] flex items-center justify-center overflow-hidden py-16 sm:py-24">
+        <!-- Hero Background Image with Overlay -->
         <div class="absolute inset-0 z-0">
-            <img src="https://source.unsplash.com/1600x900/?A,tech" alt="Apple AI Tech Background" class="w-full h-full object-cover object-center filter brightness-50 contrast-125 scale-105">
-            <div class="absolute inset-0 bg-gradient-to-t from-dark via-dark/80 to-transparent"></div>
-            <div class="absolute inset-0 bg-radial-at-c from-indigo-500/10 via-transparent to-transparent animate-pulse-slow"></div>
+            <img src="https://source.unsplash.com/1600x900/?A,tech" alt="Google Nano Banana 3 Masterclass Background" class="w-full h-full object-cover object-center opacity-25 filter saturate-50">
+            <div class="absolute inset-0 bg-gradient-to-b from-slate-950/70 via-slate-950/90 to-slate-950"></div>
         </div>
 
-        <div class="relative z-10 max-w-5xl mx-auto text-center">
-            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-indigo-500/10 border border-indigo-500/30 text-indigo-400 text-xs sm:text-sm font-medium mb-8 backdrop-blur-md">
+        <!-- Glow Effects -->
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-72 sm:w-96 h-72 sm:h-96 bg-indigo-600/20 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <!-- Market Trend Badge -->
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs sm:text-sm font-medium mb-6 sm:mb-8 backdrop-blur-sm">
                 <span class="flex h-2 w-2 rounded-full bg-indigo-400 animate-ping"></span>
-                The Verge Trend Analysis: Apple's AI App Store Horizon
+                <span>Market Trend Analysis: Custom Style Replication is Here</span>
             </div>
 
-            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white mb-6 leading-[1.1]">
-                Build, Scale, & Monetize for Apple's <span class="bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">AI Agent Ecosystem</span>
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white max-w-5xl mx-auto leading-[1.1] mb-6">
+                Master <span class="bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">Google Nano Banana 3</span> & Dominate Visual AI Generation
             </h1>
 
-            <p class="text-lg sm:text-xl text-slate-300 max-w-3xl mx-auto mb-10 leading-relaxed">
-                As Apple prepares to launch the definitive App Store for autonomous AI agents, standard code won't cut it. Access the premier B2B SaaS directory and integration framework built specifically for Apple Silicon and native frameworks.
+            <p class="text-base sm:text-xl text-slate-300 max-w-2xl mx-auto font-normal leading-relaxed mb-10">
+                Capitalize on the breakthrough generative trend where AI matches your custom style instantly. Get the definitive high-ticket masterclass and production-ready prompt engineering toolkit.
             </p>
 
-            <!-- Waitlist Form (High Converting) -->
-            <div id="waitlist" class="max-w-xl mx-auto bg-dark-surface/90 border border-dark-border p-3 sm:p-4 rounded-2xl shadow-2xl backdrop-blur-xl">
-                <form class="flex flex-col sm:flex-row gap-3">
-                    <input type="email" required placeholder="Enter your work email (e.g. dev@company.com)" class="flex-grow bg-dark border border-dark-border px-4 py-3.5 rounded-xl text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition-colors">
-                    <button type="submit" class="bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white font-semibold px-6 py-3.5 rounded-xl text-sm transition-all shadow-lg shadow-indigo-600/30 whitespace-nowrap">
-                        Claim Framework Access 🚀
+            <!-- Lead Capture / Waitlist Form (Limited Time Focus) -->
+            <div id="enroll" class="max-w-xl mx-auto bg-slate-900/80 border border-slate-800 p-6 sm:p-8 rounded-3xl shadow-2xl backdrop-blur-xl">
+                <div class="mb-5 text-left">
+                    <h3 class="text-lg sm:text-xl font-bold text-white">Claim Your Masterclass Access</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-1">Includes complete Nano Banana 3 toolkit, prompt frameworks, and 50% launch discount.</p>
+                </div>
+                
+                <form onsubmit="event.preventDefault(); alert('Success! Check your email for your access link and discount code.');" class="space-y-4">
+                    <div>
+                        <input type="email" required placeholder="Enter your professional email..." class="w-full px-4 py-3.5 rounded-xl bg-slate-950 border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 text-sm">
+                    </div>
+                    <button type="submit" class="w-full py-4 rounded-xl font-bold text-sm bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white hover:opacity-95 transition-all shadow-lg shadow-indigo-600/25 hover:scale-[1.01] active:scale-95 cursor-pointer">
+                        Get Instant Access (50% Off Applied)
                     </button>
+                    <p class="text-[11px] text-slate-500 text-center">🔒 Secure checkout. Instant digital delivery. 30-day money-back guarantee.</p>
                 </form>
-                <div class="flex items-center justify-center gap-6 mt-4 text-xs text-slate-400">
-                    <span>🛡️ Zero spam, instant API docs</span>
-                    <span>⚡️ Built for Apple CoreML & LLMs</span>
-                </div>
             </div>
         </div>
     </section>
 
-    <!-- Market Trend Breakdown (LinkedIn Style) -->
-    <section id="trends" class="py-24 px-4 sm:px-6 lg:px-8 border-t border-dark-border bg-dark-surface/50">
-        <div class="max-w-4xl mx-auto">
-            <div class="text-center mb-16">
-                <h2 class="text-xs font-bold tracking-widest text-indigo-400 uppercase mb-3">Market Intelligence Breakdown</h2>
-                <h3 class="text-3xl sm:text-4xl font-bold text-white">Why Apple’s Next Move Changes Everything for SaaS Builders</h3>
+    <!-- Features Section (Trend-Aligned & High Value) -->
+    <section class="py-20 sm:py-32 border-t border-slate-900 bg-slate-950/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 sm:mb-24">
+                <h2 class="text-xs sm:text-sm font-semibold tracking-widest uppercase text-indigo-400 mb-3">Engineered for Maximum Margin & Output</h2>
+                <p class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">Everything you need to master Nano Banana 3</p>
             </div>
 
-            <div class="bg-dark border border-dark-border rounded-2xl p-6 sm:p-10 shadow-xl space-y-6">
-                <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
-                    According to recent reports by <span class="text-white font-semibold">The Verge</span>, Apple is actively architecting an App Store ecosystem designed entirely around autonomous AI agents. For B2B developers, this represents the single biggest platform shift since the App Store launch in 2008.
-                </p>
-
-                <div class="border-l-2 border-indigo-500 pl-4 sm:pl-6 my-6 space-y-4">
-                    <div class="flex items-start gap-3">
-                        <span class="text-xl">📈</span>
-                        <p class="text-slate-300 text-sm sm:text-base"><strong class="text-white">Native Integration Advantage:</strong> Agents running on Apple silicon require specialized bridging frameworks to hook into CoreML and private cloud compute safely.</p>
-                    </div>
-                    <div class="flex items-start gap-3">
-                        <span class="text-xl">💰</span>
-                        <p class="text-slate-300 text-sm sm:text-base"><strong class="text-white">Recurring Revenue Models:</strong> Standard one-time app purchases are dead; the agent economy runs on micro-subscriptions and API consumption metrics.</p>
-                    </div>
-                    <div class="flex items-start gap-3">
-                        <span class="text-xl">🔒</span>
-                        <p class="text-slate-300 text-sm sm:text-base"><strong class="text-white">Enterprise Privacy Compliance:</strong> Apple's stringent data governance requires strict sandboxing that generic agent libraries cannot provide out of the box.</p>
-                    </div>
-                </div>
-
-                <p class="text-slate-400 text-sm italic">
-                    — Extracted from our weekly executive briefing read by 14,000+ top-tier SaaS founders and iOS developers.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Features / Framework Section -->
-    <section id="framework" class="py-24 px-4 sm:px-6 lg:px-8 border-t border-dark-border">
-        <div class="max-w-7xl mx-auto">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <h2 class="text-xs font-bold tracking-widest text-indigo-400 uppercase mb-3">Engineering Infrastructure</h2>
-                <h3 class="text-3xl sm:text-4xl font-bold text-white mb-4">Everything You Need to Deploy Apple-Ready Agents</h3>
-                <p class="text-slate-400 text-base">We bridge the gap between complex AI logic sets and Apple's strict framework limitations.</p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                
                 <!-- Feature 1 -->
-                <div class="bg-dark-surface border border-dark-border p-8 rounded-2xl hover:border-indigo-500/50 transition-colors group">
-                    <div class="h-12 w-12 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 mb-6 group-hover:scale-110 transition-transform">
-                        📂
+                <div class="bg-slate-900/50 border border-slate-800/80 p-8 rounded-3xl hover:border-indigo-500/50 transition-all group">
+                    <div class="w-12 h-12 rounded-2xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 text-xl font-bold mb-6 group-hover:scale-110 transition-transform">
+                        ⚡
                     </div>
-                    <h4 class="text-xl font-bold text-white mb-3">Curated B2B Directory</h4>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Instantly source, audit, and integrate pre-vetted B2B SaaS tools that offer native Apple framework bindings and ready-to-use APIs.
+                    <h3 class="text-xl font-bold text-white mb-3">Custom Style Replication</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Master the exact prompting architecture required to make Google Nano Banana 3 mirror your brand aesthetics, artistic signatures, and complex visual criteria seamlessly.
                     </p>
                 </div>
 
                 <!-- Feature 2 -->
-                <div class="bg-dark-surface border border-dark-border p-8 rounded-2xl hover:border-indigo-500/50 transition-colors group">
-                    <div class="h-12 w-12 rounded-xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-purple-400 mb-6 group-hover:scale-110 transition-transform">
-                        ⚡️
+                <div class="bg-slate-900/50 border border-slate-800/80 p-8 rounded-3xl hover:border-purple-500/50 transition-all group">
+                    <div class="w-12 h-12 rounded-2xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-purple-400 text-xl font-bold mb-6 group-hover:scale-110 transition-transform">
+                        🛠️
                     </div>
-                    <h4 class="text-xl font-bold text-white mb-3">Unified Agent Framework</h4>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Write once, execute securely across macOS, iOS, and iPadOS environments with automated sandboxing and optimized token routing.
+                    <h3 class="text-xl font-bold text-white mb-3">The Prompt Engineering Toolkit</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Plug-and-play production prompts designed specifically for commercial workflows, bypassing trial-and-error phases to generate elite outputs immediately.
                     </p>
                 </div>
 
                 <!-- Feature 3 -->
-                <div class="bg-dark-surface border border-dark-border p-8 rounded-2xl hover:border-indigo-500/50 transition-colors group">
-                    <div class="h-12 w-12 rounded-xl bg-pink-500/10 border border-pink-500/20 flex items-center justify-center text-pink-400 mb-6 group-hover:scale-110 transition-transform">
+                <div class="bg-slate-900/50 border border-slate-800/80 p-8 rounded-3xl hover:border-pink-500/50 transition-all group">
+                    <div class="w-12 h-12 rounded-2xl bg-pink-500/10 border border-pink-500/20 flex items-center justify-center text-pink-400 text-xl font-bold mb-6 group-hover:scale-110 transition-transform">
                         📈
                     </div>
-                    <h4 class="text-xl font-bold text-white mb-3">Recurring Revenue Engine</h4>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Monetize your agent through native Apple in-app purchases bundled seamlessly with automated B2B usage tracking.
+                    <h3 class="text-xl font-bold text-white mb-3">Market Trend Blueprints</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Leverage real-time market data and LinkedIn trend-analysis frameworks to commercialize your generated assets into high-margin digital knowledge products.
                     </p>
                 </div>
+
             </div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="border-t border-dark-border bg-dark-surface py-12 px-4 sm:px-6 lg:px-8 text-center text-sm text-slate-500">
-        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6">
-            <div class="flex items-center gap-3">
-                <div class="h-7 w-7 rounded-lg bg-indigo-600 flex items-center justify-center text-white font-bold text-xs">A</div>
-                <span class="font-semibold text-slate-300">AgentApple.io</span>
-            </div>
-            <p>&copy; <script>document.write(new Date().getFullYear())</script> AgentApple.io. All rights reserved. Built for elite SaaS developers.</p>
-            <div class="flex gap-6">
-                <a href="#" class="hover:text-slate-300 transition-colors">Privacy</a>
-                <a href="#" class="hover:text-slate-300 transition-colors">Terms</a>
-                <a href="#" class="hover:text-slate-300 transition-colors">API Status</a>
-            </div>
+    <footer class="border-t border-slate-900 py-12 text-center text-xs text-slate-500">
+        <div class="max-w-7xl mx-auto px-4">
+            <p>&copy; 2025 NanoBanana3 Masterclass. All rights reserved. Built for digital education authorities.</p>
         </div>
     </footer>
 
-    <!-- Simple Countdown Script for Urgency Banner -->
+    <!-- Simple Countdown Script for Limited Time Urgency -->
     <script>
         function updateCountdown() {
-            const dest = new Date().getTime() + (3 * 24 * 60 * 60 * 1000) + (14 * 60 * 60 * 1000);
-            const now = new Date().getTime();
-            const diff = dest - now;
-
-            if (diff > 0) {
-                const days = Math.floor(diff / (1000 * 60 * 60 * 24));
-                const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-                const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
-                const seconds = Math.floor((diff % (1000 * 60)) / 1000);
-
-                document.getElementById('countdown').innerText = 
-                    String(days).padStart(2, '0') + 'd : ' + 
-                    String(hours).padStart(2, '0') + 'h : ' + 
-                    String(minutes).padStart(2, '0') + 'm : ' + 
-                    String(seconds).padStart(2, '0') + 's';
-            }
+            const countdownEl = document.getElementById('countdown');
+            let time = 17999; // ~5 hours in seconds
+            setInterval(() => {
+                if (time > 0) time--;
+                let hours = Math.floor(time / 3600);
+                let minutes = Math.floor((time % 3600) / 60);
+                let seconds = time % 60;
+                countdownEl.innerText = `${String(hours).padStart(2, '0')}h : ${String(minutes).padStart(2, '0')}m : ${String(seconds).padStart(2, '0')}s`;
+            }, 1000);
         }
-        setInterval(updateCountdown, 1000);
         updateCountdown();
     </script>
 </body>
