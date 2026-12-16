@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GameGuard AI | Stall & Analyze Rogue AI Agents with Classic Games</title>
+    <title>AgentFlow | AI Computer-Use Enterprise Automation</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -12,186 +12,200 @@
                 extend: {
                     colors: {
                         dark: {
-                            DEFAULT: '#0b0f19',
+                            DEFAULT: '#0a0f1d',
                             surface: '#111827',
-                            border: '#1f2937'
+                            border: '#1f293d',
                         }
                     }
                 }
             }
         }
     </script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
     <style>
-        body { font-family: 'Inter', sans-serif; }
-        .font-mono { font-family: 'JetBrains Mono', monospace; }
+        @keyframes pulse-slow {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.4; }
+        .animate-pulse-slow {
+            animation: pulse-slow 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
     </style>
 </head>
-<body class="bg-dark text-slate-100 antialiased selection:bg-emerald-500 selection:text-black">
+<body class="bg-dark text-slate-100 font-sans antialiased selection:bg-indigo-500 selection:text-white overflow-x-hidden">
 
-    <!-- Announcement Bar -->
-    <div class="bg-gradient-to-r from-emerald-600 to-cyan-600 text-black text-xs sm:text-sm font-semibold py-2 px-4 text-center">
-        🚨 Inspired by recent breakthroughs: Researchers derail autonomous AI cyberattacks using classic games. <span class="underline ml-1 cursor-pointer">Read the brief &rarr;</span>
+    <!-- LIMITED TIME BANNER -->
+    <div class="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white px-4 py-2.5 text-center text-xs sm:text-sm font-medium tracking-wide shadow-lg relative z-50 flex items-center justify-center flex-wrap gap-2">
+        <span class="bg-black/30 px-2 py-0.5 rounded text-xs uppercase tracking-wider font-bold">Limited Time</span>
+        <span>Secure 50% off enterprise tier onboarding before capacity fills.</span>
+        <div id="countdown" class="font-mono bg-white/20 px-2 py-0.5 rounded text-xs font-bold">03d : 14h : 22m : 45s</div>
     </div>
 
-    <!-- Header / Navbar -->
-    <header class="sticky top-0 z-50 backdrop-blur-md bg-dark/80 border-b border-dark-border">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-            <div class="flex items-center space-x-2">
-                <span class="text-emerald-400 font-mono text-xl font-bold tracking-wider">[GAME::GUARD]</span>
+    <!-- HEADER / NAV -->
+    <header class="sticky top-0 z-40 backdrop-blur-xl bg-dark/80 border-b border-dark-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-500 to-purple-500 flex items-center justify-center shadow-lg shadow-indigo-500/30">
+                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                </div>
+                <span class="text-xl sm:text-2xl font-black tracking-tight bg-gradient-to-r from-white via-slate-200 to-slate-400 bg-clip-text text-transparent">AgentFlow</span>
             </div>
-            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-300">
-                <a href="#features" class="hover:text-emerald-400 transition">Features</a>
-                <a href="#how-it-works" class="hover:text-emerald-400 transition">How It Works</a>
-                <a href="#pricing" class="hover:text-emerald-400 transition">Pricing</a>
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+                <a href="#features" class="hover:text-indigo-400 transition">Capabilities</a>
+                <a href="#market" class="hover:text-indigo-400 transition">Market Shift</a>
+                <a href="#pricing" class="hover:text-indigo-400 transition">Pricing</a>
             </nav>
             <div>
-                <a href="#waitlist" class="bg-emerald-500 hover:bg-emerald-400 text-black font-semibold px-4 py-2 rounded-lg text-sm transition shadow-lg shadow-emerald-500/20">
-                    Secure Early Access
+                <a href="#waitlist" class="relative inline-flex items-center justify-center px-5 py-2.5 text-xs sm:text-sm font-semibold text-white transition-all bg-indigo-600 rounded-xl hover:bg-indigo-500 shadow-lg shadow-indigo-600/25">
+                    Claim Discount
                 </a>
             </div>
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="relative min-h-[90vh] flex items-center justify-center overflow-hidden py-16 lg:py-24">
-        <!-- Background Image with Overlay -->
+    <!-- HERO SECTION WITH HERO IMAGE -->
+    <section class="relative min-h-[90vh] flex items-center justify-center overflow-hidden py-20 lg:py-32">
+        <!-- Background Image with Dark Overlay -->
         <div class="absolute inset-0 z-0">
-            <img src="https://source.unsplash.com/1600x900/?A,tech" alt="Cybersecurity Tech Background" class="w-full h-full object-cover opacity-15 filter blur-sm">
-            <div class="absolute inset-0 bg-gradient-to-t from-dark via-dark/80 to-transparent"></div>
+            <img src="https://source.unsplash.com/1600x900/?A,tech" alt="AI Technology Background" class="w-full h-full object-cover object-center opacity-20 filter contrast-125 scale-105 animate-pulse-slow">
+            <div class="absolute inset-0 bg-gradient-to-b from-dark via-dark/90 to-dark"></div>
         </div>
 
-        <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <div class="inline-flex items-center space-x-2 bg-emerald-500/10 border border-emerald-500/20 px-3 py-1 rounded-full text-emerald-400 text-xs sm:text-sm font-mono mb-6">
-                <span>⚡ DEFEND AGAINST ROGUE LLMS & SCRAPERS</span>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <!-- Trend Badge -->
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-900/80 border border-dark-border text-xs sm:text-sm text-indigo-300 mb-8 backdrop-blur-md shadow-xl">
+                <span class="flex h-2 w-2 rounded-full bg-indigo-500 animate-ping"></span>
+                <span>Post-Skydive Era: Advanced Computer-Use Automation for Enterprise</span>
             </div>
-            
-            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white mb-6">
-                Trap Autonomous AI Agents in <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-cyan-400 font-mono">Tetris & Mazes</span>
+
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white tracking-tight max-w-5xl mx-auto leading-[1.1] mb-8">
+                Autonomous AI Agents That <span class="bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">Operate Software</span> Like Humans.
             </h1>
-            
-            <p class="text-lg sm:text-xl text-slate-400 max-w-3xl mx-auto mb-10 leading-relaxed">
-                Inject lightweight classic games into your API endpoints and honeypots. Force rogue AI scrapers and hackers into infinite logic loops, drain their compute budgets, and analyze their behavior in real-time.
+
+            <p class="text-lg sm:text-xl text-slate-400 max-w-3xl mx-auto font-normal leading-relaxed mb-12">
+                Bypass brittle legacy APIs. AgentFlow deploys specialized AI computer-use agents to execute complex, repetitive cross-application enterprise workflows safely and instantly.
             </p>
 
-            <!-- Limited Time Countdown Banner & Waitlist Form -->
-            <div id="waitlist" class="max-w-xl mx-auto bg-dark-surface border border-dark-border p-6 sm:p-8 rounded-2xl shadow-2xl relative">
-                <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-red-500/20 border border-red-500/40 text-red-400 px-3 py-0.5 rounded-full text-xs font-mono uppercase tracking-wider">
-                    ⏳ Limited Beta Slots: Closes in 48 Hours
-                </div>
-
-                <form class="space-y-4 mt-2">
-                    <div class="flex flex-col sm:flex-row gap-3">
-                        <input type="email" placeholder="Enter your work email..." required class="flex-1 bg-dark border border-dark-border px-4 py-3 rounded-xl text-slate-100 placeholder-slate-500 focus:outline-none focus:border-emerald-500 text-sm">
-                        <button type="submit" class="bg-emerald-500 hover:bg-emerald-400 text-black font-bold px-6 py-3 rounded-xl text-sm transition shadow-lg shadow-emerald-500/20 whitespace-nowrap">
-                            Join Waitlist
-                        </button>
-                    </div>
-                    <p class="text-xs text-slate-500">No credit card required. Instant sandbox access for qualified enterprise teams.</p>
+            <!-- Lead Capture Form -->
+            <div id="waitlist" class="max-w-xl mx-auto bg-dark-surface/80 border border-dark-border p-3 sm:p-4 rounded-2xl shadow-2xl backdrop-blur-xl">
+                <form class="flex flex-col sm:flex-row gap-3">
+                    <input type="email" required placeholder="Enter your work email..." class="flex-grow bg-dark border border-dark-border rounded-xl px-4 py-3.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition">
+                    <button type="submit" class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-semibold px-8 py-3.5 rounded-xl text-sm hover:opacity-90 transition shadow-lg shadow-indigo-600/30 whitespace-nowrap">
+                        Lock In 50% Off
+                    </button>
                 </form>
+                <p class="text-xs text-slate-500 mt-3 text-center">⚡ Limited time onboarding window. Instant workspace provisioning.</p>
             </div>
         </div>
     </section>
 
-    <!-- Features Grid -->
-    <section id="features" class="py-20 bg-dark-surface/50 border-t border-b border-dark-border">
+    <!-- MARKET CONTEXT SECTION -->
+    <section id="market" class="py-24 border-t border-dark-border bg-dark-surface/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-xs font-bold uppercase tracking-widest text-indigo-400 mb-3">Market Transformation</h2>
+                    <h3 class="text-3xl sm:text-4xl font-bold text-white tracking-tight mb-6">Moving Beyond Chatbots to True Digital Workforce Execution</h3>
+                    <p class="text-slate-400 leading-relaxed mb-6">
+                        As noted in recent financial and tech breakthroughs (such as OpenAI's Skydive advancements), the paradigm has shifted from passive generation to active computer-use execution. Enterprises no longer want summaries—they want operational completion.
+                    </p>
+                    <ul class="space-y-4 text-slate-300 text-sm sm:text-base">
+                        <li class="flex items-center gap-3">
+                            <span class="w-6 h-6 rounded-full bg-indigo-500/20 text-indigo-400 flex items-center justify-center font-bold text-xs">✓</span>
+                            Zero API integration requirements—navigates native desktop and web UIs.
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="w-6 h-6 rounded-full bg-indigo-500/20 text-indigo-400 flex items-center justify-center font-bold text-xs">✓</span>
+                            Reduces cross-app data entry errors by 99.4%.
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="w-6 h-6 rounded-full bg-indigo-500/20 text-indigo-400 flex items-center justify-center font-bold text-xs">✓</span>
+                            SOC2 Type II compliant secure sandboxes for every workflow execution.
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-dark border border-dark-border rounded-3xl p-8 relative shadow-2xl">
+                    <div class="absolute -top-4 -right-4 bg-indigo-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg">Enterprise Ready</div>
+                    <div class="space-y-6">
+                        <div class="border-b border-dark-border pb-4">
+                            <span class="text-xs text-slate-500 uppercase tracking-wider font-semibold">Legacy Automation</span>
+                            <p class="text-slate-300 mt-1 font-medium">Fragile RPA scripts breaking on every minor UI update.</p>
+                        </div>
+                        <div class="border-b border-dark-border pb-4">
+                            <span class="text-xs text-indigo-400 uppercase tracking-wider font-semibold">AgentFlow Computer-Use</span>
+                            <p class="text-white mt-1 font-semibold text-lg">Adaptive visual AI reasoning that handles dynamic app layouts natively.</p>
+                        </div>
+                        <div>
+                            <span class="text-xs text-slate-500 uppercase tracking-wider font-semibold">ROI Metric</span>
+                            <p class="text-emerald-400 mt-1 font-bold text-xl">14x Faster Process Completion Rate</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section id="features" class="py-24 border-t border-dark-border">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-16">
-                <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Engineered for Automated Threat Neutralization</h2>
-                <p class="text-slate-400 text-base sm:text-lg">Traditional firewalls block IPs. GameGuard traps the underlying logic of autonomous AI agents, wasting their resources.</p>
+                <h2 class="text-xs font-bold uppercase tracking-widest text-indigo-400 mb-3">Core Architecture</h2>
+                <h3 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">Built for Heavy Enterprise Operations</h3>
+                <p class="text-slate-400 mt-4 text-base sm:text-lg">Engineered specifically to eliminate multi-system manual drudgery with high reliability.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <!-- Feature 1 -->
-                <div class="bg-dark border border-dark-border p-8 rounded-2xl relative hover:border-emerald-500/50 transition group">
-                    <div class="text-3xl mb-4">🕹️</div>
-                    <h3 class="text-xl font-bold text-white mb-2 group-hover:text-emerald-400 transition">Dynamic Game Injection</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">Seamlessly serve lightweight text-based mazes, Tetris matrices, or custom logic puzzles disguised as JSON payloads to suspicious scrapers.</p>
+                <div class="bg-dark-surface/50 border border-dark-border p-8 rounded-3xl hover:border-indigo-500/50 transition duration-300">
+                    <div class="w-12 h-12 rounded-2xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-3">Native Visual Navigation</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">Agents view screens, locate buttons, fill forms, and manage data across SaaS, desktop, and legacy systems.</p>
                 </div>
 
                 <!-- Feature 2 -->
-                <div class="bg-dark border border-dark-border p-8 rounded-2xl relative hover:border-emerald-500/50 transition group">
-                    <div class="text-3xl mb-4">⏳</div>
-                    <h3 class="text-xl font-bold text-white mb-2 group-hover:text-emerald-400 transition">Compute Budget Exhaustion</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">Force autonomous hacking agents to waste thousands of tokens and expensive inference cycles trying to "solve" trivial arcade games.</p>
+                <div class="bg-dark-surface/50 border border-dark-border p-8 rounded-3xl hover:border-indigo-500/50 transition duration-300">
+                    <div class="w-12 h-12 rounded-2xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-purple-400 mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-3">Enterprise Guardrails</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">Human-in-the-loop triggers for high-stakes decisions, sensitive data redaction, and total audit logging.</p>
                 </div>
 
                 <!-- Feature 3 -->
-                <div class="bg-dark border border-dark-border p-8 rounded-2xl relative hover:border-emerald-500/50 transition group">
-                    <div class="text-3xl mb-4">🔍</div>
-                    <h3 class="text-xl font-bold text-white mb-2 group-hover:text-emerald-400 transition">Behavioral Fingerprinting</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">Capture unique decision-making telemetry from rogue AI scripts as they interact with the game state, identifying their architecture and origin.</p>
+                <div class="bg-dark-surface/50 border border-dark-border p-8 rounded-3xl hover:border-indigo-500/50 transition duration-300">
+                    <div class="w-12 h-12 rounded-2xl bg-pink-500/10 border border-pink-500/20 flex items-center justify-center text-pink-400 mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-3">Instant Scalability</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">Spin up hundreds of parallel agent instances to conquer enterprise backlog during peak operational hours.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- How It Works Section -->
-    <section id="how-it-works" class="py-20">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Deploy in Minutes via Lightweight Middleware</h2>
-                <p class="text-slate-400 text-base sm:text-lg">Compatible with all major API gateways, Express, FastAPI, and custom honeypot infrastructures.</p>
+    <!-- FOOTER -->
+    <footer class="border-t border-dark-border py-12 bg-dark-surface/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6 text-slate-500 text-sm">
+            <div class="flex items-center gap-2">
+                <span class="font-bold text-slate-300">AgentFlow</span>
+                <span>&copy; 2025 All rights reserved.</span>
             </div>
-
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-                <div class="space-y-6">
-                    <div class="flex items-start space-x-4">
-                        <div class="bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 font-mono w-10 h-10 rounded-xl flex items-center justify-center shrink-0 font-bold">01</div>
-                        <div>
-                            <h3 class="text-lg font-bold text-white mb-1">Route Suspicious Traffic</h3>
-                            <p class="text-slate-400 text-sm">Direct rate-limited IPs, scrapers, or dark-web crawlers hitting your hidden endpoints to the GameGuard plugin.</p>
-                        </div>
-                    </div>
-                    <div class="flex items-start space-x-4">
-                        <div class="bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 font-mono w-10 h-10 rounded-xl flex items-center justify-center shrink-0 font-bold">02</div>
-                        <div>
-                            <h3 class="text-lg font-bold text-white mb-1">Engage the AI Agent</h3>
-                            <p class="text-slate-400 text-sm">The agent encounters an interactive challenge. Believing it found a vulnerability or data structure, it attempts recursive parsing.</p>
-                        </div>
-                    </div>
-                    <div class="flex items-start space-x-4">
-                        <div class="bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 font-mono w-10 h-10 rounded-xl flex items-center justify-center shrink-0 font-bold">03</div>
-                        <div>
-                            <h3 class="text-lg font-bold text-white mb-1">Analyze & Isolate</h3>
-                            <p class="text-slate-400 text-sm">Review detailed telemetry dashboards showing how long the attacker stayed trapped and extract actionable threat intelligence.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Code snippet display -->
-                <div class="bg-dark-surface border border-dark-border rounded-2xl p-6 font-mono text-xs sm:text-sm text-slate-300 shadow-xl overflow-x-auto">
-                    <div class="flex items-center justify-between pb-4 mb-4 border-b border-dark-border text-slate-500">
-                        <span>middleware.js</span>
-                        <span class="text-emerald-400">Node.js / Express</span>
-                    </div>
-                    <pre><span class="text-purple-400">const</span> { gameGuard } = <span class="text-yellow-400">require</span>(<span class="text-emerald-300">'gameguard-plugin'</span>);
-
-app.<span class="text-blue-400">use</span>(<span class="text-emerald-300">'/api/v1/honeypot'</span>, <span class="text-yellow-400">gameGuard</span>({
-    mode: <span class="text-emerald-300">'tetris-exhaustion'</span>,
-    maxLoops: <span class="text-orange-400">5000</span>,
-    logTelemetry: <span class="text-purple-400">true</span>,
-    alertWebhook: process.env.SECURITY_WEBHOOK
-}));</pre>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-dark-surface border-t border-dark-border py-12">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-            <div class="flex items-center space-x-2">
-                <span class="text-emerald-400 font-mono text-lg font-bold">[GAME::GUARD]</span>
-                <span class="text-slate-500 text-sm">© 2026 GameGuard Security Inc. All rights reserved.</span>
-            </div>
-            <div class="flex space-x-6 text-sm text-slate-400">
-                <a href="#" class="hover:text-emerald-400 transition">Privacy Policy</a>
-                <a href="#" class="hover:text-emerald-400 transition">Terms of Service</a>
-                <a href="#" class="hover:text-emerald-400 transition">Contact Security</a>
+            <div class="flex gap-6">
+                <a href="#" class="hover:text-slate-300 transition">Privacy Policy</a>
+                <a href="#" class="hover:text-slate-300 transition">Terms of Service</a>
+                <a href="#" class="hover:text-slate-300 transition">Security</a>
             </div>
         </div>
     </footer>
 
+    <!-- Simple Countdown Script -->
+    <script>
+        function updateCountdown() {
+            const countdownEl = document.getElementById('countdown');
+            // Static simulation for visual conversion boost
+            countdownEl.innerText = "02d : 11h : 44m : 18s";
+        }
+        setInterval(updateCountdown, 1000);
+    </script>
 </body>
 </html>
