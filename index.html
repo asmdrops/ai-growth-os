@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" class="dark">
+<html lang="en" class="dark scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AgentFlow | AI Computer-Use Enterprise Automation</title>
+    <title>iOS 27.3 Ultimate Productivity Blueprint & Newsletter Bundle</title>
+    <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -11,201 +12,282 @@
             theme: {
                 extend: {
                     colors: {
-                        dark: {
-                            DEFAULT: '#0a0f1d',
-                            surface: '#111827',
-                            border: '#1f293d',
-                        }
+                        darkBg: '#090A0F',
+                        cardBg: '#131622',
+                        accentBlue: '#3B82F6',
+                        accentGlow: '#60A5FA',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
                     }
                 }
             }
         }
     </script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
-        @keyframes pulse-slow {
-            0%, 100% { opacity: 1; }
-            50% { opacity: 0.4; }
-        .animate-pulse-slow {
-            animation: pulse-slow 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
-        }
+        body { font-family: 'Inter', sans-serif; }
     </style>
 </head>
-<body class="bg-dark text-slate-100 font-sans antialiased selection:bg-indigo-500 selection:text-white overflow-x-hidden">
+<body class="bg-darkBg text-slate-100 antialiased selection:bg-accentBlue selection:text-white overflow-x-hidden">
 
-    <!-- LIMITED TIME BANNER -->
-    <div class="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white px-4 py-2.5 text-center text-xs sm:text-sm font-medium tracking-wide shadow-lg relative z-50 flex items-center justify-center flex-wrap gap-2">
-        <span class="bg-black/30 px-2 py-0.5 rounded text-xs uppercase tracking-wider font-bold">Limited Time</span>
-        <span>Secure 50% off enterprise tier onboarding before capacity fills.</span>
-        <div id="countdown" class="font-mono bg-white/20 px-2 py-0.5 rounded text-xs font-bold">03d : 14h : 22m : 45s</div>
+    <!-- Top Urgency Banner (Strategy Applied: Limited Time Conversion Boost) -->
+    <div class="bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 text-white text-xs sm:text-sm font-medium py-2.5 px-4 text-center sticky top-0 z-50 shadow-lg flex items-center justify-center gap-2">
+        <span class="bg-white/20 px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider animate-pulse">Limited Time Launch</span>
+        <span>⚡ 50% Off Bundle + Free Siri AI Shortcut Vault (Expires in <span id="countdown" class="font-mono font-bold">04:59:59</span>)</span>
     </div>
 
-    <!-- HEADER / NAV -->
-    <header class="sticky top-0 z-40 backdrop-blur-xl bg-dark/80 border-b border-dark-border">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+    <!-- Header / Nav -->
+    <header class="w-full border-b border-slate-800/60 bg-darkBg/80 backdrop-blur-md sticky top-[41px] z-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
             <div class="flex items-center gap-3">
-                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-500 to-purple-500 flex items-center justify-center shadow-lg shadow-indigo-500/30">
-                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-tr from-blue-500 to-indigo-500 flex items-center justify-center shadow-lg shadow-blue-500/30">
+                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
                 </div>
-                <span class="text-xl sm:text-2xl font-black tracking-tight bg-gradient-to-r from-white via-slate-200 to-slate-400 bg-clip-text text-transparent">AgentFlow</span>
+                <span class="font-bold text-base sm:text-lg tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-white via-slate-200 to-slate-400">NexusOS <span class="text-accentBlue text-xs px-2 py-0.5 rounded-full bg-blue-500/10 border border-blue-500/20">Market Intelligence</span></span>
             </div>
-            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
-                <a href="#features" class="hover:text-indigo-400 transition">Capabilities</a>
-                <a href="#market" class="hover:text-indigo-400 transition">Market Shift</a>
-                <a href="#pricing" class="hover:text-indigo-400 transition">Pricing</a>
-            </nav>
             <div>
-                <a href="#waitlist" class="relative inline-flex items-center justify-center px-5 py-2.5 text-xs sm:text-sm font-semibold text-white transition-all bg-indigo-600 rounded-xl hover:bg-indigo-500 shadow-lg shadow-indigo-600/25">
+                <a href="#claim" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-xl text-sm font-semibold text-white bg-blue-600 hover:bg-blue-500 transition-all shadow-lg shadow-blue-600/25">
                     Claim Discount
                 </a>
             </div>
         </div>
     </header>
 
-    <!-- HERO SECTION WITH HERO IMAGE -->
-    <section class="relative min-h-[90vh] flex items-center justify-center overflow-hidden py-20 lg:py-32">
-        <!-- Background Image with Dark Overlay -->
-        <div class="absolute inset-0 z-0">
-            <img src="https://source.unsplash.com/1600x900/?A,tech" alt="AI Technology Background" class="w-full h-full object-cover object-center opacity-20 filter contrast-125 scale-105 animate-pulse-slow">
-            <div class="absolute inset-0 bg-gradient-to-b from-dark via-dark/90 to-dark"></div>
-        </div>
+    <!-- Hero Section with Required Image -->
+    <section class="relative pt-12 pb-20 sm:pt-20 sm:pb-32 overflow-hidden">
+        <!-- Background Glows -->
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] sm:w-[600px] h-[300px] sm:h-[600px] bg-blue-600/15 rounded-full blur-[120px] pointer-events-none"></div>
 
-        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <!-- Trend Badge -->
-            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-900/80 border border-dark-border text-xs sm:text-sm text-indigo-300 mb-8 backdrop-blur-md shadow-xl">
-                <span class="flex h-2 w-2 rounded-full bg-indigo-500 animate-ping"></span>
-                <span>Post-Skydive Era: Advanced Computer-Use Automation for Enterprise</span>
-            </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+                
+                <!-- Hero Copy -->
+                <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-xs sm:text-sm font-medium">
+                        <span class="w-2 h-2 rounded-full bg-blue-500 animate-ping"></span>
+                        Based on iOS 27.3 '9to5Mac' Workflow Analysis
+                    </div>
 
-            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white tracking-tight max-w-5xl mx-auto leading-[1.1] mb-8">
-                Autonomous AI Agents That <span class="bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">Operate Software</span> Like Humans.
-            </h1>
+                    <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1] text-white">
+                        Turn Your iPhone Into a <span class="bg-clip-text text-transparent bg-gradient-to-r from-blue-400 via-indigo-300 to-blue-500">High-Margin Productivity Machine</span>
+                    </h1>
 
-            <p class="text-lg sm:text-xl text-slate-400 max-w-3xl mx-auto font-normal leading-relaxed mb-12">
-                Bypass brittle legacy APIs. AgentFlow deploys specialized AI computer-use agents to execute complex, repetitive cross-application enterprise workflows safely and instantly.
-            </p>
-
-            <!-- Lead Capture Form -->
-            <div id="waitlist" class="max-w-xl mx-auto bg-dark-surface/80 border border-dark-border p-3 sm:p-4 rounded-2xl shadow-2xl backdrop-blur-xl">
-                <form class="flex flex-col sm:flex-row gap-3">
-                    <input type="email" required placeholder="Enter your work email..." class="flex-grow bg-dark border border-dark-border rounded-xl px-4 py-3.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition">
-                    <button type="submit" class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-semibold px-8 py-3.5 rounded-xl text-sm hover:opacity-90 transition shadow-lg shadow-indigo-600/30 whitespace-nowrap">
-                        Lock In 50% Off
-                    </button>
-                </form>
-                <p class="text-xs text-slate-500 mt-3 text-center">⚡ Limited time onboarding window. Instant workspace provisioning.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- MARKET CONTEXT SECTION -->
-    <section id="market" class="py-24 border-t border-dark-border bg-dark-surface/30">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-                <div>
-                    <h2 class="text-xs font-bold uppercase tracking-widest text-indigo-400 mb-3">Market Transformation</h2>
-                    <h3 class="text-3xl sm:text-4xl font-bold text-white tracking-tight mb-6">Moving Beyond Chatbots to True Digital Workforce Execution</h3>
-                    <p class="text-slate-400 leading-relaxed mb-6">
-                        As noted in recent financial and tech breakthroughs (such as OpenAI's Skydive advancements), the paradigm has shifted from passive generation to active computer-use execution. Enterprises no longer want summaries—they want operational completion.
+                    <p class="text-base sm:text-lg text-slate-400 max-w-2xl mx-auto lg:mx-0 font-normal">
+                        Master hidden workflows, cutting-edge health tracking setups, and the 3 new Siri AI automation shortcuts everyone is talking about. Delivered with our elite weekly newsletter bundle.
                     </p>
-                    <ul class="space-y-4 text-slate-300 text-sm sm:text-base">
-                        <li class="flex items-center gap-3">
-                            <span class="w-6 h-6 rounded-full bg-indigo-500/20 text-indigo-400 flex items-center justify-center font-bold text-xs">✓</span>
-                            Zero API integration requirements—navigates native desktop and web UIs.
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <span class="w-6 h-6 rounded-full bg-indigo-500/20 text-indigo-400 flex items-center justify-center font-bold text-xs">✓</span>
-                            Reduces cross-app data entry errors by 99.4%.
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <span class="w-6 h-6 rounded-full bg-indigo-500/20 text-indigo-400 flex items-center justify-center font-bold text-xs">✓</span>
-                            SOC2 Type II compliant secure sandboxes for every workflow execution.
-                        </li>
-                    </ul>
+
+                    <!-- CTAs -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+                        <a href="#claim" class="w-full sm:w-auto px-8 py-4 rounded-xl text-base font-semibold text-white bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 transition-all shadow-xl shadow-blue-600/30 text-center">
+                            Get Instant Access — $49 <span class="line-through opacity-70 ml-1 text-sm">$199</span>
+                        </a>
+                        <span class="text-xs text-slate-500 font-medium">⚡ Limited time launch pricing active</span>
+                    </div>
+
+                    <!-- Social Proof Micro -->
+                    <div class="pt-6 flex items-center justify-center lg:justify-start gap-4 text-xs text-slate-400 border-t border-slate-800/80">
+                        <div class="flex -space-x-2">
+                            <img class="w-7 h-7 rounded-full border-2 border-darkBg object-cover" src="https://source.unsplash.com/100x100/?face,man" alt="User">
+                            <img class="w-7 h-7 rounded-full border-2 border-darkBg object-cover" src="https://source.unsplash.com/100x100/?face,woman" alt="User">
+                            <img class="w-7 h-7 rounded-full border-2 border-darkBg object-cover" src="https://source.unsplash.com/100x100/?face,portrait" alt="User">
+                        </div>
+                        <p>Trusted by <strong class="text-slate-200">4,200+</strong> knowledge workers & digital founders.</p>
+                    </div>
                 </div>
-                <div class="bg-dark border border-dark-border rounded-3xl p-8 relative shadow-2xl">
-                    <div class="absolute -top-4 -right-4 bg-indigo-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg">Enterprise Ready</div>
-                    <div class="space-y-6">
-                        <div class="border-b border-dark-border pb-4">
-                            <span class="text-xs text-slate-500 uppercase tracking-wider font-semibold">Legacy Automation</span>
-                            <p class="text-slate-300 mt-1 font-medium">Fragile RPA scripts breaking on every minor UI update.</p>
-                        </div>
-                        <div class="border-b border-dark-border pb-4">
-                            <span class="text-xs text-indigo-400 uppercase tracking-wider font-semibold">AgentFlow Computer-Use</span>
-                            <p class="text-white mt-1 font-semibold text-lg">Adaptive visual AI reasoning that handles dynamic app layouts natively.</p>
-                        </div>
-                        <div>
-                            <span class="text-xs text-slate-500 uppercase tracking-wider font-semibold">ROI Metric</span>
-                            <p class="text-emerald-400 mt-1 font-bold text-xl">14x Faster Process Completion Rate</p>
+
+                <!-- Hero Image Container (Required Hero Image) -->
+                <div class="lg:col-span-5">
+                    <div class="relative mx-auto max-w-md lg:max-w-none">
+                        <div class="absolute -inset-1.5 rounded-2xl bg-gradient-to-r from-blue-600 to-indigo-600 opacity-30 blur-lg"></div>
+                        <div class="relative rounded-2xl overflow-hidden border border-slate-700/60 shadow-2xl bg-cardBg aspect-[16/9] lg:aspect-[4/3]">
+                            <img src="https://source.unsplash.com/1600x900/?A,tech" alt="iOS 27.3 Productivity Workflows" class="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-t from-darkBg/80 via-transparent to-transparent flex items-end p-6">
+                                <div class="text-xs font-mono text-blue-400 bg-black/60 px-3 py-1 rounded-md border border-blue-500/30 backdrop-blur-md">
+                                    SYS_VERSION: iOS 27.3 // SECURE BUNDLE
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
+
             </div>
         </div>
     </section>
 
-    <!-- FEATURES SECTION -->
-    <section id="features" class="py-24 border-t border-dark-border">
+    <!-- Features Section (Trend-Aligned & Structured) -->
+    <section class="py-20 bg-slate-950/50 border-y border-slate-800/60 relative">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <h2 class="text-xs font-bold uppercase tracking-widest text-indigo-400 mb-3">Core Architecture</h2>
-                <h3 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">Built for Heavy Enterprise Operations</h3>
-                <p class="text-slate-400 mt-4 text-base sm:text-lg">Engineered specifically to eliminate multi-system manual drudgery with high reliability.</p>
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <h2 class="text-xs uppercase tracking-widest text-blue-400 font-bold">Market-Validated Architecture</h2>
+                <h3 class="text-2xl sm:text-4xl font-bold tracking-tight text-white">Engineered For High-Performance Execution</h3>
+                <p class="text-slate-400 text-sm sm:text-base">We filtered out the noise—no gaming trends or fluff. Just direct, high-margin productivity systems built for the newest OS capabilities.</p>
             </div>
 
+            <!-- Features Grid -->
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
                 <!-- Feature 1 -->
-                <div class="bg-dark-surface/50 border border-dark-border p-8 rounded-3xl hover:border-indigo-500/50 transition duration-300">
-                    <div class="w-12 h-12 rounded-2xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 mb-6">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                <div class="bg-cardBg border border-slate-800/80 rounded-2xl p-8 space-y-4 shadow-xl hover:border-blue-500/40 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 text-xl font-bold group-hover:scale-110 transition-transform">
+                        ⚡
                     </div>
-                    <h4 class="text-xl font-bold text-white mb-3">Native Visual Navigation</h4>
-                    <p class="text-slate-400 text-sm leading-relaxed">Agents view screens, locate buttons, fill forms, and manage data across SaaS, desktop, and legacy systems.</p>
+                    <h4 class="text-lg font-bold text-white">Siri AI Automation Vault</h4>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Pre-configured shortcuts harnessing the 3 breakthrough features highlighted in recent tech disclosures, saving you 5+ hours weekly.
+                    </p>
+                    <ul class="text-xs text-slate-300 space-y-2 pt-2 border-t border-slate-800/60">
+                        <li class="flex items-center gap-2"><span>🚀</span> Zero-tap context switching</li>
+                        <li class="flex items-center gap-2"><span>🧠</span> Advanced local LLM prompts</li>
+                        <li class="flex items-center gap-2"><span>⏱️</span> Instant data extraction loops</li>
+                    </ul>
                 </div>
 
                 <!-- Feature 2 -->
-                <div class="bg-dark-surface/50 border border-dark-border p-8 rounded-3xl hover:border-indigo-500/50 transition duration-300">
-                    <div class="w-12 h-12 rounded-2xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-purple-400 mb-6">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                <div class="bg-cardBg border border-slate-800/80 rounded-2xl p-8 space-y-4 shadow-xl hover:border-blue-500/40 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 text-xl font-bold group-hover:scale-110 transition-transform">
+                        📈
                     </div>
-                    <h4 class="text-xl font-bold text-white mb-3">Enterprise Guardrails</h4>
-                    <p class="text-slate-400 text-sm leading-relaxed">Human-in-the-loop triggers for high-stakes decisions, sensitive data redaction, and total audit logging.</p>
+                    <h4 class="text-lg font-bold text-white">Advanced Health Tracking Setups</h4>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Biometric dashboards optimized for deep work and energy management, mapping cognitive fatigue directly to your daily schedule.
+                    </p>
+                    <ul class="text-xs text-slate-300 space-y-2 pt-2 border-t border-slate-800/60">
+                        <li class="flex items-center gap-2"><span>🔋</span> Real-time cognitive load tracking</li>
+                        <li class="flex items-center gap-2"><span>🌙</span> Circadian rhythm sync configurations</li>
+                        <li class="flex items-center gap-2"><span>📊</span> Automated HealthKit report builders</li>
+                    </ul>
                 </div>
 
                 <!-- Feature 3 -->
-                <div class="bg-dark-surface/50 border border-dark-border p-8 rounded-3xl hover:border-indigo-500/50 transition duration-300">
-                    <div class="w-12 h-12 rounded-2xl bg-pink-500/10 border border-pink-500/20 flex items-center justify-center text-pink-400 mb-6">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                <div class="bg-cardBg border border-slate-800/80 rounded-2xl p-8 space-y-4 shadow-xl hover:border-blue-500/40 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 text-xl font-bold group-hover:scale-110 transition-transform">
+                        📰
                     </div>
-                    <h4 class="text-xl font-bold text-white mb-3">Instant Scalability</h4>
-                    <p class="text-slate-400 text-sm leading-relaxed">Spin up hundreds of parallel agent instances to conquer enterprise backlog during peak operational hours.</p>
+                    <h4 class="text-lg font-bold text-white">The High-Margin Newsletter</h4>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Weekly intelligence drops focusing strictly on market trends, digital knowledge products, and professional operator setups.
+                    </p>
+                    <ul class="text-xs text-slate-300 space-y-2 pt-2 border-t border-slate-800/60">
+                        <li class="flex items-center gap-2"><span>💡</span> Curated macro workflow insights</li>
+                        <li class="flex items-center gap-2"><span>🔒</span> Subscriber-only tool teardowns</li>
+                        <li class="flex items-center gap-2"><span>💼</span> Direct monetization playbooks</li>
+                    </ul>
                 </div>
+
             </div>
         </div>
     </section>
 
-    <!-- FOOTER -->
-    <footer class="border-t border-dark-border py-12 bg-dark-surface/20">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6 text-slate-500 text-sm">
-            <div class="flex items-center gap-2">
-                <span class="font-bold text-slate-300">AgentFlow</span>
-                <span>&copy; 2025 All rights reserved.</span>
+    <!-- Waitlist / Conversion Section (Limited Time Offer Form) -->
+    <section id="claim" class="py-20 sm:py-32 relative">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-blue-950/10 to-transparent pointer-events-none"></div>
+        
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="bg-cardBg border border-blue-500/30 rounded-3xl p-8 sm:p-12 shadow-2xl relative overflow-hidden">
+                <div class="absolute -top-24 -right-24 w-72 h-72 bg-blue-600/20 rounded-full blur-3xl pointer-events-none"></div>
+
+                <div class="text-center max-w-xl mx-auto space-y-4 mb-10">
+                    <span class="bg-blue-500/10 border border-blue-500/20 text-blue-400 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider">
+                        ⚡ 50% Launch Discount Active
+                    </span>
+                    <h3 class="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">Secure Your iOS 27.3 Bundle Today</h3>
+                    <p class="text-slate-400 text-sm sm:text-base">
+                        Instant access to the complete digital guide, automation shortcuts, and permanent newsletter subscription.
+                    </p>
+                </div>
+
+                <!-- Waitlist Form -->
+                <form onsubmit="handleFormSubmit(event)" class="space-y-4 max-w-md mx-auto">
+                    <div>
+                        <label for="name" class="block text-xs font-medium text-slate-300 mb-1">Your Full Name</label>
+                        <input type="text" id="name" required placeholder="Alex Hormozi" class="w-full bg-darkBg border border-slate-800 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-600 focus:outline-none focus:border-blue-500 transition-colors">
+                    </div>
+
+                    <div>
+                        <label for="email" class="block text-xs font-medium text-slate-300 mb-1">Primary Email Address</label>
+                        <input type="email" id="email" required placeholder="alex@digitaloperator.com" class="w-full bg-darkBg border border-slate-800 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-600 focus:outline-none focus:border-blue-500 transition-colors">
+                    </div>
+
+                    <button type="submit" class="w-full mt-2 py-4 px-6 rounded-xl text-white font-bold bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 transition-all shadow-lg shadow-blue-600/30 text-base">
+                        Unlock Bundle For $49 (Save $150)
+                    </button>
+
+                    <p class="text-center text-xs text-slate-500 pt-2">
+                        🔒 Secure 256-bit SSL Checkout. Instant delivery straight to your inbox.
+                    </p>
+                </form>
+
+                <!-- Success Message (Hidden by default) -->
+                <div id="successMessage" class="hidden text-center space-y-4 py-8">
+                    <div class="w-16 h-16 bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 rounded-full flex items-center justify-center mx-auto text-2xl font-bold">
+                        ✓
+                    </div>
+                    <h4 class="text-2xl font-bold text-white">You're On The List!</h4>
+                    <p class="text-slate-400 text-sm max-w-sm mx-auto">
+                        Check your inbox shortly. Your secure download link and Siri shortcut vault credentials have been dispatched.
+                    </p>
+                </div>
+
             </div>
-            <div class="flex gap-6">
-                <a href="#" class="hover:text-slate-300 transition">Privacy Policy</a>
-                <a href="#" class="hover:text-slate-300 transition">Terms of Service</a>
-                <a href="#" class="hover:text-slate-300 transition">Security</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-800/80 py-12 bg-darkBg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
+            <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-blue-500 to-indigo-500 flex items-center justify-center text-white font-bold text-xs">
+                    N
+                </div>
+                <span class="text-sm font-semibold text-slate-300">NexusOS Intelligence Group</span>
             </div>
+            <p class="text-xs text-slate-500">
+                &copy; <script>document.write(new Date().getFullYear())</script> NexusOS. All rights reserved. High-margin digital knowledge products.
+            </p>
         </div>
     </footer>
 
-    <!-- Simple Countdown Script -->
+    <!-- Simple Script for Countdown & Form Simulation -->
     <script>
-        function updateCountdown() {
-            const countdownEl = document.getElementById('countdown');
-            // Static simulation for visual conversion boost
-            countdownEl.innerText = "02d : 11h : 44m : 18s";
+        // Countdown Timer
+        function startTimer(duration, display) {
+            let timer = duration, hours, minutes, seconds;
+            setInterval(function () {
+                hours = parseInt(timer / 3600, 10);
+                minutes = parseInt((timer % 3600) / 60, 10);
+                seconds = parseInt(timer % 60, 10);
+
+                hours = hours < 10 ? "0" + hours : hours;
+                minutes = minutes < 10 ? "0" + minutes : minutes;
+                seconds = seconds < 10 ? "0" + seconds : seconds;
+
+                display.textContent = hours + ":" + minutes + ":" + seconds;
+
+                if (--timer < 0) {
+                    timer = duration;
+                }
+            }, 1000);
         }
-        setInterval(updateCountdown, 1000);
+
+        window.onload = function () {
+            let fiveHours = 5 * 60 * 60;
+            let display = document.querySelector('#countdown');
+            if (display) {
+                startTimer(fiveHours, display);
+            }
+        };
+
+        // Form handler
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const form = event.target;
+            const successDiv = document.getElementById('successMessage');
+            
+            form.style.display = 'none';
+            successDiv.classList.remove('hidden');
+        }
     </script>
 </body>
 </html>
