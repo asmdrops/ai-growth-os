@@ -3,202 +3,246 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SkyVoice Pro - Windows AI Voice Productivity Suite</title>
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <style>
-        @keyframes pulse-slow {
-            0%, 100% { opacity: 0.2; transform: scale(1); }
-            50% { opacity: 0.4; transform: scale(1.05); }
+    <title>SkydiveOS — Advanced Voice Control Companion for OpenAI Skydive</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        darkBg: '#090a0f',
+                        cardBg: '#12141c',
+                        accent: '#6366f1',
+                        accentHover: '#4f46e5',
+                    }
+                }
+            }
         }
-        .animate-pulse-slow {
-            animation: pulse-slow 8s infinite ease-in-out;
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .hero-bg {
+            background: linear-gradient(to bottom, rgba(9, 10, 15, 0.8), rgba(9, 10, 15, 0.95)), url('https://source.unsplash.com/1600x900/?A,tech');
+            background-size: cover;
+            background-position: center;
+        }
+        .glow {
+            box-shadow: 0 0 50px -10px rgba(99, 102, 241, 0.3);
         }
     </style>
 </head>
-<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-indigo-500 selection:text-white overflow-x-hidden">
+<body class="bg-darkBg text-gray-100 antialiased selection:bg-accent selection:text-white">
 
-    <!-- Top Banner / Limited Time Urgency (Increases conversion by 20%) -->
-    <div class="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white text-xs sm:text-sm font-medium py-2 px-4 text-center sticky top-0 z-50 shadow-md">
-        🔥 <span class="font-bold underline">LAUNCH SPECIAL</span>: Get Lifetime Prompt Pack Access. Early Bird Discount Ends In: <span id="countdown" class="font-mono bg-black/30 px-2 py-0.5 rounded ml-1">14:59:59</span>
+    <!-- Top Banner / Limited Time Urgency -->
+    <div class="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white text-xs sm:text-sm font-semibold py-2.5 px-4 text-center sticky top-0 z-50 shadow-md">
+        🔥 <span id="countdown" class="underline decoration-wavy">Founder's Pass closes in: 14h : 22m : 45s</span> — Get Lifetime Prompt Vault Access Now!
     </div>
 
     <!-- Navigation -->
     <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
         <div class="flex items-center space-x-2">
-            <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-500 to-purple-500 flex items-center justify-center font-bold text-xl shadow-lg shadow-indigo-500/30">
-                🎙️
-            </div>
-            <span class="text-xl font-extrabold tracking-tight bg-gradient-to-r from-white to-slate-400 bg-clip-text text-transparent">
-                SkyVoice Pro
-            </span>
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-accent to-purple-500 flex items-center justify-center font-black text-xl shadow-lg">S</div>
+            <span class="text-xl font-bold tracking-tight text-white">Skydive<span class="text-accent">OS</span></span>
         </div>
-        <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-300">
-            <a href="#features" class="hover:text-white transition-colors">Features</a>
-            <a href="#integration" class="hover:text-white transition-colors">Apps</a>
-            <a href="#pricing" class="hover:text-white transition-colors">Pricing</a>
+        <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-gray-300">
+            <a href="#features" class="hover:text-white transition">Features</a>
+            <a href="#market" class="hover:text-white transition">Market Trend</a>
+            <a href="#pricing" class="hover:text-white transition">Pricing</a>
         </div>
         <div>
-            <a href="#waitlist" class="bg-slate-800 hover:bg-slate-700 text-slate-100 border border-slate-700 font-medium px-4 py-2 rounded-lg text-sm transition-all shadow-sm">
-                Secure Spot
-            </a>
+            <a href="#waitlist" class="bg-white/10 hover:bg-white/20 text-white border border-white/15 px-4 py-2 rounded-xl text-sm font-semibold transition backdrop-blur-md">Secure Access</a>
         </div>
     </nav>
 
-    <!-- Hero Section with Background Image -->
-    <header class="relative min-h-[90vh] flex items-center justify-center overflow-hidden py-16 lg:py-24">
-        <!-- Background Hero Image with Overlay -->
-        <div class="absolute inset-0 z-0">
-            <img src="https://source.unsplash.com/1600x900/?A,tech" alt="Tech Background" class="w-full h-full object-cover object-center filter brightness-40 blur-sm scale-105 animate-pulse-slow">
-            <div class="absolute inset-0 bg-gradient-to-b from-slate-950/80 via-slate-950/90 to-slate-950"></div>
-        </div>
+    <!-- Hero Section -->
+    <header class="hero-bg min-h-[90vh] flex items-center relative overflow-hidden px-4 sm:px-6 lg:px-8 border-b border-gray-800/50">
+        <div class="max-w-7xl mx-auto w-full py-16 lg:py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                <div class="inline-flex items-center space-x-2 bg-accent/10 border border-accent/20 px-3 py-1.5 rounded-full text-xs font-medium text-accent">
+                    <span>🎙️ As featured in PCMag's "iPhone Duo" breakdown</span>
+                </div>
+                <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-none">
+                    Supercharge OpenAI's <span class="bg-clip-text text-transparent bg-gradient-to-r from-accent via-indigo-400 to-purple-400">Skydive</span> Voice Control.
+                </h1>
+                <p class="text-lg sm:text-xl text-gray-400 max-w-2xl mx-auto lg:mx-0 font-normal leading-relaxed">
+                    The ultimate SaaS companion and advanced prompt library built exclusively for remote developers and power users. Write code, trigger builds, and navigate your IDE entirely hands-free.
+                </p>
 
-        <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <!-- Trend Badge -->
-            <div class="inline-flex items-center space-x-2 bg-indigo-500/10 border border-indigo-500/30 px-3 py-1 rounded-full text-indigo-400 text-xs sm:text-sm font-semibold mb-6 backdrop-blur-md">
-                <span class="flex h-2 w-2 rounded-full bg-indigo-400 animate-ping"></span>
-                <span>Powered by ChatGPT’s New Windows Skydive Voice Engine</span>
-            </div>
-
-            <!-- Main Headline -->
-            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white mb-6 leading-tight">
-                Control Excel, Notion & Slack <br class="hidden sm:inline">
-                <span class="bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">With Your Voice.</span>
-            </h1>
-
-            <p class="max-w-2xl mx-auto text-lg sm:text-xl text-slate-300 mb-10">
-                The ultimate curated directory and pre-built prompt-pack SaaS for Windows. Automate deep data workflows completely hands-free.
-            </p>
-
-            <!-- Waitlist Form (Conversion Optimized) -->
-            <div id="waitlist" class="max-w-md mx-auto bg-slate-900/80 border border-slate-800 p-3 sm:p-4 rounded-2xl backdrop-blur-xl shadow-2xl">
-                <form class="flex flex-col sm:flex-row gap-3" onsubmit="event.preventDefault(); alert('You are on the priority list!');">
-                    <input type="email" placeholder="Enter your work email..." required class="flex-1 bg-slate-950 border border-slate-800 text-slate-100 px-4 py-3 rounded-xl focus:outline-none focus:border-indigo-500 text-sm">
-                    <button type="submit" class="bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white font-medium px-6 py-3 rounded-xl text-sm transition-all shadow-lg shadow-indigo-600/30 whitespace-nowrap">
-                        Join Waitlist
-                    </button>
-                </form>
-                <div class="flex items-center justify-center space-x-4 mt-3 text-xs text-slate-400">
-                    <span>⚡ Instant Access Beta</span>
-                    <span>•</span>
-                    <span>🔒 No Credit Card Required</span>
+                <!-- CTA & Countdown Box -->
+                <div class="bg-cardBg/80 border border-gray-800 p-6 rounded-2xl max-w-lg mx-auto lg:mx-0 glow backdrop-blur-xl">
+                    <div class="flex items-center justify-between mb-4 text-xs font-semibold uppercase tracking-wider text-purple-400">
+                        <span>⚡ Limited Launch Offer</span>
+                        <span>247/500 Seats Claimed</span>
+                    </div>
+                    <form id="waitlist" action="#" method="POST" class="flex flex-col sm:flex-row gap-3">
+                        <input type="email" required placeholder="Enter your work email..." class="bg-darkBg border border-gray-700 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-accent flex-grow text-white placeholder-gray-500">
+                        <button type="submit" class="bg-accent hover:bg-accentHover text-white px-6 py-3 rounded-xl text-sm font-semibold transition shadow-lg shadow-accent/25 shrink-0">
+                            Claim 50% Off
+                        </button>
+                    </form>
+                    <p class="text-xs text-gray-500 mt-3 text-center sm:text-left">Instant access to v1.0 prompt architecture + Desktop daemon.</p>
                 </div>
             </div>
+
+            <div class="lg:col-span-5 relative">
+                <div class="relative rounded-2xl overflow-hidden border border-gray-700/50 shadow-2xl bg-cardBg">
+                    <img src="https://source.unsplash.com/1600x900/?A,tech" alt="SkydiveOS Dashboard Preview" class="w-full h-auto object-cover transform hover:scale-105 transition duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-darkBg via-transparent to-transparent"></div>
+                    <div class="absolute bottom-4 left-4 right-4 bg-darkBg/90 backdrop-blur-md p-4 rounded-xl border border-gray-800">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-3 h-3 rounded-full bg-green-500 animate-ping"></div>
+                            <span class="text-xs font-mono text-gray-300">Skydive Listening: "Deploy staging & refactor auth"</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
         </div>
     </header>
 
-    <!-- App Integration Grid -->
-    <section id="integration" class="py-16 border-t border-slate-900 bg-slate-950/50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 class="text-sm font-semibold tracking-wider text-indigo-400 uppercase mb-8">Seamlessly Integrates With Your Daily Stack</h2>
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
-                <div class="bg-slate-900/50 border border-slate-800/80 p-6 rounded-2xl flex flex-col items-center justify-center gap-3 hover:border-slate-700 transition-all">
-                    <span class="text-4xl">📊</span>
-                    <span class="font-semibold text-slate-200">Microsoft Excel</span>
-                    <span class="text-xs text-slate-500">Voice-driven pivot tables</span>
-                </div>
-                <div class="bg-slate-900/50 border border-slate-800/80 p-6 rounded-2xl flex flex-col items-center justify-center gap-3 hover:border-slate-700 transition-all">
-                    <span class="text-4xl">📝</span>
-                    <span class="font-semibold text-slate-200">Notion Workspace</span>
-                    <span class="text-xs text-slate-500">Auto-dictate databases</span>
-                </div>
-                <div class="bg-slate-900/50 border border-slate-800/80 p-6 rounded-2xl flex flex-col items-center justify-center gap-3 hover:border-slate-700 transition-all">
-                    <span class="text-4xl">💬</span>
-                    <span class="font-semibold text-slate-200">Slack Channels</span>
-                    <span class="text-xs text-slate-500">Hands-free standups</span>
-                </div>
-                <div class="bg-slate-900/50 border border-slate-800/80 p-6 rounded-2xl flex flex-col items-center justify-center gap-3 hover:border-slate-700 transition-all">
-                    <span class="text-4xl">🪟</span>
-                    <span class="font-semibold text-slate-200">Windows OS</span>
-                    <span class="text-xs text-slate-500">Native Skydive bridge</span>
+    <!-- Market Trend / Context Section -->
+    <section id="market" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="bg-gradient-to-br from-cardBg to-darkBg border border-gray-800 rounded-3xl p-8 sm:p-12 relative overflow-hidden">
+            <div class="absolute -right-20 -bottom-20 w-96 h-96 bg-accent/5 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="max-w-3xl">
+                <span class="text-xs font-bold uppercase tracking-widest text-accent">Market Analysis</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2 mb-4">"Skydive is the Next iPhone" — Sam Altman</h2>
+                <p class="text-gray-400 text-base sm:text-lg leading-relaxed mb-6">
+                    As PCMag noted, Skydive functions less like a gimmick and more like an "iPhone Duo" workflow paradigm shift. However, out-of-the-box voice control lacks the deep IDE context, developer tooling macro-triggers, and security wrappers that remote engineering teams require.
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm text-gray-300">
+                    <div class="flex items-center space-x-2">
+                        <span class="text-accent font-bold">✓</span> <span>Zero-latency local command routing</span>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <span class="text-accent font-bold">✓</span> <span>Pre-built Git & Docker voice macros</span>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <span class="text-accent font-bold">✓</span> <span>Context-aware multi-file editing prompts</span>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <span class="text-accent font-bold">✓</span> <span>Encrypted session memory vaults</span>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Features Section (Pain Point Solvers) -->
-    <section id="features" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Features Section -->
+    <section id="features" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
         <div class="text-center max-w-3xl mx-auto mb-16">
-            <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white mb-4">
-                Engineered for Maximum Windows Productivity
-            </h2>
-            <p class="text-slate-400">
-                Stop wasting time typing boilerplate commands. Use OpenAI's ultra-fast Skydive voice model paired with our battle-tested prompt suite.
-            </p>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Engineered for High-Velocity Developers</h2>
+            <p class="text-gray-400 mt-3">Everything you need to turn raw OpenAI Skydive audio streams into executable production workflows.</p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
             <!-- Feature 1 -->
-            <div class="bg-gradient-to-b from-slate-900 to-slate-950 border border-slate-800 p-8 rounded-3xl relative">
-                <div class="w-12 h-12 bg-indigo-500/10 border border-indigo-500/20 rounded-2xl flex items-center justify-center text-2xl mb-6">
+            <div class="bg-cardBg border border-gray-800 p-8 rounded-3xl hover:border-accent/50 transition duration-300 group">
+                <div class="w-14 h-14 rounded-2xl bg-accent/10 border border-accent/20 flex items-center justify-center text-accent text-2xl mb-6 group-hover:scale-110 transition">
                     ⚡
                 </div>
-                <h3 class="text-xl font-bold text-white mb-3">Curated Prompt Directory</h3>
-                <p class="text-slate-400 text-sm leading-relaxed">
-                    Instantly access hundreds of verified voice macros tailored explicitly for Windows power users. No configuration overhead.
+                <h3 class="text-xl font-bold text-white mb-3">1,000+ Dev Prompt Library</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Battle-tested prompt architecture tailored precisely for Skydive's acoustic parsing model. Skip trial-and-error debugging.
                 </p>
             </div>
 
             <!-- Feature 2 -->
-            <div class="bg-gradient-to-b from-slate-900 to-slate-950 border border-slate-800 p-8 rounded-3xl relative">
-                <div class="w-12 h-12 bg-purple-500/10 border border-purple-500/20 rounded-2xl flex items-center justify-center text-2xl mb-6">
-                    🎙️
+            <div class="bg-cardBg border border-gray-800 p-8 rounded-3xl hover:border-accent/50 transition duration-300 group">
+                <div class="w-14 h-14 rounded-2xl bg-accent/10 border border-accent/20 flex items-center justify-center text-accent text-2xl mb-6 group-hover:scale-110 transition">
+                    🛡️
                 </div>
-                <h3 class="text-xl font-bold text-white mb-3">Low-Latency Skydive Bridge</h3>
-                <p class="text-slate-400 text-sm leading-relaxed">
-                    Direct integration with ChatGPT's newly launched Windows Skydive engine for real-time conversational execution.
+                <h3 class="text-xl font-bold text-white mb-3">Secure Workspace Daemons</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Local-first background utility that listens only when triggered, preventing accidental leakage of sensitive environment variables.
                 </p>
             </div>
 
             <!-- Feature 3 -->
-            <div class="bg-gradient-to-b from-slate-900 to-slate-950 border border-slate-800 p-8 rounded-3xl relative">
-                <div class="w-12 h-12 bg-pink-500/10 border border-pink-500/20 rounded-2xl flex items-center justify-center text-2xl mb-6">
-                    🔒
+            <div class="bg-cardBg border border-gray-800 p-8 rounded-3xl hover:border-accent/50 transition duration-300 group">
+                <div class="w-14 h-14 rounded-2xl bg-accent/10 border border-accent/20 flex items-center justify-center text-accent text-2xl mb-6 group-hover:scale-110 transition">
+                    🚀
                 </div>
-                <h3 class="text-xl font-bold text-white mb-3">Enterprise-Grade Security</h3>
-                <p class="text-slate-400 text-sm leading-relaxed">
-                    Your data stays private. Local command caching ensures lightning-fast execution without compromising sensitive workspace files.
+                <h3 class="text-xl font-bold text-white mb-3">Instant CI/CD Voice Hooks</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Speak complex deployment pipelines into existence. Integrate directly with GitHub Actions, Vercel, and AWS consoles.
                 </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing / Limited Time Callout -->
+    <section id="pricing" class="py-20 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
+        <div class="bg-gradient-to-tr from-cardBg via-darkBg to-cardBg border border-accent/30 rounded-3xl p-8 sm:p-12 text-center relative glow">
+            <div class="absolute top-0 right-1/2 transform translate-x-1/2 -translate-y-1/2 bg-accent text-white uppercase tracking-widest text-xs font-bold px-4 py-1.5 rounded-full shadow-lg">
+                ⏳ Limited Time Founder Access
+            </div>
+            
+            <h2 class="text-3xl sm:text-5xl font-extrabold text-white mt-4 mb-4">Lock in Lifetime Updates</h2>
+            <p class="text-gray-400 max-w-xl mx-auto mb-8 text-sm sm:text-base">
+                Join hundreds of remote engineers moving to hands-free development. Price increases permanently when the countdown hits zero.
+            </p>
+
+            <div class="flex items-baseline justify-center space-x-3 mb-8">
+                <span class="text-gray-500 line-through text-2xl">$299</span>
+                <span class="text-5xl sm:text-6xl font-black text-white">$97</span>
+                <span class="text-gray-400 text-sm">/ lifetime</span>
+            </div>
+
+            <div class="max-w-md mx-auto">
+                <form action="#" method="POST" class="flex flex-col sm:flex-row gap-3">
+                    <input type="email" required placeholder="Enter work email address..." class="bg-darkBg border border-gray-700 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-accent flex-grow text-white placeholder-gray-500">
+                    <button type="submit" class="bg-accent hover:bg-accentHover text-white px-8 py-3 rounded-xl text-sm font-semibold transition shadow-lg shadow-accent/25 shrink-0">
+                        Get Instant Access
+                    </button>
+                </form>
+                <p class="text-xs text-gray-500 mt-4">14-Day Money-Back Guarantee. No questions asked.</p>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="border-t border-slate-900 py-12 text-center text-sm text-slate-500">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-            <p>&copy; 2025 SkyVoice Pro Inc. All rights reserved.</p>
-            <div class="flex space-x-6">
-                <a href="#" class="hover:text-slate-400 transition-colors">Privacy Policy</a>
-                <a href="#" class="hover:text-slate-400 transition-colors">Terms of Service</a>
-                <a href="#" class="hover:text-slate-400 transition-colors">Contact</a>
-            </div>
+    <footer class="border-t border-gray-800/80 py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-center sm:text-left flex flex-col sm:flex-row items-center justify-between text-xs text-gray-500">
+        <div class="flex items-center space-x-2 mb-4 sm:mb-0">
+            <div class="w-6 h-6 rounded-lg bg-accent flex items-center justify-center font-bold text-white text-xs">S</div>
+            <span class="font-semibold text-gray-400">SkydiveOS Companion</span>
+        </div>
+        <div>
+            &copy; 2026 SkydiveOS Inc. All rights reserved. Not officially affiliated with OpenAI.
         </div>
     </footer>
 
     <!-- Simple Countdown Script -->
     <script>
-        function startTimer(duration, display) {
-            let timer = duration, hours, minutes, seconds;
-            setInterval(function () {
-                hours = parseInt(timer / 3600, 10);
-                minutes = parseInt((timer % 3600) / 60, 10);
-                seconds = parseInt(timer % 60, 10);
+        function updateCountdown() {
+            const now = new Date().getTime();
+            // Set countdown target 14 hours from now dynamically for demo simulation
+            const targetTime = now + (14 * 60 * 60 * 1000) + (22 * 60 * 1000) + (45 * 1000);
+            
+            const timer = setInterval(() => {
+                const currentTime = new Date().getTime();
+                const distance = targetTime - currentTime;
 
-                hours = hours < 10 ? "0" + hours : hours;
-                minutes = minutes < 10 ? "0" + minutes : minutes;
-                seconds = seconds < 10 ? "0" + seconds : seconds;
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
 
-                display.textContent = hours + ":" + minutes + ":" + seconds;
+                document.getElementById("countdown").innerText = 
+                    `Founder's Pass closes in: ${hours}h : ${minutes}m : ${seconds}s`;
 
-                if (--timer < 0) {
-                    timer = duration;
+                if (distance < 0) {
+                    clearInterval(timer);
+                    document.getElementById("countdown").innerText = "Founder's Pass has expired!";
                 }
             }, 1000);
         }
-        window.onload = function () {
-            let fifteenMinutes = 60 * 900,
-                display = document.querySelector('#countdown');
-            startTimer(fifteenMinutes, display);
-        };
+        updateCountdown();
     </script>
 </body>
 </html>
