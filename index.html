@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth dark">
+<html lang="en" class="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SiriAgentHub — The On-Device Siri Agent Directory & Integrations</title>
+    <title>HeliumScale | Gemini Helium SaaS Boilerplate & Cost Optimizer</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -11,160 +11,221 @@
             theme: {
                 extend: {
                     colors: {
-                        brand: {
-                            50: '#f0fdf4',
-                            500: '#10b981',
-                            600: '#059669',
-                            900: '#064e3b',
+                        dark: {
+                            DEFAULT: '#0a0a0c',
+                            surface: '#121216',
+                            border: '#272730'
                         }
                     }
                 }
             }
         }
     </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-<body class="bg-slate-950 text-slate-100 antialiased selection:bg-brand-500 selection:text-white overflow-x-hidden">
+<body class="bg-dark text-slate-100 font-sans antialiased selection:bg-indigo-500 selection:text-white overflow-x-hidden">
 
-    <!-- Top Announcement Bar (Limited Time Offer for Conversion Lift) -->
-    <div class="bg-gradient-to-r from-emerald-600 via-teal-600 to-cyan-600 text-white text-xs sm:text-sm font-medium py-2.5 px-4 text-center sticky top-0 z-50 shadow-md">
-        🔥 <span class="underline font-bold">Founding Member Pass:</span> Lock in lifetime early-bird pricing. <span id="countdown" class="font-mono bg-black/30 px-2 py-0.5 rounded ml-1">02h 45m 12s</span> left!
-    </div>
-
-    <!-- Header / Navbar -->
-    <header class="w-full border-b border-slate-800/80 bg-slate-950/80 backdrop-blur-md sticky top-[38px] sm:top-[42px] z-40">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-            <div class="flex items-center space-x-2">
-                <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-emerald-500 to-cyan-500 flex items-center justify-center font-bold text-white shadow-lg shadow-emerald-500/20">
-                    
+    <!-- Header / Nav -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-dark/80 backdrop-blur-md border-b border-dark-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-600 to-violet-400 flex items-center justify-center shadow-lg shadow-indigo-500/20">
+                    <i class="fa-solid fa-bolt text-white text-lg"></i>
                 </div>
-                <span class="font-bold text-lg tracking-tight bg-gradient-to-r from-white to-slate-400 bg-clip-text text-transparent">SiriAgentHub</span>
+                <span class="text-xl font-bold tracking-tight text-white">Helium<span class="text-indigo-400">Scale</span></span>
             </div>
-            <nav class="hidden md:flex items-center space-x-8 text-sm text-slate-300">
+            <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-400">
                 <a href="#features" class="hover:text-white transition">Features</a>
-                <a href="#directory" class="hover:text-white transition">Directory</a>
-                <a href="#security" class="hover:text-white transition">Security</a>
-            </nav>
+                <a href="#trend" class="hover:text-white transition">Gemini Helium</a>
+                <a href="#roi" class="hover:text-white transition">ROI Calculator</a>
+            </div>
             <div>
-                <a href="#waitlist" class="bg-slate-100 hover:bg-white text-slate-950 font-semibold px-4 py-2 rounded-lg text-sm transition shadow-sm hover:shadow">
+                <a href="#waitlist" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-medium text-sm transition shadow-lg shadow-indigo-600/30">
                     Secure Early Access
                 </a>
             </div>
         </div>
     </header>
 
-    <!-- Hero Section with Required Image -->
-    <section class="relative min-h-[90vh] flex items-center justify-center overflow-hidden py-20 lg:py-32">
-        <!-- Hero Background Image with Overlay -->
-        <div class="absolute inset-0 z-0">
-            <img src="https://source.unsplash.com/1600x900/?A,tech" alt="Background Tech" class="w-full h-full object-cover object-center opacity-25 filter brightness-50 scale-105">
-            <div class="absolute inset-0 bg-gradient-to-b from-slate-950/60 via-slate-950/90 to-slate-950"></div>
-        </div>
+    <!-- Main Container -->
+    <main class="relative pt-20">
 
-        <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <div class="inline-flex items-center space-x-2 bg-emerald-500/10 border border-emerald-500/20 px-3 py-1 rounded-full text-emerald-400 text-xs sm:text-sm font-medium mb-6 backdrop-blur-sm">
-                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                <span>Market Trend: Apple On-Device Siri AI Agents are Here</span>
-            </div>
-            
-            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white mb-6 leading-tight">
-                Automate Daily Workflows with <span class="bg-gradient-to-r from-emerald-400 to-cyan-400 bg-clip-text text-transparent">Secure On-Device</span> Siri Agents.
-            </h1>
-            
-            <p class="text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto mb-10 leading-relaxed">
-                The premier curated directory and integration SaaS for power users. Supercharge your Apple ecosystem without compromising your data privacy.
-            </p>
-
-            <!-- Waitlist Form (Hero CTA) -->
-            <div id="waitlist" class="max-w-md mx-auto">
-                <form class="flex flex-col sm:flex-row gap-3 p-2 bg-slate-900/90 border border-slate-800 rounded-2xl shadow-2xl backdrop-blur-xl">
-                    <input type="email" required placeholder="Enter your work email..." class="flex-grow px-4 py-3 bg-slate-950/50 border border-slate-800 rounded-xl text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-emerald-500 text-sm">
-                    <button type="submit" class="bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-400 hover:to-teal-500 text-white font-medium px-6 py-3 rounded-xl transition shadow-lg shadow-emerald-500/25 text-sm whitespace-nowrap">
-                        Join Waitlist
-                    </button>
-                </form>
-                <p class="text-xs text-slate-500 mt-3">⚡️ Zero spam. Instant access to the alpha directory upon launch.</p>
+        <!-- Limited Time Urgency Banner -->
+        <div class="bg-gradient-to-r from-indigo-900/60 via-purple-900/60 to-indigo-900/60 border-y border-indigo-500/30 py-3 px-4 text-center">
+            <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 text-sm">
+                <span class="flex items-center gap-2 font-semibold text-indigo-300">
+                    <i class="fa-regular fa-clock animate-pulse"></i> Limited Time Founder’s Offer:
+                </span>
+                <span class="text-slate-300">Get lifetime boilerplates updates + 50% off tier 1 pricing.</span>
+                <div id="countdown" class="font-mono font-bold text-amber-400 bg-black/30 px-3 py-1 rounded-lg border border-amber-500/20">
+                    02d : 14h : 45m : 12s
+                </div>
             </div>
         </div>
-    </section>
 
-    <!-- Features Section -->
-    <section id="features" class="py-24 bg-slate-950 relative border-t border-slate-900">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white mb-4">
-                    Engineered for Maximum Workflow Leverage
-                </h2>
-                <p class="text-slate-400 text-base sm:text-lg">
-                    Discover how SiriAgentHub bridges the gap between Apple's powerful new hardware chips and your daily professional chores.
+        <!-- Hero Section -->
+        <section class="relative min-h-[90vh] flex items-center justify-center py-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
+            <!-- Background Hero Image with Overlay -->
+            <div class="absolute inset-0 z-0">
+                <img src="https://source.unsplash.com/1600x900/?Build,tech" alt="Background Tech" class="w-full h-full object-cover opacity-15 filter blur-sm">
+                <div class="absolute inset-0 bg-gradient-to-b from-dark/60 via-dark/90 to-dark"></div>
+            </div>
+
+            <div class="relative z-10 max-w-5xl mx-auto text-center">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs sm:text-sm font-medium mb-8">
+                    <span class="w-2 h-2 rounded-full bg-indigo-400 animate-ping"></span>
+                    Optimized for Gemini Helium Architecture
+                </div>
+
+                <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white tracking-tight leading-[1.1] mb-8">
+                    Migrate Prompts & Agents to <span class="bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">Gemini Helium</span>. Cut API Costs by 50%.
+                </h1>
+
+                <p class="text-lg sm:text-xl text-slate-400 max-w-3xl mx-auto mb-12 font-normal leading-relaxed">
+                    The ultimate specialized SaaS boilerplate and workflow automation toolkit. Built from the ground up for modern development teams scaling AI infrastructure without burning capital.
                 </p>
-            </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Feature 1 -->
-                <div class="bg-slate-900/50 border border-slate-800/80 rounded-2xl p-8 hover:border-emerald-500/50 transition duration-300 group">
-                    <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 text-xl font-bold mb-6 group-hover:scale-110 transition">
-                        🔒
-                    </div>
-                    <h3 class="text-xl font-semibold text-white mb-3">100% On-Device Security</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Execute workflows locally via Apple Silicon Neural Engine. No sensitive enterprise data ever leaves your device or touches external LLM servers.
-                    </p>
-                </div>
-
-                <!-- Feature 2 -->
-                <div class="bg-slate-900/50 border border-slate-800/80 rounded-2xl p-8 hover:border-emerald-500/50 transition duration-300 group">
-                    <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 text-xl font-bold mb-6 group-hover:scale-110 transition">
-                        📚
-                    </div>
-                    <h3 class="text-xl font-semibold text-white mb-3">Curated Agent Directory</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Stop building shortcuts from scratch. Access a verified, continuously updated marketplace of production-ready Siri AI agents for daily chores.
-                    </p>
-                </div>
-
-                <!-- Feature 3 -->
-                <div class="bg-slate-900/50 border border-slate-800/80 rounded-2xl p-8 hover:border-emerald-500/50 transition duration-300 group">
-                    <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 text-xl font-bold mb-6 group-hover:scale-110 transition">
-                        ⚡️
-                    </div>
-                    <h3 class="text-xl font-semibold text-white mb-3">Seamless App Integrations</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Connect Apple native apps (Notes, Calendar, Mail) seamlessly with your favorite professional toolsets through secure API pipelines.
-                    </p>
+                <!-- Waitlist Form (Hero) -->
+                <div id="waitlist" class="max-w-xl mx-auto bg-dark-surface/80 backdrop-blur-xl p-3 sm:p-4 rounded-2xl border border-dark-border shadow-2xl">
+                    <form onsubmit="event.preventDefault(); alert('You have successfully joined the priority waitlist!');" class="flex flex-col sm:flex-row gap-3">
+                        <input type="email" required placeholder="Enter your work email..." class="flex-1 bg-dark border border-dark-border px-4 py-3.5 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition text-sm">
+                        <button type="submit" class="px-7 py-3.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold transition shadow-lg shadow-indigo-600/30 text-sm whitespace-nowrap">
+                            Claim 50% Off Lifetime
+                        </button>
+                    </form>
+                    <p class="text-xs text-slate-500 mt-3 text-center">No spam. Instant access to private GitHub repo upon launch.</p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+
+        <!-- Market Trend Section -->
+        <section id="trend" class="py-20 border-t border-dark-border bg-dark-surface/30">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <div class="text-indigo-400 font-semibold text-sm tracking-wider uppercase mb-3">Industry Shift</div>
+                        <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight mb-6">
+                            "Gemini Helium is here with more speed, less cost..."
+                        </h2>
+                        <p class="text-slate-400 text-base sm:text-lg leading-relaxed mb-6">
+                            As highlighted across tech ecosystems (Chrome Unboxed), Gemini Helium represents a paradigm shift in LLM performance. However, legacy codebases and unoptimized agent routing leave money on the table. 
+                        </p>
+                        <p class="text-slate-400 text-base sm:text-lg leading-relaxed mb-8">
+                            HeliumScale automates the heavy lifting of code refactoring, prompt schema translation, and workflow migration so your team captures these savings immediately.
+                        </p>
+                        <div class="grid grid-cols-2 gap-6 border-t border-dark-border pt-6">
+                            <div>
+                                <div class="text-3xl font-extrabold text-white mb-1">2.4x</div>
+                                <div class="text-sm text-slate-400">Faster Agent Execution</div>
+                            </div>
+                            <div>
+                                <div class="text-3xl font-extrabold text-indigo-400 mb-1">50%</div>
+                                <div class="text-sm text-slate-400">Average API Cost Reduction</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-dark border border-dark-border rounded-3xl p-6 sm:p-8 shadow-2xl relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-64 h-64 bg-indigo-600/10 rounded-full blur-3xl pointer-events-none"></div>
+                        <h3 class="text-xl font-bold text-white mb-6 flex items-center gap-3">
+                            <i class="fa-solid fa-code text-indigo-400"></i> Automated Migration Pipeline
+                        </h3>
+                        <div class="space-y-4 font-mono text-xs sm:text-sm">
+                            <div class="p-4 rounded-xl bg-dark-surface border border-dark-border flex items-center justify-between">
+                                <span class="text-slate-300">Scanning legacy endpoints...</span>
+                                <span class="text-emerald-400 font-bold">DONE</span>
+                            </div>
+                            <div class="p-4 rounded-xl bg-dark-surface border border-dark-border flex items-center justify-between">
+                                <span class="text-slate-300">Translating agent memory schemas...</span>
+                                <span class="text-emerald-400 font-bold">DONE</span>
+                            </div>
+                            <div class="p-4 rounded-xl bg-dark-surface border border-dark-border flex items-center justify-between">
+                                <span class="text-slate-300">Deploying Gemini Helium routing...</span>
+                                <span class="text-indigo-400 font-bold animate-pulse">OPTIMIZING</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="py-24 border-t border-dark-border">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight mb-4">Engineered for High-Velocity Engineering Teams</h2>
+                    <p class="text-slate-400 text-lg">Everything you need to ship AI products faster and run them cheaper.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Feature 1 -->
+                    <div class="bg-dark-surface/60 border border-dark-border p-8 rounded-3xl hover:border-indigo-500/50 transition group">
+                        <div class="w-12 h-12 rounded-2xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 text-xl mb-6 group-hover:scale-110 transition">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Instant Prompt Translation</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Automatically convert legacy GPT or Claude prompts into optimized Gemini Helium instructions without manual rewrites.
+                        </p>
+                    </div>
+
+                    <!-- Feature 2 -->
+                    <div class="bg-dark-surface/60 border border-dark-border p-8 rounded-3xl hover:border-indigo-500/50 transition group">
+                        <div class="w-12 h-12 rounded-2xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 text-xl mb-6 group-hover:scale-110 transition">
+                            <i class="fa-solid fa-network-wired"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Modular SaaS Boilerplate</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Production-ready Next.js, Auth, Billing, and Database setups pre-configured with Helium SDK bindings out of the box.
+                        </p>
+                    </div>
+
+                    <!-- Feature 3 -->
+                    <div class="bg-dark-surface/60 border border-dark-border p-8 rounded-3xl hover:border-indigo-500/50 transition group">
+                        <div class="w-12 h-12 rounded-2xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 text-xl mb-6 group-hover:scale-110 transition">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Smart Cost Dashboard</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Granular analytics tracking token usage, latency drops, and hard dollar savings in real-time across all deployed agents.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <section class="py-24 border-t border-dark-border bg-gradient-to-b from-dark to-dark-surface">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight mb-6">
+                    Ready to slash your AI overhead?
+                </h2>
+                <p class="text-slate-400 text-lg mb-10 max-w-2xl mx-auto">
+                    Join elite engineering teams migrating to Gemini Helium today. Secure your spot and lock in founder pricing.
+                </p>
+                <div class="flex justify-center">
+                    <a href="#waitlist" class="px-8 py-4 rounded-2xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-base transition shadow-xl shadow-indigo-600/30">
+                        Join the Priority Waitlist Now
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
 
     <!-- Footer -->
-    <footer class="border-t border-slate-900 bg-slate-950 py-12 text-center text-slate-500 text-sm">
+    <footer class="border-t border-dark-border py-12 bg-dark text-slate-500 text-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-            <div class="flex items-center space-x-2">
-                <span class="font-bold text-slate-300">SiriAgentHub</span>
-                <span>— Secure Apple Agent Infrastructure.</span>
+            <div class="flex items-center space-x-3">
+                <div class="w-7 h-7 rounded-lg bg-indigo-600 flex items-center justify-center text-white">
+                    <i class="fa-solid fa-bolt text-xs"></i>
+                </div>
+                <span class="font-bold text-white">HeliumScale</span>
             </div>
             <div>
-                &copy; <span id="year"></span> SiriAgentHub. All rights reserved.
+                &copy; 2025 HeliumScale Inc. All rights reserved.
             </div>
         </div>
     </footer>
 
-    <!-- Simple Script for Dynamic Year & Mock Countdown -->
-    <script>
-        document.getElementById('year').textContent = new Date().getFullYear();
-        
-        // Simple mock countdown timer to reinforce conversion urgency
-        let time = 2 * 3600 + 45 * 60 + 12;
-        setInterval(() => {
-            if (time > 0) time--;
-            let hours = Math.floor(time / 3600);
-            let minutes = Math.floor((time % 3600) / 60);
-            let seconds = time % 60;
-            document.getElementById('countdown').textContent = 
-                String(hours).padStart(2, '0') + 'h ' + 
-                String(minutes).padStart(2, '0') + 'm ' + 
-                String(seconds).padStart(2, '0') + 's';
-        }, 1000);
-    </script>
 </body>
 </html>
