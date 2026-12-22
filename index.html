@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gemini Home Automation OS | Premium Google Home Recipes</title>
+    <title>ContainerShield | Automated CVE-2026-145930 & Dirty Wrap Remediation</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -11,212 +11,198 @@
             theme: {
                 extend: {
                     colors: {
-                        dark: {
-                            DEFAULT: '#0a0a0c',
-                            surface: '#121316',
-                            card: '#1a1b20',
-                            border: '#2a2b35',
-                        },
-                        brand: {
-                            primary: '#6366f1',
-                            secondary: '#a855f7',
-                            accent: '#3b82f6'
-                        }
+                        darker: '#030712',
+                        card: '#111827',
+                        accent: '#ef4444',
+                        accentHover: '#dc2626',
                     }
                 }
             }
         }
     </script>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        body { font-family: 'Plus Jakarta Sans', sans-serif; }
-    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-<body class="bg-dark text-slate-100 antialiased selection:bg-brand-primary selection:text-white overflow-x-hidden">
+<body class="bg-darker text-gray-100 font-sans antialiased selection:bg-accent selection:text-white overflow-x-hidden">
 
-    <!-- Announcement Bar with Countdown -->
-    <div class="bg-gradient-to-r from-brand-primary via-brand-accent to-brand-secondary py-3 px-4 text-center text-xs sm:text-sm font-semibold text-white shadow-lg relative z-50">
-        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4">
-            <span class="flex items-center gap-1.5">
-                🔥 <strong>Google Home Automation Update Special:</strong> Get 50% off lifetime access!
-            </span>
-            <div id="countdown" class="bg-black/30 px-3 py-1 rounded-full text-xs tracking-wider uppercase font-mono">
-                Ends in: <span id="timer" class="font-bold">12:45:30</span>
-            </div>
-        </div>
+    <!-- Top Urgency Banner -->
+    <div class="bg-gradient-to-r from-red-900 via-accent to-red-900 text-white text-xs sm:text-sm font-medium py-2.5 px-4 text-center sticky top-0 z-50 shadow-lg flex flex-wrap items-center justify-center gap-2">
+        <span class="flex items-center gap-1.5"><i class="fa-solid fa-triangle-exclamation animate-pulse"></i> CRITICAL ALERT: "Dirty Wrap" & CVE-2026-145930 Threat Active.</span>
+        <span class="bg-black/30 px-2 py-0.5 rounded border border-white/20 font-mono tracking-wider">LIMITED TIME ACCESS: <span id="countdown" class="font-bold text-yellow-300">14:59:59</span></span>
     </div>
 
     <!-- Navigation -->
-    <nav class="sticky top-0 z-40 backdrop-blur-xl bg-dark/80 border-b border-dark-border">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+    <header class="border-b border-gray-800/80 backdrop-blur-md bg-darker/80 sticky top-[41px] sm:top-[45px] z-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
             <div class="flex items-center gap-3">
-                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-brand-primary to-brand-secondary flex items-center justify-center font-extrabold text-xl shadow-lg shadow-brand-primary/20">
-                    ⚡
+                <div class="bg-accent/10 border border-accent/30 p-2 sm:p-2.5 rounded-xl text-accent">
+                    <i class="fa-solid fa-shield-halved text-xl sm:text-2xl"></i>
                 </div>
-                <span class="text-lg sm:text-xl font-bold tracking-tight bg-gradient-to-r from-white to-slate-400 bg-clip-text text-transparent">
-                    GeminiHome OS
-                </span>
+                <span class="text-lg sm:text-xl font-bold tracking-tight text-white">Container<span class="text-accent">Shield</span></span>
             </div>
-            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
                 <a href="#features" class="hover:text-white transition-colors">Features</a>
-                <a href="#recipes" class="hover:text-white transition-colors">Recipes</a>
+                <a href="#vulnerability" class="hover:text-white transition-colors">The Threat</a>
                 <a href="#pricing" class="hover:text-white transition-colors">Pricing</a>
             </div>
             <div>
-                <a href="#waitlist" class="bg-white text-dark hover:bg-slate-200 px-5 py-2.5 rounded-xl font-semibold text-sm transition-all shadow-xl shadow-white/10">
-                    Get Instant Access
+                <a href="#waitlist" class="bg-accent hover:bg-accentHover text-white text-xs sm:text-sm font-semibold px-4 sm:px-5 py-2.5 rounded-xl transition-all shadow-lg shadow-accent/20">
+                    Secure Cluster Now
                 </a>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Hero Section with Background Image -->
-    <header class="relative min-h-[90vh] flex items-center justify-center py-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
-        <!-- Background Image with Dark Overlay -->
-        <div class="absolute inset-0 z-0">
-            <img src="https://source.unsplash.com/1600x900/?A,tech" alt="Smart Home Tech Background" class="w-full h-full object-cover object-center filter brightness-[0.25] contrast-125 scale-105 animate-pulse duration-[10000ms]">
-            <div class="absolute inset-0 bg-gradient-to-t from-dark via-dark/70 to-transparent"></div>
-        </div>
-
-        <div class="relative z-10 max-w-5xl mx-auto text-center">
-            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-primary/10 border border-brand-primary/20 text-brand-primary text-xs sm:text-sm font-medium mb-8 backdrop-blur-md">
-                <span class="w-2 h-2 rounded-full bg-brand-primary animate-ping"></span>
-                Aligned with the latest Google Home & Gemini AI update
-            </div>
-            
-            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white mb-6 leading-[1.1]">
-                Turn Your Smart Home Into a <span class="bg-gradient-to-r from-brand-primary via-brand-accent to-brand-secondary bg-clip-text text-transparent">Productivity Engine</span>
-            </h1>
-            
-            <p class="text-lg sm:text-xl text-slate-300 max-w-3xl mx-auto mb-10 font-normal leading-relaxed">
-                Stop setting basic timers. Leverage our elite library of pre-built, Gemini-powered Google Home automation recipes designed to automate your workflow, secure your environment, and reclaim your time.
-            </p>
-
-            <!-- Waitlist/Lead Capture Form -->
-            <div id="waitlist" class="max-w-xl mx-auto bg-dark-surface/80 border border-dark-border p-3 sm:p-4 rounded-2xl backdrop-blur-2xl shadow-2xl">
-                <form class="flex flex-col sm:flex-row gap-3">
-                    <input type="email" placeholder="Enter your work or personal email..." required class="flex-1 bg-dark-card border border-dark-border px-4 py-3.5 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-brand-primary text-sm transition-all">
-                    <button type="submit" class="bg-gradient-to-r from-brand-primary to-brand-secondary hover:opacity-90 text-white font-semibold px-8 py-3.5 rounded-xl transition-all text-sm shadow-lg shadow-brand-primary/25 cursor-pointer whitespace-nowrap">
-                        Claim 50% Off Now
-                    </button>
-                </form>
-                <p class="text-xs text-slate-500 mt-3 text-center">⚡ Instant access to the template library. Limited time launch discount active.</p>
             </div>
         </div>
     </header>
 
-    <!-- Features Section -->
-    <section id="features" class="py-24 px-4 sm:px-6 lg:px-8 bg-dark-surface/50 border-t border-dark-border">
-        <div class="max-w-7xl mx-auto">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">Engineered For Maximum Household Output</h2>
-                <p class="text-slate-400 text-base sm:text-lg">Everything you need to turn a standard voice assistant into an intelligent home executive.</p>
+    <!-- Hero Section with Image Background -->
+    <section class="relative min-h-[90vh] flex items-center justify-center py-12 sm:py-20 overflow-hidden">
+        <!-- Hero Image with Dark Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://source.unsplash.com/1600x900/?An,tech" alt="Cyber Security Technology Background" class="w-full h-full object-cover object-center filter brightness-50 contrast-125 scale-105 transform animate-fade">
+            <div class="absolute inset-0 bg-gradient-to-t from-darker via-darker/80 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center w-full">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-500/10 border border-red-500/30 text-red-400 text-xs sm:text-sm font-semibold mb-6 backdrop-blur-md">
+                <i class="fa-solid fa-circle-exclamation"></i> Immediate Zero-Day Mitigation Platform
             </div>
+            
+            <h1 class="text-3xl sm:text-5xl lg:text-7xl font-extrabold tracking-tight text-white max-w-5xl mx-auto leading-[1.1] mb-6">
+                Automated Defense Against <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-500 to-orange-500">CVE-2026-145930</span> & "Dirty Wrap"
+            </h1>
+            
+            <p class="text-base sm:text-xl text-gray-300 max-w-2xl mx-auto mb-10 leading-relaxed font-normal">
+                Instantly audit your Docker and Kubernetes environments for kernel susceptibility and deploy bulletproof fixes with our revolutionary one-click patch orchestration engine.
+            </p>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Feature 1 -->
-                <div class="bg-dark-card border border-dark-border p-8 rounded-2xl hover:border-brand-primary/50 transition-all group">
-                    <div class="w-12 h-12 rounded-xl bg-brand-primary/10 flex items-center justify-center text-brand-primary text-2xl mb-6 group-hover:scale-110 transition-transform">
-                        🧠
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Gemini-Powered Logic</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Move beyond simple 'if/this' triggers. Use advanced LLM context interpretation to parse complex household states and dynamic routines.
-                    </p>
-                </div>
-
-                <!-- Feature 2 -->
-                <div class="bg-dark-card border border-dark-border p-8 rounded-2xl hover:border-brand-primary/50 transition-all group">
-                    <div class="w-12 h-12 rounded-xl bg-brand-secondary/10 flex items-center justify-center text-brand-secondary text-2xl mb-6 group-hover:scale-110 transition-transform">
-                        ⚡
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-3">One-Click Recipe Imports</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        No coding or complex script writing required. Deploy enterprise-grade automation blueprints straight to your Google Home app in seconds.
-                    </p>
-                </div>
-
-                <!-- Feature 3 -->
-                <div class="bg-dark-card border border-dark-border p-8 rounded-2xl hover:border-brand-primary/50 transition-all group">
-                    <div class="w-12 h-12 rounded-xl bg-brand-accent/10 flex items-center justify-center text-brand-accent text-2xl mb-6 group-hover:scale-110 transition-transform">
-                        🔒
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Nest Cam & Security Synced</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Leverage massive video upgrade algorithms to trigger adaptive lighting, focus soundscapes, and secure zones based on real-time activity analysis.
-                    </p>
+            <!-- Waitlist/Lead Capture Box -->
+            <div id="waitlist" class="max-w-xl mx-auto bg-card/90 border border-gray-800 p-6 sm:p-8 rounded-3xl shadow-2xl backdrop-blur-xl">
+                <form class="flex flex-col sm:flex-row gap-3" onsubmit="event.preventDefault(); alert('Success! You have secured priority patch orchestration access.');">
+                    <input type="email" required placeholder="Enter your work email (e.g. dev@company.com)" class="flex-1 bg-darker border border-gray-700/80 rounded-xl px-4 py-3.5 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-accent transition-colors">
+                    <button type="submit" class="bg-accent hover:bg-accentHover text-white font-semibold px-6 py-3.5 rounded-xl text-sm transition-all shadow-lg shadow-accent/25 flex items-center justify-center gap-2 whitespace-nowrap">
+                        <span>Get Instant Access</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </form>
+                <div class="flex items-center justify-center gap-6 mt-4 text-xs text-gray-400">
+                    <span class="flex items-center gap-1.5"><i class="fa-solid fa-bolt text-yellow-400"></i> Zero-downtime execution</span>
+                    <span class="flex items-center gap-1.5"><i class="fa-solid fa-shield text-emerald-400"></i> SOC2 Type II Ready</span>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Recipes Preview Section -->
-    <section id="recipes" class="py-24 px-4 sm:px-6 lg:px-8">
-        <div class="max-w-7xl mx-auto">
-            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
+    <!-- Vulnerability Context Section -->
+    <section id="vulnerability" class="py-20 border-t border-gray-800 bg-darker/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
                 <div>
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">Inside The Library</h2>
-                    <p class="text-slate-400 text-base sm:text-lg">A sneak peek at the top productivity recipes included in your membership.</p>
+                    <h2 class="text-xs font-bold uppercase tracking-widest text-accent mb-3">Threat Intelligence</h2>
+                    <h3 class="text-2xl sm:text-4xl font-bold tracking-tight text-white mb-6">The Linux Kernel Crisis: Dirty Wrap & CVE-2026-145930</h3>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        Recent disclosures highlight critical flaws in container runtimes and Linux kernel configurations. <strong class="text-white">Dirty Wrap</strong> allows local privilege escalation and container breakout via unmitigated wrapper functions. 
+                    </p>
+                    <p class="text-gray-300 mb-8 leading-relaxed">
+                        Traditional vulnerability scanners only flag the issue. ContainerShield takes immediate action—isolating vulnerable pods, orchestrating node-level patches, and securing your entire container fleet in seconds.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6 border-t border-gray-800 pt-6">
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-white mb-1">&lt; 60s</div>
+                            <div class="text-xs sm:text-sm text-gray-400">Average Cluster Scan Time</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-accent mb-1">100%</div>
+                            <div class="text-xs sm:text-sm text-gray-400">Automated Remediation Rate</div>
+                        </div>
+                    </div>
                 </div>
-                <div class="mt-6 md:mt-0">
-                    <span class="text-brand-primary font-semibold text-sm">✦ 50+ Recipes Available at Launch</span>
+                <div class="bg-card border border-gray-800 rounded-3xl p-6 sm:p-8 font-mono text-xs sm:text-sm text-gray-300 shadow-2xl relative overflow-hidden">
+                    <div class="flex items-center justify-between pb-4 mb-4 border-b border-gray-800">
+                        <div class="flex items-center gap-2">
+                            <span class="w-3 h-3 rounded-full bg-red-500 inline-block"></span>
+                            <span class="w-3 h-3 rounded-full bg-yellow-500 inline-block"></span>
+                            <span class="w-3 h-3 rounded-full bg-emerald-500 inline-block"></span>
+                        </div>
+                        <span class="text-gray-500 text-xs">containershield-cli v2.4.0</span>
+                    </div>
+                    <div class="space-y-2 text-gray-400">
+                        <p class="text-emerald-400">$ containershield audit --target=k8s-prod-cluster</p>
+                        <p>[+] Connecting to Kubernetes API server...</p>
+                        <p>[+] Analyzing 142 active node kernels...</p>
+                        <p class="text-red-400">[!] CRITICAL: CVE-2026-145930 detected on 14 nodes.</p>
+                        <p class="text-red-400">[!] VULNERABILITY: 'Dirty Wrap' vector exposed.</p>
+                        <p class="text-yellow-400">[*] Initiating one-click patch orchestration...</p>
+                        <p class="text-emerald-400">[✔] Nodes patched successfully. Kernel states verified.</p>
+                        <p class="text-emerald-400">[✔] Cluster secured with zero packet loss.</p>
+                    </div>
                 </div>
             </div>
+        </div>
+    </section>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <!-- Recipe Card 1 -->
-                <div class="bg-dark-surface border border-dark-border p-6 sm:p-8 rounded-2xl flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between mb-4">
-                            <span class="px-3 py-1 bg-brand-primary/10 text-brand-primary text-xs font-semibold rounded-full">Deep Work Mode</span>
-                            <span class="text-xs text-slate-500 font-mono">v2.4 Updated</span>
-                        </div>
-                        <h3 class="text-lg sm:text-xl font-bold text-white mb-2">The 'Zero-Distraction' Morning Executive Routine</h3>
-                        <p class="text-slate-400 text-sm mb-6">Parses your calendar via Gemini, adjusts home lighting temperature for focus, blocks external notifications, and pre-heats office environment.</p>
+    <!-- Features Section -->
+    <section id="features" class="py-20 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-xs font-bold uppercase tracking-widest text-accent mb-3">Enterprise-Grade Architecture</h2>
+                <h3 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-4">Built for Scale, Speed, and Absolute Security</h3>
+                <p class="text-gray-400">Everything you need to eliminate exposure windows without slowing down deployment pipelines.</p>
+            </div>
+
+            <!-- Features Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-card border border-gray-800 rounded-3xl p-8 hover:border-gray-700 transition-all duration-300 group">
+                    <div class="w-12 h-12 bg-accent/10 border border-accent/20 rounded-2xl flex items-center justify-center text-accent mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-radar text-xl"></i>
                     </div>
-                    <div class="flex items-center justify-between pt-4 border-t border-dark-border text-xs text-slate-400">
-                        <span>⏱️ Saves 45 mins daily</span>
-                        <span class="text-white font-medium">Included in Template Pass</span>
-                    </div>
+                    <h4 class="text-xl font-bold text-white mb-3">⚡ Instant CVE-2026-145930 Audits</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        🔍 Continuously inspects Docker daemons and Kubernetes nodes in real-time, instantly surfacing hidden kernel wrapper vulnerabilities before exploitation.
+                    </p>
                 </div>
 
-                <!-- Recipe Card 2 -->
-                <div class="bg-dark-surface border border-dark-border p-6 sm:p-8 rounded-2xl flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between mb-4">
-                            <span class="px-3 py-1 bg-brand-secondary/10 text-brand-secondary text-xs font-semibold rounded-full">Smart Security</span>
-                            <span class="text-xs text-slate-500 font-mono">v1.9 Updated</span>
-                        </div>
-                        <h3 class="text-lg sm:text-xl font-bold text-white mb-2">Nest Cam Contextual Threat & Delivery Dispatch</h3>
-                        <p class="text-slate-400 text-sm mb-6">Utilizes Google Home's new video intelligence updates to instantly sort packages, filter false pet triggers, and announce relevant visitor data.</p>
+                <!-- Feature 2 -->
+                <div class="bg-card border border-gray-800 rounded-3xl p-8 hover:border-gray-700 transition-all duration-300 group">
+                    <div class="w-12 h-12 bg-accent/10 border border-accent/20 rounded-2xl flex items-center justify-center text-accent mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-wand-magic-sparkles text-xl"></i>
                     </div>
-                    <div class="flex items-center justify-between pt-4 border-t border-dark-border text-xs text-slate-400">
-                        <span>🛡️ Zero false alarms</span>
-                        <span class="text-white font-medium">Included in Template Pass</span>
+                    <h4 class="text-xl font-bold text-white mb-3">🛠️ One-Click Patch Orchestration</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        🛡️ Bypass complex multi-step manual remediation. Deploy kernel patches, live-patch runtimes, and secure containers globally with a single click.
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="bg-card border border-gray-800 rounded-3xl p-8 hover:border-gray-700 transition-all duration-300 group">
+                    <div class="w-12 h-12 bg-accent/10 border border-accent/20 rounded-2xl flex items-center justify-center text-accent mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-clock-rotate-left text-xl"></i>
                     </div>
+                    <h4 class="text-xl font-bold text-white mb-3">🔄 Zero-Downtime Rollouts</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        ⏱️ Drain nodes intelligently, apply patches safely, and reschedule pods automatically without dropping a single active customer connection.
+                    </p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="border-t border-dark-border py-12 px-4 sm:px-6 lg:px-8 bg-dark-surface">
-        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
+    <footer class="border-t border-gray-800 bg-darker py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
             <div class="flex items-center gap-3">
-                <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-brand-primary to-brand-secondary flex items-center justify-center font-bold text-sm">
-                    ⚡
+                <div class="bg-accent/10 border border-accent/30 p-2 rounded-lg text-accent">
+                    <i class="fa-solid fa-shield-halved text-base"></i>
                 </div>
-                <span class="font-bold text-white text-sm">GeminiHome OS</span>
+                <span class="font-bold text-white tracking-tight">ContainerShield</span>
             </div>
-            <p class="text-xs text-slate-500">
-                &copy; 2026 GeminiHome OS. Built for next-gen smart home productivity. Not officially affiliated with Google LLC.
+            <p class="text-xs text-gray-500">
+                &copy; 2026 ContainerShield Security Inc. All rights reserved. Defending cloud-native infrastructure worldwide.
             </p>
         </div>
     </footer>
 
-    <!-- Simple Countdown Timer Script -->
+    <!-- Countdown Timer Script -->
     <script>
-        function startTimer(duration, display) {
+        function startCountdown(duration, display) {
             let timer = duration, hours, minutes, seconds;
             setInterval(function () {
                 hours = parseInt(timer / 3600, 10);
@@ -235,9 +221,9 @@
             }, 1000);
         }
         window.onload = function () {
-            let twelveHours = 12 * 60 * 60,
-                display = document.querySelector('#timer');
-            startTimer(twelveHours, display);
+            let fiveHours = 60 * 60 * 14 + 59 * 60 + 59;
+            let display = document.querySelector('#countdown');
+            startCountdown(fiveHours, display);
         };
     </script>
 </body>
