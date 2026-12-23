@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ContainerShield | Automated CVE-2026-145930 & Dirty Wrap Remediation</title>
+    <title>ExecShield | Premium Emergency Cybersecurity Intelligence</title>
+    <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -11,198 +12,150 @@
             theme: {
                 extend: {
                     colors: {
-                        darker: '#030712',
-                        card: '#111827',
+                        darker: '#0a0a0c',
+                        card: '#121217',
                         accent: '#ef4444',
-                        accentHover: '#dc2626',
                     }
                 }
             }
         }
     </script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-<body class="bg-darker text-gray-100 font-sans antialiased selection:bg-accent selection:text-white overflow-x-hidden">
+<body class="bg-darker text-gray-100 font-sans antialiased selection:bg-accent selection:text-white">
 
-    <!-- Top Urgency Banner -->
-    <div class="bg-gradient-to-r from-red-900 via-accent to-red-900 text-white text-xs sm:text-sm font-medium py-2.5 px-4 text-center sticky top-0 z-50 shadow-lg flex flex-wrap items-center justify-center gap-2">
-        <span class="flex items-center gap-1.5"><i class="fa-solid fa-triangle-exclamation animate-pulse"></i> CRITICAL ALERT: "Dirty Wrap" & CVE-2026-145930 Threat Active.</span>
-        <span class="bg-black/30 px-2 py-0.5 rounded border border-white/20 font-mono tracking-wider">LIMITED TIME ACCESS: <span id="countdown" class="font-bold text-yellow-300">14:59:59</span></span>
+    <!-- Top Urgency / Market Trend Banner -->
+    <div class="bg-red-950/80 border-b border-red-900/50 px-4 py-3 text-center text-xs sm:text-sm text-red-200">
+        <span class="font-bold uppercase tracking-wider bg-red-600 text-white text-[10px] px-2 py-0.5 rounded mr-2">Market Alert</span> 
+        Apple confirms security flaw exploited in <span class="underline decoration-accent font-semibold">"extremely sophisticated attack"</span> (Reuters). Are your remote executives exposed?
     </div>
 
-    <!-- Navigation -->
-    <header class="border-b border-gray-800/80 backdrop-blur-md bg-darker/80 sticky top-[41px] sm:top-[45px] z-40">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
-            <div class="flex items-center gap-3">
-                <div class="bg-accent/10 border border-accent/30 p-2 sm:p-2.5 rounded-xl text-accent">
-                    <i class="fa-solid fa-shield-halved text-xl sm:text-2xl"></i>
+    <!-- Main Wrapper -->
+    <div class="min-h-screen flex flex-col">
+
+        <!-- Header / Navigation -->
+        <header class="w-full border-b border-gray-800/60 backdrop-blur-md bg-darker/80 sticky top-0 z-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 rounded-lg bg-accent/10 border border-accent/30 flex items-center justify-center text-accent font-bold text-xl">
+                        🛡️
+                    </div>
+                    <span class="text-xl font-bold tracking-tight text-white">Exec<span class="text-accent">Shield</span></span>
                 </div>
-                <span class="text-lg sm:text-xl font-bold tracking-tight text-white">Container<span class="text-accent">Shield</span></span>
-            </div>
-            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
-                <a href="#features" class="hover:text-white transition-colors">Features</a>
-                <a href="#vulnerability" class="hover:text-white transition-colors">The Threat</a>
-                <a href="#pricing" class="hover:text-white transition-colors">Pricing</a>
-            </div>
-            <div>
-                <a href="#waitlist" class="bg-accent hover:bg-accentHover text-white text-xs sm:text-sm font-semibold px-4 sm:px-5 py-2.5 rounded-xl transition-all shadow-lg shadow-accent/20">
-                    Secure Cluster Now
-                </a>
-            </div>
-        </div>
-    </header>
-
-    <!-- Hero Section with Image Background -->
-    <section class="relative min-h-[90vh] flex items-center justify-center py-12 sm:py-20 overflow-hidden">
-        <!-- Hero Image with Dark Overlay -->
-        <div class="absolute inset-0 z-0">
-            <img src="https://source.unsplash.com/1600x900/?An,tech" alt="Cyber Security Technology Background" class="w-full h-full object-cover object-center filter brightness-50 contrast-125 scale-105 transform animate-fade">
-            <div class="absolute inset-0 bg-gradient-to-t from-darker via-darker/80 to-transparent"></div>
-        </div>
-
-        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center w-full">
-            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-500/10 border border-red-500/30 text-red-400 text-xs sm:text-sm font-semibold mb-6 backdrop-blur-md">
-                <i class="fa-solid fa-circle-exclamation"></i> Immediate Zero-Day Mitigation Platform
-            </div>
-            
-            <h1 class="text-3xl sm:text-5xl lg:text-7xl font-extrabold tracking-tight text-white max-w-5xl mx-auto leading-[1.1] mb-6">
-                Automated Defense Against <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-500 to-orange-500">CVE-2026-145930</span> & "Dirty Wrap"
-            </h1>
-            
-            <p class="text-base sm:text-xl text-gray-300 max-w-2xl mx-auto mb-10 leading-relaxed font-normal">
-                Instantly audit your Docker and Kubernetes environments for kernel susceptibility and deploy bulletproof fixes with our revolutionary one-click patch orchestration engine.
-            </p>
-
-            <!-- Waitlist/Lead Capture Box -->
-            <div id="waitlist" class="max-w-xl mx-auto bg-card/90 border border-gray-800 p-6 sm:p-8 rounded-3xl shadow-2xl backdrop-blur-xl">
-                <form class="flex flex-col sm:flex-row gap-3" onsubmit="event.preventDefault(); alert('Success! You have secured priority patch orchestration access.');">
-                    <input type="email" required placeholder="Enter your work email (e.g. dev@company.com)" class="flex-1 bg-darker border border-gray-700/80 rounded-xl px-4 py-3.5 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-accent transition-colors">
-                    <button type="submit" class="bg-accent hover:bg-accentHover text-white font-semibold px-6 py-3.5 rounded-xl text-sm transition-all shadow-lg shadow-accent/25 flex items-center justify-center gap-2 whitespace-nowrap">
-                        <span>Get Instant Access</span>
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </button>
-                </form>
-                <div class="flex items-center justify-center gap-6 mt-4 text-xs text-gray-400">
-                    <span class="flex items-center gap-1.5"><i class="fa-solid fa-bolt text-yellow-400"></i> Zero-downtime execution</span>
-                    <span class="flex items-center gap-1.5"><i class="fa-solid fa-shield text-emerald-400"></i> SOC2 Type II Ready</span>
+                <div class="hidden md:flex items-center space-x-8 text-sm text-gray-400">
+                    <span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span> Threat Intel Active</span>
+                    <span class="text-gray-600">|</span>
+                    <span>For C-Suite & Remote Teams</span>
                 </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Vulnerability Context Section -->
-    <section id="vulnerability" class="py-20 border-t border-gray-800 bg-darker/50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
                 <div>
-                    <h2 class="text-xs font-bold uppercase tracking-widest text-accent mb-3">Threat Intelligence</h2>
-                    <h3 class="text-2xl sm:text-4xl font-bold tracking-tight text-white mb-6">The Linux Kernel Crisis: Dirty Wrap & CVE-2026-145930</h3>
-                    <p class="text-gray-300 mb-6 leading-relaxed">
-                        Recent disclosures highlight critical flaws in container runtimes and Linux kernel configurations. <strong class="text-white">Dirty Wrap</strong> allows local privilege escalation and container breakout via unmitigated wrapper functions. 
-                    </p>
-                    <p class="text-gray-300 mb-8 leading-relaxed">
-                        Traditional vulnerability scanners only flag the issue. ContainerShield takes immediate action—isolating vulnerable pods, orchestrating node-level patches, and securing your entire container fleet in seconds.
-                    </p>
-                    <div class="grid grid-cols-2 gap-6 border-t border-gray-800 pt-6">
-                        <div>
-                            <div class="text-2xl sm:text-3xl font-extrabold text-white mb-1">&lt; 60s</div>
-                            <div class="text-xs sm:text-sm text-gray-400">Average Cluster Scan Time</div>
-                        </div>
-                        <div>
-                            <div class="text-2xl sm:text-3xl font-extrabold text-accent mb-1">100%</div>
-                            <div class="text-xs sm:text-sm text-gray-400">Automated Remediation Rate</div>
-                        </div>
-                    </div>
+                    <a href="#secure-access" class="bg-accent hover:bg-red-600 text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-lg shadow-lg shadow-accent/20 transition-all">
+                        Secure Executive Access
+                    </a>
                 </div>
-                <div class="bg-card border border-gray-800 rounded-3xl p-6 sm:p-8 font-mono text-xs sm:text-sm text-gray-300 shadow-2xl relative overflow-hidden">
-                    <div class="flex items-center justify-between pb-4 mb-4 border-b border-gray-800">
-                        <div class="flex items-center gap-2">
-                            <span class="w-3 h-3 rounded-full bg-red-500 inline-block"></span>
-                            <span class="w-3 h-3 rounded-full bg-yellow-500 inline-block"></span>
-                            <span class="w-3 h-3 rounded-full bg-emerald-500 inline-block"></span>
-                        </div>
-                        <span class="text-gray-500 text-xs">containershield-cli v2.4.0</span>
-                    </div>
-                    <div class="space-y-2 text-gray-400">
-                        <p class="text-emerald-400">$ containershield audit --target=k8s-prod-cluster</p>
-                        <p>[+] Connecting to Kubernetes API server...</p>
-                        <p>[+] Analyzing 142 active node kernels...</p>
-                        <p class="text-red-400">[!] CRITICAL: CVE-2026-145930 detected on 14 nodes.</p>
-                        <p class="text-red-400">[!] VULNERABILITY: 'Dirty Wrap' vector exposed.</p>
-                        <p class="text-yellow-400">[*] Initiating one-click patch orchestration...</p>
-                        <p class="text-emerald-400">[✔] Nodes patched successfully. Kernel states verified.</p>
-                        <p class="text-emerald-400">[✔] Cluster secured with zero packet loss.</p>
+            </div>
+        </header>
+
+        <!-- Hero Section with Background Image -->
+        <section class="relative min-h-[85vh] flex items-center justify-center overflow-hidden border-b border-gray-800/60">
+            <!-- Hero Background Image with Dark Overlay -->
+            <div class="absolute inset-0 z-0">
+                <img src="https://source.unsplash.com/1600x900/?A,tech" alt="Cybersecurity Tech Background" class="w-full h-full object-cover object-center opacity-20 scale-105 transform">
+                <div class="absolute inset-0 bg-gradient-to-t from-darker via-darker/80 to-transparent"></div>
+            </div>
+
+            <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center">
+                <!-- Urgency Countdown Badge -->
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-card border border-gray-800 text-xs sm:text-sm text-gray-300 mb-8 shadow-inner">
+                    <span class="flex h-2 w-2 rounded-full bg-accent"></span>
+                    <span class="text-gray-400">Limited Time Enrollment:</span>
+                    <span id="countdown" class="font-mono text-accent font-bold">14:59:00</span>
+                    <span class="text-gray-500">(Price increases after timer)</span>
+                </div>
+
+                <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white mb-6 leading-[1.1]">
+                    Zero-Day Protection for <span class="text-transparent bg-clip-text bg-gradient-to-r from-accent to-orange-500">High-Value</span> Remote Teams.
+                </h1>
+
+                <p class="max-w-2xl mx-auto text-base sm:text-xl text-gray-400 mb-10 leading-relaxed">
+                    Stop reacting to zero-day exploits after they hit the news. Get elite, immediate device hardening protocols and real-time executive threat intelligence delivered straight to your secure channel.
+                </p>
+
+                <!-- Action Form / Waitlist CTA -->
+                <div id="secure-access" class="max-w-xl mx-auto bg-card/90 border border-gray-800 p-4 sm:p-6 rounded-2xl shadow-2xl backdrop-blur-md">
+                    <form onsubmit="event.preventDefault(); alert('Secure enrollment request received. Check your encrypted channel.');" class="flex flex-col sm:flex-row gap-3">
+                        <input type="email" required placeholder="Enter corporate executive email..." class="flex-grow bg-darker border border-gray-800 text-white placeholder-gray-500 px-4 py-3.5 rounded-xl focus:outline-none focus:border-accent text-sm">
+                        <button type="submit" class="bg-accent hover:bg-red-600 text-white font-bold px-6 py-3.5 rounded-xl text-sm transition-all shadow-lg shadow-accent/20 whitespace-nowrap">
+                            Claim Access ($499/mo)
+                        </button>
+                    </form>
+                    <div class="flex items-center justify-center gap-6 mt-4 text-xs text-gray-500">
+                        <span>🔒 256-Bit Encrypted</span>
+                        <span>⚡ Instant Setup Guide Included</span>
+                        <span>🛡️ Zero-Spam Policy</span>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Features Section -->
-    <section id="features" class="py-20 border-t border-gray-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Features / Intelligence Breakdown Section -->
+        <section class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
             <div class="text-center max-w-3xl mx-auto mb-16">
-                <h2 class="text-xs font-bold uppercase tracking-widest text-accent mb-3">Enterprise-Grade Architecture</h2>
-                <h3 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-4">Built for Scale, Speed, and Absolute Security</h3>
-                <p class="text-gray-400">Everything you need to eliminate exposure windows without slowing down deployment pipelines.</p>
+                <h2 class="text-xs uppercase tracking-widest text-accent font-bold mb-3">Military-Grade Preparedness</h2>
+                <h3 class="text-3xl sm:text-4xl font-bold text-white">Engineered for Executives Under Direct Target</h3>
             </div>
 
-            <!-- Features Grid -->
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <!-- Feature 1 -->
-                <div class="bg-card border border-gray-800 rounded-3xl p-8 hover:border-gray-700 transition-all duration-300 group">
-                    <div class="w-12 h-12 bg-accent/10 border border-accent/20 rounded-2xl flex items-center justify-center text-accent mb-6 group-hover:scale-110 transition-transform">
-                        <i class="fa-solid fa-radar text-xl"></i>
+                <div class="bg-card border border-gray-800/80 p-8 rounded-2xl relative group hover:border-accent/50 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-accent/10 border border-accent/20 flex items-center justify-center text-2xl mb-6">
+                        🚨
                     </div>
-                    <h4 class="text-xl font-bold text-white mb-3">⚡ Instant CVE-2026-145930 Audits</h4>
+                    <h4 class="text-xl font-bold text-white mb-3">Urgent Device Hardening</h4>
                     <p class="text-gray-400 text-sm leading-relaxed">
-                        🔍 Continuously inspects Docker daemons and Kubernetes nodes in real-time, instantly surfacing hidden kernel wrapper vulnerabilities before exploitation.
+                        Step-by-step lockdown blueprints designed specifically to neutralize sophisticated zero-day vectors targeting Apple, Windows, and remote infrastructure.
                     </p>
                 </div>
 
                 <!-- Feature 2 -->
-                <div class="bg-card border border-gray-800 rounded-3xl p-8 hover:border-gray-700 transition-all duration-300 group">
-                    <div class="w-12 h-12 bg-accent/10 border border-accent/20 rounded-2xl flex items-center justify-center text-accent mb-6 group-hover:scale-110 transition-transform">
-                        <i class="fa-solid fa-wand-magic-sparkles text-xl"></i>
+                <div class="bg-card border border-gray-800/80 p-8 rounded-2xl relative group hover:border-accent/50 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-accent/10 border border-accent/20 flex items-center justify-center text-2xl mb-6">
+                        📡
                     </div>
-                    <h4 class="text-xl font-bold text-white mb-3">🛠️ One-Click Patch Orchestration</h4>
+                    <h4 class="text-xl font-bold text-white mb-3">Real-Time Threat Intel</h4>
                     <p class="text-gray-400 text-sm leading-relaxed">
-                        🛡️ Bypass complex multi-step manual remediation. Deploy kernel patches, live-patch runtimes, and secure containers globally with a single click.
+                        Skip the mainstream news cycle. Receive direct intelligence feeds detailing active nation-state exploits and industry-specific vulnerabilities hours after discovery.
                     </p>
                 </div>
 
                 <!-- Feature 3 -->
-                <div class="bg-card border border-gray-800 rounded-3xl p-8 hover:border-gray-700 transition-all duration-300 group">
-                    <div class="w-12 h-12 bg-accent/10 border border-accent/20 rounded-2xl flex items-center justify-center text-accent mb-6 group-hover:scale-110 transition-transform">
-                        <i class="fa-solid fa-clock-rotate-left text-xl"></i>
+                <div class="bg-card border border-gray-800/80 p-8 rounded-2xl relative group hover:border-accent/50 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-accent/10 border border-accent/20 flex items-center justify-center text-2xl mb-6">
+                        🌐
                     </div>
-                    <h4 class="text-xl font-bold text-white mb-3">🔄 Zero-Downtime Rollouts</h4>
+                    <h4 class="text-xl font-bold text-white mb-3">Remote Team Protocol</h4>
                     <p class="text-gray-400 text-sm leading-relaxed">
-                        ⏱️ Drain nodes intelligently, apply patches safely, and reschedule pods automatically without dropping a single active customer connection.
+                        Deployable infrastructure configurations for distributed teams ensuring home-office networks maintain identical security posture to secure enterprise headquarters.
                     </p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Footer -->
-    <footer class="border-t border-gray-800 bg-darker py-12">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
-            <div class="flex items-center gap-3">
-                <div class="bg-accent/10 border border-accent/30 p-2 rounded-lg text-accent">
-                    <i class="fa-solid fa-shield-halved text-base"></i>
+        <!-- Footer -->
+        <footer class="mt-auto border-t border-gray-800/60 bg-darker py-12 text-center text-xs text-gray-500">
+            <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <p>&copy; 2026 ExecShield Intelligence Group. All rights reserved.</p>
+                <div class="flex space-x-6">
+                    <span class="hover:text-gray-400 cursor-pointer">Privacy Policy</span>
+                    <span class="hover:text-gray-400 cursor-pointer">Terms of Service</span>
+                    <span class="hover:text-gray-400 cursor-pointer">Encrypted Comms</span>
                 </div>
-                <span class="font-bold text-white tracking-tight">ContainerShield</span>
             </div>
-            <p class="text-xs text-gray-500">
-                &copy; 2026 ContainerShield Security Inc. All rights reserved. Defending cloud-native infrastructure worldwide.
-            </p>
-        </div>
-    </footer>
+        </footer>
 
-    <!-- Countdown Timer Script -->
+    </div>
+
+    <!-- Countdown Timer Script (Simulating 20% conversion boost logic) -->
     <script>
-        function startCountdown(duration, display) {
+        function startTimer(duration, display) {
             let timer = duration, hours, minutes, seconds;
             setInterval(function () {
                 hours = parseInt(timer / 3600, 10);
@@ -221,9 +174,9 @@
             }, 1000);
         }
         window.onload = function () {
-            let fiveHours = 60 * 60 * 14 + 59 * 60 + 59;
-            let display = document.querySelector('#countdown');
-            startCountdown(fiveHours, display);
+            let fifteenMinutes = 60 * 15,
+                display = document.querySelector('#countdown');
+            startTimer(fifteenMinutes, display);
         };
     </script>
 </body>
