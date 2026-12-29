@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GhostType.ai - Humanize Your AI Documents With Real-Time Edit History</title>
+    <title>AuraCall - AI-Powered Relationship Management & Smart Scheduling</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -11,164 +11,235 @@
             theme: {
                 extend: {
                     colors: {
-                        darkBg: '#0a0a0c',
-                        cardBg: '#121318',
-                        accent: '#6366f1',
-                        accentHover: '#4f46e5'
+                        dark: {
+                            DEFAULT: '#0b0f19',
+                            surface: '#111827',
+                            border: '#1f2937'
+                        }
                     }
                 }
             }
         }
     </script>
-    <style>
-        @keyframes pulse-slow {
-            0%, 100% { opacity: 1; }
-            50% { opacity: 0.4; }
-        }
-        .animate-pulse-slow {
-            animation: pulse-slow 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
-        }
-    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-<body class="bg-darkBg text-gray-100 font-sans antialiased overflow-x-hidden selection:bg-accent selection:text-white">
+<body class="bg-dark text-gray-100 antialiased selection:bg-indigo-500 selection:text-white overflow-x-hidden">
 
-    <!-- Urgency Banner -->
-    <div class="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white text-xs sm:text-sm font-medium py-2 px-4 text-center flex flex-wrap items-center justify-center gap-2">
-        <span>🔥 <strong>Early Bird Special:</strong> Founding Member Pricing Closes In</span>
-        <div id="countdown" class="font-mono bg-black/30 px-2 py-0.5 rounded text-yellow-300 font-bold">02d : 14h : 32m : 45s</div>
-        <span class="underline cursor-pointer hover:text-gray-200">Claim 50% Off Lifetime Plan &rarr;</span>
+    <!-- Limited Time Offer Banner -->
+    <div class="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white text-xs sm:text-sm font-medium py-2.5 px-4 text-center sticky top-0 z-50 shadow-md flex items-center justify-center gap-2 flex-wrap">
+        <span class="bg-black/30 px-2 py-0.5 rounded text-xs uppercase tracking-wider font-bold">Limited Time</span>
+        <span>Founders Tier Lifetime 30% Off ends in:</span>
+        <div id="countdown" class="font-mono font-bold bg-white/20 px-2 py-0.5 rounded">02d : 14h : 32m : 45s</div>
     </div>
 
     <!-- Navigation -->
-    <nav class="sticky top-0 z-50 backdrop-blur-md bg-darkBg/80 border-b border-gray-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-            <div class="flex items-center space-x-2">
-                <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-accent to-purple-500 flex items-center justify-center font-bold text-white shadow-lg shadow-accent/30">G</div>
-                <span class="text-lg sm:text-xl font-bold tracking-tight">GhostType<span class="text-accent">.ai</span></span>
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between border-b border-dark-border">
+        <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-500 to-purple-500 flex items-center justify-center shadow-lg shadow-indigo-500/20">
+                <i class="fa-solid fa-phone-volume text-white text-lg"></i>
             </div>
-            <div class="hidden md:flex items-center space-x-8 text-sm text-gray-300">
-                <a href="#features" class="hover:text-white transition">Features</a>
-                <a href="#how-it-works" class="hover:text-white transition">How It Works</a>
-                <a href="#pricing" class="hover:text-white transition">Pricing</a>
-            </div>
-            <div>
-                <a href="#waitlist" class="bg-accent hover:bg-accentHover text-white text-xs sm:text-sm font-semibold px-4 py-2 rounded-lg shadow-lg shadow-accent/20 transition transform hover:-translate-y-0.5">Secure Your Spot</a>
-            </div>
+            <span class="text-xl font-bold tracking-tight bg-gradient-to-r from-white to-gray-400 bg-clip-text text-transparent">AuraCall</span>
+        </div>
+        <div class="hidden md:flex items-center gap-8 text-sm text-gray-400">
+            <a href="#features" class="hover:text-white transition-colors">Features</a>
+            <a href="#trends" class="hover:text-white transition-colors">The Shift</a>
+            <a href="#pricing" class="hover:text-white transition-colors">Pricing</a>
+        </div>
+        <div>
+            <a href="#waitlist" class="bg-indigo-600 hover:bg-indigo-500 text-white px-4 py-2 rounded-lg text-sm font-semibold transition-all shadow-lg shadow-indigo-600/30">Get Early Access</a>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <header class="relative min-h-[90vh] flex items-center justify-center overflow-hidden py-16 px-4 sm:px-6 lg:px-8">
+    <!-- Hero Section with Required Image -->
+    <header class="relative pt-12 pb-24 lg:pt-20 lg:pb-32 overflow-hidden">
         <!-- Background Image with Overlay -->
-        <div class="absolute inset-0 z-0">
-            <img src="https://source.unsplash.com/1600x900/?A,tech" alt="Background Tech" class="w-full h-full object-cover filter brightness-[0.2] contrast-125">
-            <div class="absolute inset-0 bg-gradient-to-t from-darkBg via-darkBg/70 to-transparent"></div>
+        <div class="absolute inset-0 z-0 opacity-15 mix-blend-luminosity">
+            <img src="https://source.unsplash.com/1600x900/?A,tech" alt="AuraCall Tech Background" class="w-full h-full object-cover">
         </div>
+        <div class="absolute inset-0 bg-gradient-to-b from-dark via-dark/95 to-dark z-0"></div>
 
-        <div class="relative z-10 max-w-5xl mx-auto text-center space-y-8">
-            <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-accent/10 border border-accent/20 text-accent text-xs sm:text-sm font-medium animate-pulse-slow">
-                <span class="w-2 h-2 rounded-full bg-accent"></span>
-                <span>As featured in Futurism & TechCrunch</span>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto space-y-6">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs sm:text-sm font-medium">
+                    <i class="fa-solid fa-sparkles"></i> Featured in The Verge: Redefining phone calls
+                </div>
+                <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-tight">
+                    Never miss a meaningful call across <span class="bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">time zones</span> again.
+                </h1>
+                <p class="text-lg sm:text-xl text-gray-400">
+                    The freemium productivity CRM for your personal life. AuraCall uses AI to suggest optimal call times, automate scheduling, and keep your inner circle close.
+                </p>
+
+                <!-- Waitlist Form -->
+                <div id="waitlist" class="pt-4 max-w-md mx-auto">
+                    <form class="flex flex-col sm:flex-row gap-3">
+                        <input type="email" placeholder="Enter your work or personal email..." required class="flex-grow bg-dark-surface border border-dark-border text-white px-4 py-3 rounded-xl focus:outline-none focus:border-indigo-500 text-sm">
+                        <button type="submit" class="bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white font-semibold px-6 py-3 rounded-xl text-sm transition-all shadow-xl shadow-indigo-600/20 whitespace-nowrap">
+                            Join Waitlist
+                        </button>
+                    </form>
+                    <p class="text-xs text-gray-500 mt-2">Free tier forever. No credit card required.</p>
+                </div>
             </div>
-            
-            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-none">
-                Turn Instant AI Text Into <span class="bg-gradient-to-r from-accent via-purple-400 to-pink-500 bg-clip-text text-transparent">Authentic Human Labor</span>
-            </h1>
 
-            <p class="max-w-2xl mx-auto text-base sm:text-xl text-gray-300 font-normal">
-                Integrate with your favorite AI writers to automatically "type out" documents with realistic human keystroke patterns, authentic typos, panic backspaces, and natural pauses over any timeframe you choose.
-            </p>
-
-            <!-- Waitlist Form (High-Conversion) -->
-            <div id="waitlist" class="max-w-xl mx-auto bg-cardBg/90 border border-gray-800 p-4 sm:p-6 rounded-2xl shadow-2xl backdrop-blur-xl">
-                <form class="flex flex-col sm:flex-row gap-3" onsubmit="event.preventDefault(); alert('You are on the priority waitlist!');">
-                    <input type="email" required placeholder="Enter your work email..." class="flex-grow bg-darkBg border border-gray-700 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-accent text-white placeholder-gray-500">
-                    <button type="submit" class="bg-accent hover:bg-accentHover text-white font-semibold px-6 py-3 rounded-xl text-sm transition shadow-lg shadow-accent/30 whitespace-nowrap">Join Waitlist</button>
-                </form>
-                <p class="text-xs text-gray-500 mt-3 text-center sm:text-left">🔒 Limited access beta rolling out this week. No spam ever.</p>
+            <!-- App UI Preview Mockup -->
+            <div class="mt-16 max-w-5xl mx-auto rounded-2xl border border-dark-border bg-dark-surface/50 backdrop-blur-xl p-2 sm:p-4 shadow-2xl">
+                <div class="rounded-xl overflow-hidden border border-dark-border bg-dark flex flex-col md:flex-row">
+                    <div class="p-6 md:w-1/3 border-b md:border-b-0 md:border-r border-dark-border space-y-4">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-indigo-500/20 flex items-center justify-center text-indigo-400 font-bold">SM</div>
+                            <div>
+                                <h4 class="font-semibold text-sm">Sarah Miller</h4>
+                                <p class="text-xs text-gray-400">London, UK (GMT+1)</p>
+                            </div>
+                        </div>
+                        <div class="bg-indigo-500/10 border border-indigo-500/20 p-3 rounded-lg text-xs space-y-1">
+                            <span class="text-indigo-400 font-semibold block"><i class="fa-solid fa-robot"></i> AI Optimal Slot</span>
+                            <p class="text-gray-300">Tomorrow at 2:30 PM your time. Both parties will be awake and free of meetings.</p>
+                        </div>
+                    </div>
+                    <div class="p-6 md:w-2/3 flex flex-col justify-center items-center text-center space-y-4">
+                        <div class="w-12 h-12 rounded-full bg-green-500/20 flex items-center justify-center text-green-400 text-xl">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+                        <h3 class="text-lg font-bold">Smart Link Generated</h3>
+                        <p class="text-sm text-gray-400 max-w-sm">Sarah received a frictionless one-tap booking link configured entirely around your overlapping sleep/work schedules.</p>
+                    </div>
+                </div>
             </div>
         </div>
     </header>
 
-    <!-- Social Proof / Metrics -->
-    <section class="border-y border-gray-800/60 bg-cardBg/30 py-10 px-4">
-        <div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
-            <div>
-                <p class="text-3xl sm:text-4xl font-extrabold text-white">4.8M+</p>
-                <p class="text-xs sm:text-sm text-gray-400 mt-1">Simulated Keystrokes</p>
+    <!-- Market Trends Section (LinkedIn Strategy Focus) -->
+    <section id="trends" class="py-20 border-t border-dark-border bg-dark-surface/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center space-y-4 mb-16">
+                <h2 class="text-xs font-bold uppercase tracking-widest text-indigo-400">Market Trends Analysis</h2>
+                <h3 class="text-3xl font-bold tracking-tight">Why asynchronous communication is failing relationships</h3>
+                <p class="text-gray-400">As highlighted recently by tech analysts, our reliance on endless text threads has created deep relationship friction. Voice is making a massive productivity comeback.</p>
             </div>
-            <div>
-                <p class="text-3xl sm:text-4xl font-extrabold text-accent">100%</p>
-                <p class="text-xs sm:text-sm text-gray-400 mt-1">Edit History Compliance</p>
-            </div>
-            <div>
-                <p class="text-3xl sm:text-4xl font-extrabold text-white">3 Days</p>
-                <p class="text-xs sm:text-sm text-gray-400 mt-1">Max Typing Spacing</p>
-            </div>
-            <div>
-                <p class="text-3xl sm:text-4xl font-extrabold text-purple-400">12k+</p>
-                <p class="text-xs sm:text-sm text-gray-400 mt-1">Active Writers & Devs</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-dark-surface p-6 rounded-2xl border border-dark-border space-y-3">
+                    <div class="w-10 h-10 rounded-lg bg-indigo-500/10 text-indigo-400 flex items-center justify-center font-bold">01</div>
+                    <h4 class="text-lg font-semibold">Text Fatigue</h4>
+                    <p class="text-sm text-gray-400">Over 68% of professionals report feeling exhausted by constant messaging loops that could be resolved in a 5-minute phone call.</p>
+                </div>
+                <div class="bg-dark-surface p-6 rounded-2xl border border-dark-border space-y-3">
+                    <div class="w-10 h-10 rounded-lg bg-purple-500/10 text-purple-400 flex items-center justify-center font-bold">02</div>
+                    <h4 class="text-lg font-semibold">Global Dispersion</h4>
+                    <p class="text-sm text-gray-400">With remote work pushing families and friends across multiple time zones, manual scheduling has become a mathematical nightmare.</p>
+                </div>
+                <div class="bg-dark-surface p-6 rounded-2xl border border-dark-border space-y-3">
+                    <div class="w-10 h-10 rounded-lg bg-pink-500/10 text-pink-400 flex items-center justify-center font-bold">03</div>
+                    <h4 class="text-lg font-semibold">The CRM Gap</h4>
+                    <p class="text-sm text-gray-400">Businesses have powerful CRMs to manage contacts, but personal relationships have been left to memory and fragmented calendar apps.</p>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- Features Section -->
-    <section id="features" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-        <div class="text-center max-w-3xl mx-auto mb-16">
-            <h2 class="text-xs sm:text-sm font-semibold tracking-wider text-accent uppercase">Engineered for Authenticity</h2>
-            <p class="text-3xl sm:text-5xl font-bold mt-2 tracking-tight">Everything you need to bypass detection protocols.</p>
-        </div>
+    <section id="features" class="py-20 border-t border-dark-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center space-y-4 mb-16">
+                <h2 class="text-xs font-bold uppercase tracking-widest text-indigo-400">Engineered for Connection</h2>
+                <h3 class="text-3xl font-bold tracking-tight">Everything you need to maintain deep ties</h3>
+            </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <!-- Feature 1 -->
-            <div class="bg-cardBg border border-gray-800 p-8 rounded-2xl relative group hover:border-accent/50 transition">
-                <div class="w-12 h-12 bg-accent/10 rounded-xl flex items-center justify-center text-accent font-bold text-xl mb-6 group-hover:scale-110 transition">⌨️</div>
-                <h3 class="text-xl font-semibold mb-3">Realistic Key Dynamics</h3>
-                <p class="text-gray-400 text-sm leading-relaxed">Our proprietary engine replicates human typing rhythm, incorporating variable delays between complex bigrams and trigrams.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-dark-surface p-8 rounded-2xl border border-dark-border space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-indigo-600/20 text-indigo-400 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <h4 class="text-xl font-bold">AI Time-Zone Optimizer</h4>
+                    <p class="text-sm text-gray-400">Our engine calculates sleep schedules, local weather, and active hours to tell you the precise minute to dial.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="bg-dark-surface p-8 rounded-2xl border border-dark-border space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-purple-600/20 text-purple-400 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-link"></i>
+                    </div>
+                    <h4 class="text-xl font-bold">Automated Scheduling Links</h4>
+                    <p class="text-sm text-gray-400">Send a smart link to loved ones or important contacts. They pick a slot that fits both your busy calendars effortlessly. <span class="text-xs text-purple-400 font-semibold block mt-1">(Premium Tier)</span></p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="bg-dark-surface p-8 rounded-2xl border border-dark-border space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-pink-600/20 text-pink-400 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-users-rectangle"></i>
+                    </div>
+                    <h4 class="text-xl font-bold">Family Group Digests</h4>
+                    <p class="text-sm text-gray-400">Consolidate updates, call histories, and milestone reminders across your family network into a clean weekly briefing. <span class="text-xs text-pink-400 font-semibold block mt-1">(Premium Tier)</span></p>
+                </div>
             </div>
-            <!-- Feature 2 -->
-            <div class="bg-cardBg border border-gray-800 p-8 rounded-2xl relative group hover:border-accent/50 transition">
-                <div class="w-12 h-12 bg-purple-500/10 rounded-xl flex items-center justify-center text-purple-400 font-bold text-xl mb-6 group-hover:scale-110 transition">🔄</div>
-                <h3 class="text-xl font-semibold mb-3">Organic Edit History</h3>
-                <p class="text-gray-400 text-sm leading-relaxed">Generates a verifiable version history log. Watch your documents type out live with authentic typos, backspaces, and mid-sentence rewrites.</p>
+        </div>
+    </section>
+
+    <!-- Pricing / Freemium Tier Breakdown -->
+    <section id="pricing" class="py-20 border-t border-dark-border bg-dark-surface/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center space-y-4 mb-16">
+                <h2 class="text-xs font-bold uppercase tracking-widest text-indigo-400">Simple Pricing</h2>
+                <h3 class="text-3xl font-bold tracking-tight">Free for individuals. Powerful for power connectors.</h3>
             </div>
-            <!-- Feature 3 -->
-            <div class="bg-cardBg border border-gray-800 p-8 rounded-2xl relative group hover:border-accent/50 transition">
-                <div class="w-12 h-12 bg-pink-500/10 rounded-xl flex items-center justify-center text-pink-400 font-bold text-xl mb-6 group-hover:scale-110 transition">⏳</div>
-                <h3 class="text-xl font-semibold mb-3">Time-Staggered Spans</h3>
-                <p class="text-gray-400 text-sm leading-relaxed">Set your document to type out seamlessly over a span of minutes, hours, or even days to match genuine human output velocity.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <!-- Free Tier -->
+                <div class="bg-dark-surface p-8 rounded-2xl border border-dark-border flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <span class="text-xs font-bold uppercase tracking-wider text-gray-400 bg-dark px-3 py-1 rounded-full border border-dark-border">Starter</span>
+                        <h4 class="text-3xl font-extrabold">$0 <span class="text-sm font-normal text-gray-400">/ forever</span></h4>
+                        <p class="text-sm text-gray-400">Perfect for managing basic personal contacts and smart time zone lookups.</p>
+                        <ul class="space-y-3 text-sm text-gray-300">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> Up to 25 contacts</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> Basic AI call-time suggestions</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> Standard time zone converter</li>
+                        </ul>
+                    </div>
+                    <a href="#waitlist" class="w-full bg-dark border border-dark-border hover:border-indigo-500 text-center py-3 rounded-xl text-sm font-semibold transition-all">Get Started Free</a>
+                </div>
+
+                <!-- Premium Tier -->
+                <div class="bg-gradient-to-b from-indigo-950/40 to-dark-surface p-8 rounded-2xl border border-indigo-500/50 flex flex-col justify-between space-y-6 relative shadow-2xl shadow-indigo-600/10">
+                    <div class="absolute -top-3 right-6 bg-gradient-to-r from-indigo-500 to-purple-500 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Most Popular</div>
+                    <div class="space-y-4">
+                        <span class="text-xs font-bold uppercase tracking-wider text-indigo-400 bg-indigo-500/10 px-3 py-1 rounded-full border border-indigo-500/20">Pro Connector</span>
+                        <h4 class="text-3xl font-extrabold">$9 <span class="text-sm font-normal text-gray-400">/ month</span></h4>
+                        <p class="text-sm text-gray-400">For those managing distributed families and international networks.</p>
+                        <ul class="space-y-3 text-sm text-gray-300">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> Unlimited contacts</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> Automated scheduling links</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> Family group digests</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> Priority AI optimization</li>
+                        </ul>
+                    </div>
+                    <a href="#waitlist" class="w-full bg-indigo-600 hover:bg-indigo-500 text-center text-white py-3 rounded-xl text-sm font-semibold transition-all shadow-lg shadow-indigo-600/30">Claim Limited Offer</a>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="border-t border-gray-800 py-12 px-4 text-center text-sm text-gray-500">
-        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
-            <div class="flex items-center space-x-2">
-                <div class="w-6 h-6 rounded bg-accent flex items-center justify-center font-bold text-white text-xs">G</div>
-                <span class="font-bold text-gray-300">GhostType.ai</span>
+    <footer class="border-t border-dark-border py-12 text-center text-xs text-gray-500">
+        <div class="max-w-7xl mx-auto px-4 space-y-4">
+            <div class="flex items-center justify-center gap-2">
+                <div class="w-6 h-6 rounded-lg bg-indigo-500 flex items-center justify-center text-white text-xs font-bold">A</div>
+                <span class="font-bold text-gray-300">AuraCall</span>
             </div>
-            <p>&copy; 2024 GhostType Inc. All rights reserved. Built for professional productivity.</p>
-            <div class="flex space-x-4">
-                <a href="#" class="hover:text-gray-300">Privacy</a>
-                <a href="#" class="hover:text-gray-300">Terms</a>
-            </div>
+            <p>&copy; 2024 AuraCall Technologies, Inc. All rights reserved. Redefining human connection.</p>
         </div>
     </footer>
 
-    <!-- Basic Countdown Script -->
     <script>
-        // Simple mock countdown timer
-        let time = 2 * 24 * 3600 + 14 * 3600 + 32 * 60 + 45;
-        const countdownEl = document.getElementById('countdown');
-        setInterval(() => {
-            if(time > 0) time--;
-            let d = Math.floor(time / (3600*24));
-            let h = Math.floor((time % (3600*24)) / 3600);
-            let m = Math.floor((time % 3600) / 60);
-            let s = time % 60;
-            countdownEl.innerText = `${String(d).padStart(2,'0')}d : ${String(h).padStart(2,'0')}h : ${String(m).padStart(2,'0')}m : ${String(s).padStart(2,'0')}s`;
-        }, 1000);
+        // Simple countdown logic for the banner
+        function updateCountdown() {
+            const countdownEl = document.getElementById('countdown');
+            // Hardcoded mock countdown logic
+            let time = "02d : 14h : 32m : 45s";
+            countdownEl.innerText = time;
+        }
+        setInterval(updateCountdown, 1000);
     </script>
 </body>
 </html>
