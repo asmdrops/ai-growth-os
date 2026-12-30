@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AuraCall - AI-Powered Relationship Management & Smart Scheduling</title>
+    <title>LocalAI Pro | Master Offline Intelligence</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -12,234 +12,162 @@
                 extend: {
                     colors: {
                         dark: {
-                            DEFAULT: '#0b0f19',
-                            surface: '#111827',
-                            border: '#1f2937'
+                            900: '#0a0f1d',
+                            800: '#111827',
+                            700: '#1f293d',
                         }
                     }
                 }
             }
         }
     </script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
 </head>
-<body class="bg-dark text-gray-100 antialiased selection:bg-indigo-500 selection:text-white overflow-x-hidden">
+<body class="bg-dark-900 text-gray-100 antialiased selection:bg-indigo-500 selection:text-white">
 
-    <!-- Limited Time Offer Banner -->
-    <div class="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white text-xs sm:text-sm font-medium py-2.5 px-4 text-center sticky top-0 z-50 shadow-md flex items-center justify-center gap-2 flex-wrap">
-        <span class="bg-black/30 px-2 py-0.5 rounded text-xs uppercase tracking-wider font-bold">Limited Time</span>
-        <span>Founders Tier Lifetime 30% Off ends in:</span>
-        <div id="countdown" class="font-mono font-bold bg-white/20 px-2 py-0.5 rounded">02d : 14h : 32m : 45s</div>
+    <!-- Top Banner: Limited Time Urgency -->
+    <div class="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white text-xs sm:text-sm font-medium py-2.5 px-4 text-center">
+        ⏳ <span class="font-bold underline">Launch Special:</span> Lock in Early-Bird Access & Free Implementation Templates before the timer runs out! 
+        <span id="countdown" class="font-mono bg-black/30 px-2 py-0.5 rounded ml-2">02h 45m 12s</span>
     </div>
 
     <!-- Navigation -->
-    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between border-b border-dark-border">
-        <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-500 to-purple-500 flex items-center justify-center shadow-lg shadow-indigo-500/20">
-                <i class="fa-solid fa-phone-volume text-white text-lg"></i>
+    <nav class="sticky top-0 z-50 backdrop-blur-md bg-dark-900/80 border-b border-dark-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="w-9 h-9 rounded-lg bg-indigo-600 flex items-center justify-center font-bold text-xl shadow-lg shadow-indigo-500/30">L</div>
+                <span class="font-bold text-lg sm:text-xl tracking-tight">LocalAI<span class="text-indigo-400">.pro</span></span>
             </div>
-            <span class="text-xl font-bold tracking-tight bg-gradient-to-r from-white to-gray-400 bg-clip-text text-transparent">AuraCall</span>
-        </div>
-        <div class="hidden md:flex items-center gap-8 text-sm text-gray-400">
-            <a href="#features" class="hover:text-white transition-colors">Features</a>
-            <a href="#trends" class="hover:text-white transition-colors">The Shift</a>
-            <a href="#pricing" class="hover:text-white transition-colors">Pricing</a>
-        </div>
-        <div>
-            <a href="#waitlist" class="bg-indigo-600 hover:bg-indigo-500 text-white px-4 py-2 rounded-lg text-sm font-semibold transition-all shadow-lg shadow-indigo-600/30">Get Early Access</a>
+            <div class="hidden md:flex items-center space-x-8 text-sm text-gray-300">
+                <a href="#trend" class="hover:text-white transition">The Shift</a>
+                <a href="#features" class="hover:text-white transition">Resource Kit</a>
+                <a href="#newsletter" class="hover:text-white transition">Newsletter</a>
+            </div>
+            <div>
+                <a href="#waitlist" class="bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold px-4 py-2 rounded-lg shadow-md shadow-indigo-600/20 transition">Get Free Access</a>
+            </div>
         </div>
     </nav>
 
-    <!-- Hero Section with Required Image -->
-    <header class="relative pt-12 pb-24 lg:pt-20 lg:pb-32 overflow-hidden">
+    <!-- Hero Section -->
+    <header class="relative overflow-hidden py-16 sm:py-24 lg:py-32">
         <!-- Background Image with Overlay -->
-        <div class="absolute inset-0 z-0 opacity-15 mix-blend-luminosity">
-            <img src="https://source.unsplash.com/1600x900/?A,tech" alt="AuraCall Tech Background" class="w-full h-full object-cover">
+        <div class="absolute inset-0 z-0 opacity-20 mix-blend-luminosity">
+            <img src="https://source.unsplash.com/1600x900/?A,tech" alt="Background Tech" class="w-full h-full object-cover">
         </div>
-        <div class="absolute inset-0 bg-gradient-to-b from-dark via-dark/95 to-dark z-0"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-dark-900/40 via-dark-900/80 to-dark-900 z-0"></div>
 
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="text-center max-w-3xl mx-auto space-y-6">
-                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs sm:text-sm font-medium">
-                    <i class="fa-solid fa-sparkles"></i> Featured in The Verge: Redefining phone calls
-                </div>
-                <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-tight">
-                    Never miss a meaningful call across <span class="bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">time zones</span> again.
-                </h1>
-                <p class="text-lg sm:text-xl text-gray-400">
-                    The freemium productivity CRM for your personal life. AuraCall uses AI to suggest optimal call times, automate scheduling, and keep your inner circle close.
-                </p>
-
-                <!-- Waitlist Form -->
-                <div id="waitlist" class="pt-4 max-w-md mx-auto">
-                    <form class="flex flex-col sm:flex-row gap-3">
-                        <input type="email" placeholder="Enter your work or personal email..." required class="flex-grow bg-dark-surface border border-dark-border text-white px-4 py-3 rounded-xl focus:outline-none focus:border-indigo-500 text-sm">
-                        <button type="submit" class="bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white font-semibold px-6 py-3 rounded-xl text-sm transition-all shadow-xl shadow-indigo-600/20 whitespace-nowrap">
-                            Join Waitlist
-                        </button>
-                    </form>
-                    <p class="text-xs text-gray-500 mt-2">Free tier forever. No credit card required.</p>
-                </div>
+        <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="inline-flex items-center gap-2 bg-indigo-500/10 border border-indigo-500/30 rounded-full px-4 py-1.5 text-xs sm:text-sm text-indigo-300 mb-6">
+                <span class="flex h-2 w-2 rounded-full bg-indigo-400 animate-pulse"></span>
+                The Era of Offline Enterprise Productivity
             </div>
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight sm:leading-none mb-6">
+                Build 100% Offline AI Workflows. <br class="hidden sm:inline">
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400">Zero Internet Dependency. Total Privacy.</span>
+            </h1>
+            <p class="max-w-2xl mx-auto text-base sm:text-lg text-gray-300 mb-10">
+                Master local offline models like Gemma for blazing-fast automation, sensitive data handling, and elite professional workflows without cloud bottlenecks.
+            </p>
 
-            <!-- App UI Preview Mockup -->
-            <div class="mt-16 max-w-5xl mx-auto rounded-2xl border border-dark-border bg-dark-surface/50 backdrop-blur-xl p-2 sm:p-4 shadow-2xl">
-                <div class="rounded-xl overflow-hidden border border-dark-border bg-dark flex flex-col md:flex-row">
-                    <div class="p-6 md:w-1/3 border-b md:border-b-0 md:border-r border-dark-border space-y-4">
-                        <div class="flex items-center gap-3">
-                            <div class="w-10 h-10 rounded-full bg-indigo-500/20 flex items-center justify-center text-indigo-400 font-bold">SM</div>
-                            <div>
-                                <h4 class="font-semibold text-sm">Sarah Miller</h4>
-                                <p class="text-xs text-gray-400">London, UK (GMT+1)</p>
-                            </div>
-                        </div>
-                        <div class="bg-indigo-500/10 border border-indigo-500/20 p-3 rounded-lg text-xs space-y-1">
-                            <span class="text-indigo-400 font-semibold block"><i class="fa-solid fa-robot"></i> AI Optimal Slot</span>
-                            <p class="text-gray-300">Tomorrow at 2:30 PM your time. Both parties will be awake and free of meetings.</p>
-                        </div>
-                    </div>
-                    <div class="p-6 md:w-2/3 flex flex-col justify-center items-center text-center space-y-4">
-                        <div class="w-12 h-12 rounded-full bg-green-500/20 flex items-center justify-center text-green-400 text-xl">
-                            <i class="fa-solid fa-check"></i>
-                        </div>
-                        <h3 class="text-lg font-bold">Smart Link Generated</h3>
-                        <p class="text-sm text-gray-400 max-w-sm">Sarah received a frictionless one-tap booking link configured entirely around your overlapping sleep/work schedules.</p>
-                    </div>
-                </div>
+            <!-- Waitlist Form inside Hero -->
+            <div id="waitlist" class="max-w-xl mx-auto bg-dark-800/90 border border-dark-700 p-4 sm:p-6 rounded-2xl shadow-2xl backdrop-blur-xl">
+                <form class="flex flex-col sm:flex-row gap-3">
+                    <input type="email" placeholder="Enter your work email..." required class="flex-1 bg-dark-900 border border-dark-700 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-indigo-500">
+                    <button type="submit" class="bg-indigo-600 hover:bg-indigo-500 text-white font-semibold px-6 py-3 rounded-xl text-sm transition shadow-lg shadow-indigo-600/30">Join Waitlist</button>
+                </form>
+                <p class="text-xs text-gray-400 mt-3">🔒 No spam. Instant access to our bi-weekly deep-dive implementation blueprints.</p>
             </div>
         </div>
     </header>
 
-    <!-- Market Trends Section (LinkedIn Strategy Focus) -->
-    <section id="trends" class="py-20 border-t border-dark-border bg-dark-surface/30">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-3xl mx-auto text-center space-y-4 mb-16">
-                <h2 class="text-xs font-bold uppercase tracking-widest text-indigo-400">Market Trends Analysis</h2>
-                <h3 class="text-3xl font-bold tracking-tight">Why asynchronous communication is failing relationships</h3>
-                <p class="text-gray-400">As highlighted recently by tech analysts, our reliance on endless text threads has created deep relationship friction. Voice is making a massive productivity comeback.</p>
+    <!-- Market Trend Section (Addressing Trend Strategy) -->
+    <section id="trend" class="py-16 bg-dark-800/50 border-y border-dark-700/50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="text-xs font-semibold uppercase tracking-widest text-indigo-400 mb-3 block">Market Intelligence Brief</span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-white mb-6">The Industry is Pivoting Offline</h2>
+            <blockquote class="text-gray-300 text-base sm:text-lg italic bg-dark-800 border-l-4 border-indigo-500 p-6 rounded-r-xl shadow-lg mb-6">
+                "Google could soon let you chat with Gemini even when your phone is offline - Android Authority"
+            </blockquote>
+            <p class="text-gray-400 text-sm sm:text-base leading-relaxed">
+                The shift from cloud-reliant infrastructure to on-device models is accelerating. Professionals who master local execution pipelines today will dominate secure data processing, fast execution, and zero-latency automations tomorrow.
+            </p>
+        </div>
+    </section>
+
+    <!-- Features / What You Get Section -->
+    <section id="features" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <h2 class="text-3xl font-bold tracking-tight text-white mb-4">What's Inside The Resource Newsletter</h2>
+            <p class="text-gray-400">Everything you need to configure, run, and scale open-weights local models for maximum professional output.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-dark-800 border border-dark-700 p-8 rounded-2xl shadow-xl flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-500/30 flex items-center justify-center text-2xl mb-6">⚡</div>
+                    <h3 class="text-xl font-semibold text-white mb-3">Step-by-Step Setup Guides</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Learn exact hardware requirements, quantizations (Q4, Q8), and execution runtimes like Ollama and Llama.cpp to run Gemma smoothly.</p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-dark-700 text-xs text-indigo-400 font-medium">⚡ Zero Cloud Lag</div>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div class="bg-dark-surface p-6 rounded-2xl border border-dark-border space-y-3">
-                    <div class="w-10 h-10 rounded-lg bg-indigo-500/10 text-indigo-400 flex items-center justify-center font-bold">01</div>
-                    <h4 class="text-lg font-semibold">Text Fatigue</h4>
-                    <p class="text-sm text-gray-400">Over 68% of professionals report feeling exhausted by constant messaging loops that could be resolved in a 5-minute phone call.</p>
+            <div class="bg-dark-800 border border-dark-700 p-8 rounded-2xl shadow-xl flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-purple-500/10 border border-purple-500/30 flex items-center justify-center text-2xl mb-6">🛡️</div>
+                    <h3 class="text-xl font-semibold text-white mb-3">Air-Gapped Data Privacy</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Process sensitive client logs, proprietary codebase information, and corporate documentation entirely offline without data leakage risks.</p>
                 </div>
-                <div class="bg-dark-surface p-6 rounded-2xl border border-dark-border space-y-3">
-                    <div class="w-10 h-10 rounded-lg bg-purple-500/10 text-purple-400 flex items-center justify-center font-bold">02</div>
-                    <h4 class="text-lg font-semibold">Global Dispersion</h4>
-                    <p class="text-sm text-gray-400">With remote work pushing families and friends across multiple time zones, manual scheduling has become a mathematical nightmare.</p>
+                <div class="mt-6 pt-4 border-t border-dark-700 text-xs text-purple-400 font-medium">🔒 100% Private & Secure</div>
+            </div>
+
+            <div class="bg-dark-800 border border-dark-700 p-8 rounded-2xl shadow-xl flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-pink-500/10 border border-pink-500/30 flex items-center justify-center text-2xl mb-6">⚙️</div>
+                    <h3 class="text-xl font-semibold text-white mb-3">Production Workflows</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Integrate local LLMs directly into IDEs, local vector databases (Chroma/FAISS), and automated desktop scripts for unmatched personal leverage.</p>
                 </div>
-                <div class="bg-dark-surface p-6 rounded-2xl border border-dark-border space-y-3">
-                    <div class="w-10 h-10 rounded-lg bg-pink-500/10 text-pink-400 flex items-center justify-center font-bold">03</div>
-                    <h4 class="text-lg font-semibold">The CRM Gap</h4>
-                    <p class="text-sm text-gray-400">Businesses have powerful CRMs to manage contacts, but personal relationships have been left to memory and fragmented calendar apps.</p>
-                </div>
+                <div class="mt-6 pt-4 border-t border-dark-700 text-xs text-pink-400 font-medium">📈 Maximum Productivity</div>
             </div>
         </div>
     </section>
 
-    <!-- Features Section -->
-    <section id="features" class="py-20 border-t border-dark-border">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-3xl mx-auto text-center space-y-4 mb-16">
-                <h2 class="text-xs font-bold uppercase tracking-widest text-indigo-400">Engineered for Connection</h2>
-                <h3 class="text-3xl font-bold tracking-tight">Everything you need to maintain deep ties</h3>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Feature 1 -->
-                <div class="bg-dark-surface p-8 rounded-2xl border border-dark-border space-y-4">
-                    <div class="w-12 h-12 rounded-xl bg-indigo-600/20 text-indigo-400 flex items-center justify-center text-xl">
-                        <i class="fa-solid fa-clock"></i>
-                    </div>
-                    <h4 class="text-xl font-bold">AI Time-Zone Optimizer</h4>
-                    <p class="text-sm text-gray-400">Our engine calculates sleep schedules, local weather, and active hours to tell you the precise minute to dial.</p>
-                </div>
-                <!-- Feature 2 -->
-                <div class="bg-dark-surface p-8 rounded-2xl border border-dark-border space-y-4">
-                    <div class="w-12 h-12 rounded-xl bg-purple-600/20 text-purple-400 flex items-center justify-center text-xl">
-                        <i class="fa-solid fa-link"></i>
-                    </div>
-                    <h4 class="text-xl font-bold">Automated Scheduling Links</h4>
-                    <p class="text-sm text-gray-400">Send a smart link to loved ones or important contacts. They pick a slot that fits both your busy calendars effortlessly. <span class="text-xs text-purple-400 font-semibold block mt-1">(Premium Tier)</span></p>
-                </div>
-                <!-- Feature 3 -->
-                <div class="bg-dark-surface p-8 rounded-2xl border border-dark-border space-y-4">
-                    <div class="w-12 h-12 rounded-xl bg-pink-600/20 text-pink-400 flex items-center justify-center text-xl">
-                        <i class="fa-solid fa-users-rectangle"></i>
-                    </div>
-                    <h4 class="text-xl font-bold">Family Group Digests</h4>
-                    <p class="text-sm text-gray-400">Consolidate updates, call histories, and milestone reminders across your family network into a clean weekly briefing. <span class="text-xs text-pink-400 font-semibold block mt-1">(Premium Tier)</span></p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Pricing / Freemium Tier Breakdown -->
-    <section id="pricing" class="py-20 border-t border-dark-border bg-dark-surface/30">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-3xl mx-auto text-center space-y-4 mb-16">
-                <h2 class="text-xs font-bold uppercase tracking-widest text-indigo-400">Simple Pricing</h2>
-                <h3 class="text-3xl font-bold tracking-tight">Free for individuals. Powerful for power connectors.</h3>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-                <!-- Free Tier -->
-                <div class="bg-dark-surface p-8 rounded-2xl border border-dark-border flex flex-col justify-between space-y-6">
-                    <div class="space-y-4">
-                        <span class="text-xs font-bold uppercase tracking-wider text-gray-400 bg-dark px-3 py-1 rounded-full border border-dark-border">Starter</span>
-                        <h4 class="text-3xl font-extrabold">$0 <span class="text-sm font-normal text-gray-400">/ forever</span></h4>
-                        <p class="text-sm text-gray-400">Perfect for managing basic personal contacts and smart time zone lookups.</p>
-                        <ul class="space-y-3 text-sm text-gray-300">
-                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> Up to 25 contacts</li>
-                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> Basic AI call-time suggestions</li>
-                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> Standard time zone converter</li>
-                        </ul>
-                    </div>
-                    <a href="#waitlist" class="w-full bg-dark border border-dark-border hover:border-indigo-500 text-center py-3 rounded-xl text-sm font-semibold transition-all">Get Started Free</a>
-                </div>
-
-                <!-- Premium Tier -->
-                <div class="bg-gradient-to-b from-indigo-950/40 to-dark-surface p-8 rounded-2xl border border-indigo-500/50 flex flex-col justify-between space-y-6 relative shadow-2xl shadow-indigo-600/10">
-                    <div class="absolute -top-3 right-6 bg-gradient-to-r from-indigo-500 to-purple-500 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Most Popular</div>
-                    <div class="space-y-4">
-                        <span class="text-xs font-bold uppercase tracking-wider text-indigo-400 bg-indigo-500/10 px-3 py-1 rounded-full border border-indigo-500/20">Pro Connector</span>
-                        <h4 class="text-3xl font-extrabold">$9 <span class="text-sm font-normal text-gray-400">/ month</span></h4>
-                        <p class="text-sm text-gray-400">For those managing distributed families and international networks.</p>
-                        <ul class="space-y-3 text-sm text-gray-300">
-                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> Unlimited contacts</li>
-                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> Automated scheduling links</li>
-                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> Family group digests</li>
-                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> Priority AI optimization</li>
-                        </ul>
-                    </div>
-                    <a href="#waitlist" class="w-full bg-indigo-600 hover:bg-indigo-500 text-center text-white py-3 rounded-xl text-sm font-semibold transition-all shadow-lg shadow-indigo-600/30">Claim Limited Offer</a>
-                </div>
-            </div>
+    <!-- Bottom CTA / Newsletter Opt-in -->
+    <section id="newsletter" class="py-20 bg-gradient-to-b from-dark-900 to-dark-800 border-t border-dark-700">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">Secure Your Edge in Local AI</h2>
+            <p class="text-gray-300 max-w-xl mx-auto mb-8">Join thousands of software engineers, founders, and technical professionals transitioning to private, high-speed local inference.</p>
+            
+            <form class="max-w-md mx-auto flex flex-col sm:flex-row gap-3">
+                <input type="email" placeholder="Enter your best email..." required class="flex-1 bg-dark-900 border border-dark-700 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-indigo-500">
+                <button type="submit" class="bg-indigo-600 hover:bg-indigo-500 text-white font-semibold px-6 py-3 rounded-xl text-sm transition shadow-lg shadow-indigo-600/30">Get Access Now</button>
+            </form>
+            <p class="text-xs text-gray-500 mt-4">Unsubscribe at any time with a single click.</p>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="border-t border-dark-border py-12 text-center text-xs text-gray-500">
-        <div class="max-w-7xl mx-auto px-4 space-y-4">
-            <div class="flex items-center justify-center gap-2">
-                <div class="w-6 h-6 rounded-lg bg-indigo-500 flex items-center justify-center text-white text-xs font-bold">A</div>
-                <span class="font-bold text-gray-300">AuraCall</span>
-            </div>
-            <p>&copy; 2024 AuraCall Technologies, Inc. All rights reserved. Redefining human connection.</p>
-        </div>
+    <footer class="bg-dark-900 border-t border-dark-800 py-8 text-center text-xs text-gray-500">
+        <p>&copy; <span id="year"></span> LocalAI.pro. All rights reserved. Built for technical professionals.</p>
     </footer>
 
+    <!-- Simple Countdown Script -->
     <script>
-        // Simple countdown logic for the banner
-        function updateCountdown() {
-            const countdownEl = document.getElementById('countdown');
-            // Hardcoded mock countdown logic
-            let time = "02d : 14h : 32m : 45s";
-            countdownEl.innerText = time;
-        }
-        setInterval(updateCountdown, 1000);
+        document.getElementById('year').textContent = new Date().getFullYear();
+        
+        let time = 2 * 3600 + 45 * 60 + 12;
+        const countdownEl = document.getElementById('countdown');
+        
+        setInterval(() => {
+            if(time > 0) time--;
+            let h = Math.floor(time / 3600);
+            let m = Math.floor((time % 3600) / 60);
+            let s = time % 60;
+            countdownEl.textContent = `${String(h).padStart(2, '0')}h ${String(m).padStart(2, '0')}m ${String(s).padStart(2, '0')}s`;
+        }, 1000);
     </script>
 </body>
 </html>
