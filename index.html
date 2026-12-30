@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LocalAI Pro | Master Offline Intelligence</title>
+    <title>StegaShield | Enterprise Steganographic Malware Scanner</title>
+    <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -12,9 +13,9 @@
                 extend: {
                     colors: {
                         dark: {
-                            900: '#0a0f1d',
-                            800: '#111827',
-                            700: '#1f293d',
+                            DEFAULT: '#0b0f19',
+                            surface: '#111827',
+                            border: '#1f2937'
                         }
                     }
                 }
@@ -22,152 +23,170 @@
         }
     </script>
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
-        body { font-family: 'Inter', sans-serif; }
+        @keyframes pulse-slow {
+            0%, 100% { opacity: 0.2; }
+            50% { opacity: 0.4; }
+        }
+        .bg-glow {
+            animation: pulse-slow 6s infinite ease-in-out;
+        }
     </style>
 </head>
-<body class="bg-dark-900 text-gray-100 antialiased selection:bg-indigo-500 selection:text-white">
+<body class="bg-dark text-gray-100 font-sans antialiased selection:bg-cyan-500 selection:text-dark overflow-x-hidden">
 
-    <!-- Top Banner: Limited Time Urgency -->
-    <div class="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white text-xs sm:text-sm font-medium py-2.5 px-4 text-center">
-        ⏳ <span class="font-bold underline">Launch Special:</span> Lock in Early-Bird Access & Free Implementation Templates before the timer runs out! 
-        <span id="countdown" class="font-mono bg-black/30 px-2 py-0.5 rounded ml-2">02h 45m 12s</span>
+    <!-- Announcement Bar -->
+    <div class="bg-gradient-to-r from-cyan-600 to-blue-600 text-white text-xs sm:text-sm font-medium py-2 px-4 text-center">
+        🔥 <span class="underline">Market Alert</span>: iPhone attack vectors found on 2,000+ enterprise & banking sites. Secure your assets today.
     </div>
 
     <!-- Navigation -->
-    <nav class="sticky top-0 z-50 backdrop-blur-md bg-dark-900/80 border-b border-dark-700">
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-dark/85 border-b border-dark-border">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-            <div class="flex items-center space-x-3">
-                <div class="w-9 h-9 rounded-lg bg-indigo-600 flex items-center justify-center font-bold text-xl shadow-lg shadow-indigo-500/30">L</div>
-                <span class="font-bold text-lg sm:text-xl tracking-tight">LocalAI<span class="text-indigo-400">.pro</span></span>
+            <div class="flex items-center space-x-2">
+                <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-cyan-500 to-blue-600 flex items-center justify-center font-bold text-lg text-white">S</div>
+                <span class="text-xl font-bold tracking-tight bg-gradient-to-r from-white to-gray-400 bg-clip-text text-transparent">StegaShield</span>
             </div>
-            <div class="hidden md:flex items-center space-x-8 text-sm text-gray-300">
-                <a href="#trend" class="hover:text-white transition">The Shift</a>
-                <a href="#features" class="hover:text-white transition">Resource Kit</a>
-                <a href="#newsletter" class="hover:text-white transition">Newsletter</a>
-            </div>
+            <nav class="hidden md:flex items-center space-x-8 text-sm text-gray-400">
+                <a href="#features" class="hover:text-cyan-400 transition">Features</a>
+                <a href="#threats" class="hover:text-cyan-400 transition">The Threat</a>
+                <a href="#pricing" class="hover:text-cyan-400 transition">Pricing</a>
+            </nav>
             <div>
-                <a href="#waitlist" class="bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold px-4 py-2 rounded-lg shadow-md shadow-indigo-600/20 transition">Get Free Access</a>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <header class="relative overflow-hidden py-16 sm:py-24 lg:py-32">
-        <!-- Background Image with Overlay -->
-        <div class="absolute inset-0 z-0 opacity-20 mix-blend-luminosity">
-            <img src="https://source.unsplash.com/1600x900/?A,tech" alt="Background Tech" class="w-full h-full object-cover">
-        </div>
-        <div class="absolute inset-0 bg-gradient-to-b from-dark-900/40 via-dark-900/80 to-dark-900 z-0"></div>
-
-        <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <div class="inline-flex items-center gap-2 bg-indigo-500/10 border border-indigo-500/30 rounded-full px-4 py-1.5 text-xs sm:text-sm text-indigo-300 mb-6">
-                <span class="flex h-2 w-2 rounded-full bg-indigo-400 animate-pulse"></span>
-                The Era of Offline Enterprise Productivity
-            </div>
-            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight sm:leading-none mb-6">
-                Build 100% Offline AI Workflows. <br class="hidden sm:inline">
-                <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400">Zero Internet Dependency. Total Privacy.</span>
-            </h1>
-            <p class="max-w-2xl mx-auto text-base sm:text-lg text-gray-300 mb-10">
-                Master local offline models like Gemma for blazing-fast automation, sensitive data handling, and elite professional workflows without cloud bottlenecks.
-            </p>
-
-            <!-- Waitlist Form inside Hero -->
-            <div id="waitlist" class="max-w-xl mx-auto bg-dark-800/90 border border-dark-700 p-4 sm:p-6 rounded-2xl shadow-2xl backdrop-blur-xl">
-                <form class="flex flex-col sm:flex-row gap-3">
-                    <input type="email" placeholder="Enter your work email..." required class="flex-1 bg-dark-900 border border-dark-700 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-indigo-500">
-                    <button type="submit" class="bg-indigo-600 hover:bg-indigo-500 text-white font-semibold px-6 py-3 rounded-xl text-sm transition shadow-lg shadow-indigo-600/30">Join Waitlist</button>
-                </form>
-                <p class="text-xs text-gray-400 mt-3">🔒 No spam. Instant access to our bi-weekly deep-dive implementation blueprints.</p>
+                <a href="#waitlist" class="inline-flex items-center justify-center px-4 py-2 text-xs sm:text-sm font-semibold text-dark bg-cyan-400 hover:bg-cyan-300 transition rounded-lg shadow-lg shadow-cyan-500/20">
+                    Secure Early Access
+                </a>
             </div>
         </div>
     </header>
 
-    <!-- Market Trend Section (Addressing Trend Strategy) -->
-    <section id="trend" class="py-16 bg-dark-800/50 border-y border-dark-700/50">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <span class="text-xs font-semibold uppercase tracking-widest text-indigo-400 mb-3 block">Market Intelligence Brief</span>
-            <h2 class="text-2xl sm:text-3xl font-bold text-white mb-6">The Industry is Pivoting Offline</h2>
-            <blockquote class="text-gray-300 text-base sm:text-lg italic bg-dark-800 border-l-4 border-indigo-500 p-6 rounded-r-xl shadow-lg mb-6">
-                "Google could soon let you chat with Gemini even when your phone is offline - Android Authority"
-            </blockquote>
-            <p class="text-gray-400 text-sm sm:text-base leading-relaxed">
-                The shift from cloud-reliant infrastructure to on-device models is accelerating. Professionals who master local execution pipelines today will dominate secure data processing, fast execution, and zero-latency automations tomorrow.
-            </p>
-        </div>
-    </section>
-
-    <!-- Features / What You Get Section -->
-    <section id="features" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center max-w-3xl mx-auto mb-16">
-            <h2 class="text-3xl font-bold tracking-tight text-white mb-4">What's Inside The Resource Newsletter</h2>
-            <p class="text-gray-400">Everything you need to configure, run, and scale open-weights local models for maximum professional output.</p>
+    <!-- Hero Section -->
+    <section class="relative min-h-[90vh] flex items-center justify-center overflow-hidden py-16 sm:py-24">
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://source.unsplash.com/1600x900/?A,tech" alt="Background Tech" class="w-full h-full object-cover opacity-20 filter grayscale">
+            <div class="absolute inset-0 bg-gradient-to-b from-dark/60 via-dark/90 to-dark"></div>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div class="bg-dark-800 border border-dark-700 p-8 rounded-2xl shadow-xl flex flex-col justify-between">
-                <div>
-                    <div class="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-500/30 flex items-center justify-center text-2xl mb-6">⚡</div>
-                    <h3 class="text-xl font-semibold text-white mb-3">Step-by-Step Setup Guides</h3>
-                    <p class="text-gray-400 text-sm leading-relaxed">Learn exact hardware requirements, quantizations (Q4, Q8), and execution runtimes like Ollama and Llama.cpp to run Gemma smoothly.</p>
-                </div>
-                <div class="mt-6 pt-4 border-t border-dark-700 text-xs text-indigo-400 font-medium">⚡ Zero Cloud Lag</div>
-            </div>
+        <!-- Glow Effect -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] sm:w-[600px] h-[300px] sm:h-[600px] bg-cyan-500/20 rounded-full blur-3xl bg-glow pointer-events-none"></div>
 
-            <div class="bg-dark-800 border border-dark-700 p-8 rounded-2xl shadow-xl flex flex-col justify-between">
-                <div>
-                    <div class="w-12 h-12 rounded-xl bg-purple-500/10 border border-purple-500/30 flex items-center justify-center text-2xl mb-6">🛡️</div>
-                    <h3 class="text-xl font-semibold text-white mb-3">Air-Gapped Data Privacy</h3>
-                    <p class="text-gray-400 text-sm leading-relaxed">Process sensitive client logs, proprietary codebase information, and corporate documentation entirely offline without data leakage risks.</p>
-                </div>
-                <div class="mt-6 pt-4 border-t border-dark-700 text-xs text-purple-400 font-medium">🔒 100% Private & Secure</div>
+        <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-cyan-950/80 border border-cyan-800 text-cyan-400 text-xs sm:text-sm mb-6">
+                <span class="w-2 h-2 rounded-full bg-cyan-400 animate-ping"></span>
+                <span>Zero-Day Steganography Defense Engine</span>
             </div>
-
-            <div class="bg-dark-800 border border-dark-700 p-8 rounded-2xl shadow-xl flex flex-col justify-between">
-                <div>
-                    <div class="w-12 h-12 rounded-xl bg-pink-500/10 border border-pink-500/30 flex items-center justify-center text-2xl mb-6">⚙️</div>
-                    <h3 class="text-xl font-semibold text-white mb-3">Production Workflows</h3>
-                    <p class="text-gray-400 text-sm leading-relaxed">Integrate local LLMs directly into IDEs, local vector databases (Chroma/FAISS), and automated desktop scripts for unmatched personal leverage.</p>
-                </div>
-                <div class="mt-6 pt-4 border-t border-dark-700 text-xs text-pink-400 font-medium">📈 Maximum Productivity</div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Bottom CTA / Newsletter Opt-in -->
-    <section id="newsletter" class="py-20 bg-gradient-to-b from-dark-900 to-dark-800 border-t border-dark-700">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">Secure Your Edge in Local AI</h2>
-            <p class="text-gray-300 max-w-xl mx-auto mb-8">Join thousands of software engineers, founders, and technical professionals transitioning to private, high-speed local inference.</p>
             
-            <form class="max-w-md mx-auto flex flex-col sm:flex-row gap-3">
-                <input type="email" placeholder="Enter your best email..." required class="flex-1 bg-dark-900 border border-dark-700 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-indigo-500">
-                <button type="submit" class="bg-indigo-600 hover:bg-indigo-500 text-white font-semibold px-6 py-3 rounded-xl text-sm transition shadow-lg shadow-indigo-600/30">Get Access Now</button>
-            </form>
-            <p class="text-xs text-gray-500 mt-4">Unsubscribe at any time with a single click.</p>
+            <h1 class="text-3xl sm:text-5xl lg:text-7xl font-extrabold tracking-tight leading-none mb-6">
+                Detect Hidden Malware <br class="hidden sm:inline">
+                <span class="bg-gradient-to-r from-cyan-400 via-blue-500 to-indigo-500 bg-clip-text text-transparent">Inside Website Assets</span>
+            </h1>
+            
+            <p class="max-w-2xl mx-auto text-base sm:text-xl text-gray-400 mb-10">
+                Attackers are hiding malicious exploit payloads inside normal JPEGs, PNGs, and Favicons. Scan your outgoing traffic and digital assets instantly with our enterprise browser extension & micro-tool.
+            </p>
+
+            <!-- Limited Time Countdown / Waitlist Box -->
+            <div id="waitlist" class="max-w-md mx-auto bg-dark-surface/90 border border-dark-border p-6 rounded-2xl shadow-2xl backdrop-blur-xl">
+                <div class="mb-4">
+                    <span class="bg-red-500/10 border border-red-500/30 text-red-400 text-xs font-semibold px-2.5 py-1 rounded-full">
+                        ⏳ Limited Time Founding Cohort: Closes Soon
+                    </span>
+                </div>
+                <form class="flex flex-col sm:flex-row gap-3" onsubmit="event.preventDefault(); alert('Thank you for joining the waitlist!');">
+                    <input type="email" required placeholder="Enter your work email..." class="flex-grow bg-dark border border-dark-border rounded-lg px-4 py-3 text-sm text-gray-100 focus:outline-none focus:border-cyan-500 transition">
+                    <button type="submit" class="bg-cyan-500 hover:bg-cyan-400 text-dark font-bold px-6 py-3 rounded-lg text-sm transition shadow-lg shadow-cyan-500/30 whitespace-nowrap">
+                        Claim Access
+                    </button>
+                </form>
+                <p class="text-xs text-gray-500 mt-3">No credit card required. Instant developer sandbox access.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Market Context / Trend Section -->
+    <section id="threats" class="py-20 border-t border-dark-border bg-dark-surface/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center mb-16">
+                <h2 class="text-xs uppercase tracking-widest text-cyan-400 font-bold mb-3">Market Trends & Threat Intelligence</h2>
+                <h3 class="text-2xl sm:text-4xl font-bold">The Perimeter Has Shifted. Are You Blind to Steganography?</h3>
+                <p class="text-gray-400 mt-4 text-sm sm:text-base">Recent attacks have successfully injected iPhone exploit payloads into over 2,000 mainstream websites, targeting unsuspecting visitors via compromised banner ads and image assets.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-dark border border-dark-border p-6 rounded-xl relative">
+                    <div class="text-3xl mb-4">🕵️‍♂️</div>
+                    <h4 class="text-lg font-semibold mb-2">Hidden Payloads</h4>
+                    <p class="text-sm text-gray-400">Malicious shellcode is mathematically encoded into legitimate pixel values, bypassing standard perimeter firewalls completely.</p>
+                </div>
+                <div class="bg-dark border border-dark-border p-6 rounded-xl relative">
+                    <div class="text-3xl mb-4">🏫🏦</div>
+                    <h4 class="text-lg font-semibold mb-2">Trusted Domains Exploited</h4>
+                    <p class="text-sm text-gray-400">From local banks to educational portals, trusted public-facing domains are inadvertently serving weaponized media to clients.</p>
+                </div>
+                <div class="bg-dark border border-dark-border p-6 rounded-xl relative">
+                    <div class="text-3xl mb-4">⚡</div>
+                    <h4 class="text-lg font-semibold mb-2">Real-Time Extraction</h4>
+                    <p class="text-sm text-gray-400">Our browser extension intercepts and analyzes client-side asset rendering, stopping multi-vector execution in microseconds.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center mb-16">
+                <h2 class="text-xs uppercase tracking-widest text-cyan-400 font-bold mb-3">Engineered for Scale</h2>
+                <h3 class="text-2xl sm:text-4xl font-bold">Built for Security Teams & Developers</h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-dark-surface border border-dark-border p-6 rounded-xl hover:border-cyan-500/50 transition">
+                    <div class="text-cyan-400 text-xl font-bold mb-2">01</div>
+                    <h4 class="font-semibold mb-1">Browser Extension</h4>
+                    <p class="text-xs text-gray-400">Lightweight client-side inspection alerting users to anomalous incoming data streams.</p>
+                </div>
+                <div class="bg-dark-surface border border-dark-border p-6 rounded-xl hover:border-cyan-500/50 transition">
+                    <div class="text-cyan-400 text-xl font-bold mb-2">02</div>
+                    <h4 class="font-semibold mb-1">Asset Scanner API</h4>
+                    <p class="text-xs text-gray-400">CI/CD pipeline hooks to scan image and media assets before production deployment.</p>
+                </div>
+                <div class="bg-dark-surface border border-dark-border p-6 rounded-xl hover:border-cyan-500/50 transition">
+                    <div class="text-cyan-400 text-xl font-bold mb-2">03</div>
+                    <h4 class="font-semibold mb-1">Heuristic Analysis</h4>
+                    <p class="text-xs text-gray-400">Advanced algorithms flag LSB (Least Significant Bit) tampering and concealed executable signatures.</p>
+                </div>
+                <div class="bg-dark-surface border border-dark-border p-6 rounded-xl hover:border-cyan-500/50 transition">
+                    <div class="text-cyan-400 text-xl font-bold mb-2">04</div>
+                    <h4 class="font-semibold mb-1">Instant Reports</h4>
+                    <p class="text-xs text-gray-400">Detailed forensics logs generated on the fly for compliance and incident response teams.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing / Conversion Footer Banner -->
+    <section id="pricing" class="py-20 border-t border-dark-border bg-gradient-to-b from-dark to-dark-surface">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold mb-4">Secure Your Infrastructure Today</h2>
+            <p class="text-gray-400 mb-8 text-sm sm:text-base">Don't let hidden steganography vectors compromise your brand reputation and client base.</p>
+            
+            <div class="bg-dark border border-cyan-500/30 p-8 rounded-2xl shadow-2xl relative overflow-hidden">
+                <div class="absolute top-0 right-0 bg-cyan-500 text-dark text-xs font-extrabold px-4 py-1 rounded-bl-lg">FOUNDING TIER</div>
+                <h3 class="text-xl font-bold mb-2">StegaShield Enterprise Pilot</h3>
+                <div class="text-4xl font-extrabold text-cyan-400 my-4">$49<span class="text-sm font-normal text-gray-400">/mo</span></div>
+                <p class="text-xs text-gray-400 mb-6">Full access to the browser extension fleet management, CI/CD asset pipeline scanner, and priority threat feeds.</p>
+                <a href="#waitlist" class="inline-block bg-cyan-500 hover:bg-cyan-400 text-dark font-bold px-8 py-3 rounded-lg text-sm transition shadow-lg shadow-cyan-500/30">
+                    Claim Your Pilot Spot
+                </a>
+            </div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="bg-dark-900 border-t border-dark-800 py-8 text-center text-xs text-gray-500">
-        <p>&copy; <span id="year"></span> LocalAI.pro. All rights reserved. Built for technical professionals.</p>
+    <footer class="py-8 border-t border-dark-border text-center text-xs text-gray-500">
+        <p>&copy; 2026 StegaShield Inc. All rights reserved. Securing the modern web against hidden vectors.</p>
     </footer>
 
-    <!-- Simple Countdown Script -->
-    <script>
-        document.getElementById('year').textContent = new Date().getFullYear();
-        
-        let time = 2 * 3600 + 45 * 60 + 12;
-        const countdownEl = document.getElementById('countdown');
-        
-        setInterval(() => {
-            if(time > 0) time--;
-            let h = Math.floor(time / 3600);
-            let m = Math.floor((time % 3600) / 60);
-            let s = time % 60;
-            countdownEl.textContent = `${String(h).padStart(2, '0')}h ${String(m).padStart(2, '0')}m ${String(s).padStart(2, '0')}s`;
-        }, 1000);
-    </script>
 </body>
 </html>
